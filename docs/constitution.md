@@ -35,7 +35,8 @@ Fonte única dos princípios e das regras permanentes do projeto. O produto e o 
 
 ## 4. Privacidade
 
-- Nada sai do navegador. O app não faz requisições a terceiros nem pede dados pessoais.
+- **Local-first.** O app funciona e guarda os dados no navegador da pessoa. Ele não envia nada por conta própria, não faz requisições a terceiros nem pede dados pessoais.
+- **A pessoa decide.** Os dados são dela e só saem do navegador por uma ação explícita, como exportar ou compartilhar o resultado ([ADR 0013](adr/0013-local-first-com-exportacao-pela-pessoa.md)).
 
 ## 5. Interface
 

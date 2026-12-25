@@ -16,3 +16,4 @@ Um ADR aceito não é reescrito. Para mudar uma decisão, crie outro que o subst
 | [0010](0010-publicar-demonstracao-ate-o-banco-completo.md) | Publicar a demonstração até o banco estar completo  |
 | [0011](0011-revisao-dos-itens-por-agente.md)               | Revisão dos itens por um agente, sem ver o gabarito |
 | [0012](0012-publicar-so-o-banco-completo.md)               | Publicar só o banco completo                        |
+| [0013](0013-local-first-com-exportacao-pela-pessoa.md)     | Local-first, com exportação decidida pela pessoa    |
