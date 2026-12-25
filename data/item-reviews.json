@@ -1,4 +1,204 @@
 {
+	"logic-1-condition-1": {
+		"hash": "1205d0045ca8be30",
+		"decision": "approved"
+	},
+	"logic-1-condition-2": {
+		"hash": "b5c37addad50b22e",
+		"decision": "approved"
+	},
+	"logic-1-condition-3": {
+		"hash": "f23a46b0c8f0600e",
+		"decision": "approved"
+	},
+	"logic-1-condition-4": {
+		"hash": "5460dd8a0acc8143",
+		"decision": "approved"
+	},
+	"logic-1-condition-5": {
+		"hash": "b51a080489f87338",
+		"decision": "approved"
+	},
+	"logic-1-order-two-steps-1": {
+		"hash": "f1f420b7441fc628",
+		"decision": "approved"
+	},
+	"logic-1-order-two-steps-2": {
+		"hash": "21f54de4723809e4",
+		"decision": "approved"
+	},
+	"logic-1-order-two-steps-3": {
+		"hash": "4bddf74f90f223b5",
+		"decision": "approved"
+	},
+	"logic-1-order-two-steps-4": {
+		"hash": "0cd6fcd66b7347b0",
+		"decision": "approved"
+	},
+	"logic-1-order-two-steps-5": {
+		"hash": "d10893315b0ec970",
+		"decision": "approved"
+	},
+	"logic-2-nested-categories-1": {
+		"hash": "3f6905ad800434b7",
+		"decision": "approved"
+	},
+	"logic-2-nested-categories-2": {
+		"hash": "db3f1b7f31bdccbb",
+		"decision": "approved"
+	},
+	"logic-2-nested-categories-3": {
+		"hash": "aca62cca507c38d6",
+		"decision": "approved"
+	},
+	"logic-2-nested-categories-4": {
+		"hash": "8d993d9c3e515325",
+		"decision": "approved"
+	},
+	"logic-2-nested-categories-5": {
+		"hash": "f5efa7c70eb08bba",
+		"decision": "approved"
+	},
+	"logic-2-order-three-steps-1": {
+		"hash": "92e4c5e7641fa99c",
+		"decision": "approved"
+	},
+	"logic-2-order-three-steps-2": {
+		"hash": "9852454f296bcbea",
+		"decision": "approved"
+	},
+	"logic-2-order-three-steps-3": {
+		"hash": "0a5fb0321e783e4c",
+		"decision": "approved"
+	},
+	"logic-2-order-three-steps-4": {
+		"hash": "f31b653c976967e7",
+		"decision": "approved"
+	},
+	"logic-2-order-three-steps-5": {
+		"hash": "19b1ce54ef6120aa",
+		"decision": "approved"
+	},
+	"logic-3-denied-condition-1": {
+		"hash": "a01691fc78100ce1",
+		"decision": "approved"
+	},
+	"logic-3-denied-condition-2": {
+		"hash": "412ac91aad81dbb2",
+		"decision": "approved"
+	},
+	"logic-3-denied-condition-3": {
+		"hash": "b12de6ddd46b8682",
+		"decision": "approved"
+	},
+	"logic-3-denied-condition-4": {
+		"hash": "1f61e9c5c63be145",
+		"decision": "approved"
+	},
+	"logic-3-denied-condition-5": {
+		"hash": "7f4c90a6b2c36751",
+		"decision": "approved"
+	},
+	"logic-3-order-with-negations-1": {
+		"hash": "19d0ae4da5f5066d",
+		"decision": "approved"
+	},
+	"logic-3-order-with-negations-2": {
+		"hash": "768eb4f10fc10fee",
+		"decision": "approved"
+	},
+	"logic-3-order-with-negations-3": {
+		"hash": "c70708e303290924",
+		"decision": "approved"
+	},
+	"logic-3-order-with-negations-4": {
+		"hash": "e1b388991cd47ac4",
+		"decision": "approved"
+	},
+	"logic-3-order-with-negations-5": {
+		"hash": "ea6295985fb08495",
+		"decision": "approved"
+	},
+	"logic-4-one-of-two-1": {
+		"hash": "b5447891404e000f",
+		"decision": "approved"
+	},
+	"logic-4-one-of-two-2": {
+		"hash": "dd3a23ba13c302a3",
+		"decision": "approved"
+	},
+	"logic-4-one-of-two-3": {
+		"hash": "e5d1b1c29f99d364",
+		"decision": "approved"
+	},
+	"logic-4-one-of-two-4": {
+		"hash": "ac3b46d17a189497",
+		"decision": "approved"
+	},
+	"logic-4-one-of-two-5": {
+		"hash": "2e9b95580c1b4008",
+		"decision": "approved"
+	},
+	"logic-4-some-in-categories-1": {
+		"hash": "7b8bea74c1d2a27a",
+		"decision": "approved"
+	},
+	"logic-4-some-in-categories-2": {
+		"hash": "c57294f6e15455db",
+		"decision": "approved"
+	},
+	"logic-4-some-in-categories-3": {
+		"hash": "fbf2168437be97b5",
+		"decision": "approved"
+	},
+	"logic-4-some-in-categories-4": {
+		"hash": "aadec9526087c2e6",
+		"decision": "approved"
+	},
+	"logic-4-some-in-categories-5": {
+		"hash": "7041294d21fffe96",
+		"decision": "approved"
+	},
+	"logic-5-both-cases-1": {
+		"hash": "f27df5e7255a800b",
+		"decision": "approved"
+	},
+	"logic-5-both-cases-2": {
+		"hash": "0018f93841461cdb",
+		"decision": "approved"
+	},
+	"logic-5-both-cases-3": {
+		"hash": "a6525792706255a9",
+		"decision": "approved"
+	},
+	"logic-5-both-cases-4": {
+		"hash": "16c59ac26308cb02",
+		"decision": "approved"
+	},
+	"logic-5-both-cases-5": {
+		"hash": "6ec36e48b82a3e34",
+		"decision": "approved"
+	},
+	"logic-5-some-outside-categories-1": {
+		"hash": "140ea597827a832b",
+		"decision": "approved"
+	},
+	"logic-5-some-outside-categories-2": {
+		"hash": "2dd80a677f2e3c69",
+		"decision": "approved"
+	},
+	"logic-5-some-outside-categories-3": {
+		"hash": "8b9089dd6fbf2cbc",
+		"decision": "approved"
+	},
+	"logic-5-some-outside-categories-4": {
+		"hash": "97c2e6fccc436386",
+		"decision": "approved"
+	},
+	"logic-5-some-outside-categories-5": {
+		"hash": "b0e62b6f1a2bedf5",
+		"decision": "approved"
+	},
 	"matrices-1-count-progression-1": {
 		"hash": "d741db56e556f349",
 		"decision": "approved"

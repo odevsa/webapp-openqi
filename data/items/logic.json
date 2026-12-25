@@ -1,0 +1,992 @@
+[
+	{
+		"id": "logic-1-order-two-steps-1",
+		"section": "logic",
+		"family": "order-two-steps",
+		"level": 1,
+		"rules": [
+			"ordem em dois passos"
+		],
+		"seed": 0,
+		"hash": "f1f420b7441fc628",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-1-order-two-steps-2",
+		"section": "logic",
+		"family": "order-two-steps",
+		"level": 1,
+		"rules": [
+			"ordem em dois passos"
+		],
+		"seed": 1000,
+		"hash": "21f54de4723809e4",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-1-order-two-steps-3",
+		"section": "logic",
+		"family": "order-two-steps",
+		"level": 1,
+		"rules": [
+			"ordem em dois passos"
+		],
+		"seed": 2000,
+		"hash": "4bddf74f90f223b5",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-1-order-two-steps-4",
+		"section": "logic",
+		"family": "order-two-steps",
+		"level": 1,
+		"rules": [
+			"ordem em dois passos"
+		],
+		"seed": 3000,
+		"hash": "0cd6fcd66b7347b0",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-1-order-two-steps-5",
+		"section": "logic",
+		"family": "order-two-steps",
+		"level": 1,
+		"rules": [
+			"ordem em dois passos"
+		],
+		"seed": 4000,
+		"hash": "d10893315b0ec970",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-1-condition-1",
+		"section": "logic",
+		"family": "condition",
+		"level": 1,
+		"rules": [
+			"condição cumprida"
+		],
+		"seed": 5000,
+		"hash": "1205d0045ca8be30",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. afirma o consequente",
+			"4. afirma o consequente, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-1-condition-2",
+		"section": "logic",
+		"family": "condition",
+		"level": 1,
+		"rules": [
+			"condição cumprida"
+		],
+		"seed": 6000,
+		"hash": "b5c37addad50b22e",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. afirma o consequente",
+			"4. afirma o consequente, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-1-condition-3",
+		"section": "logic",
+		"family": "condition",
+		"level": 1,
+		"rules": [
+			"condição cumprida"
+		],
+		"seed": 7000,
+		"hash": "f23a46b0c8f0600e",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. afirma o consequente",
+			"4. afirma o consequente, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-1-condition-4",
+		"section": "logic",
+		"family": "condition",
+		"level": 1,
+		"rules": [
+			"condição cumprida"
+		],
+		"seed": 8000,
+		"hash": "5460dd8a0acc8143",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. afirma o consequente",
+			"4. afirma o consequente, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-1-condition-5",
+		"section": "logic",
+		"family": "condition",
+		"level": 1,
+		"rules": [
+			"condição cumprida"
+		],
+		"seed": 9000,
+		"hash": "b51a080489f87338",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. afirma o consequente",
+			"4. afirma o consequente, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-2-nested-categories-1",
+		"section": "logic",
+		"family": "nested-categories",
+		"level": 2,
+		"rules": [
+			"grupo dentro de grupo"
+		],
+		"seed": 10000,
+		"hash": "3f6905ad800434b7",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. liga dois grupos só porque estão no mesmo grupo maior",
+			"4. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-2-nested-categories-2",
+		"section": "logic",
+		"family": "nested-categories",
+		"level": 2,
+		"rules": [
+			"grupo dentro de grupo"
+		],
+		"seed": 11000,
+		"hash": "db3f1b7f31bdccbb",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. liga dois grupos só porque estão no mesmo grupo maior",
+			"4. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-2-nested-categories-3",
+		"section": "logic",
+		"family": "nested-categories",
+		"level": 2,
+		"rules": [
+			"grupo dentro de grupo"
+		],
+		"seed": 12000,
+		"hash": "aca62cca507c38d6",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. liga dois grupos só porque estão no mesmo grupo maior",
+			"4. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-2-nested-categories-4",
+		"section": "logic",
+		"family": "nested-categories",
+		"level": 2,
+		"rules": [
+			"grupo dentro de grupo"
+		],
+		"seed": 13000,
+		"hash": "8d993d9c3e515325",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. liga dois grupos só porque estão no mesmo grupo maior",
+			"4. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-2-nested-categories-5",
+		"section": "logic",
+		"family": "nested-categories",
+		"level": 2,
+		"rules": [
+			"grupo dentro de grupo"
+		],
+		"seed": 14000,
+		"hash": "f5efa7c70eb08bba",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. liga dois grupos só porque estão no mesmo grupo maior",
+			"4. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-2-order-three-steps-1",
+		"section": "logic",
+		"family": "order-three-steps",
+		"level": 2,
+		"rules": [
+			"ordem em três passos",
+			"antes e depois"
+		],
+		"seed": 15000,
+		"hash": "92e4c5e7641fa99c",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-2-order-three-steps-2",
+		"section": "logic",
+		"family": "order-three-steps",
+		"level": 2,
+		"rules": [
+			"ordem em três passos",
+			"antes e depois"
+		],
+		"seed": 16000,
+		"hash": "9852454f296bcbea",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-2-order-three-steps-3",
+		"section": "logic",
+		"family": "order-three-steps",
+		"level": 2,
+		"rules": [
+			"ordem em três passos",
+			"antes e depois"
+		],
+		"seed": 17000,
+		"hash": "0a5fb0321e783e4c",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-2-order-three-steps-4",
+		"section": "logic",
+		"family": "order-three-steps",
+		"level": 2,
+		"rules": [
+			"ordem em três passos",
+			"antes e depois"
+		],
+		"seed": 18000,
+		"hash": "f31b653c976967e7",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-2-order-three-steps-5",
+		"section": "logic",
+		"family": "order-three-steps",
+		"level": 2,
+		"rules": [
+			"ordem em três passos",
+			"antes e depois"
+		],
+		"seed": 19000,
+		"hash": "19b1ce54ef6120aa",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-3-denied-condition-1",
+		"section": "logic",
+		"family": "denied-condition",
+		"level": 3,
+		"rules": [
+			"condição negada em dois passos"
+		],
+		"seed": 20000,
+		"hash": "a01691fc78100ce1",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. nega o antecedente",
+			"4. nega o antecedente, no sentido oposto",
+			"5. nega o antecedente",
+			"6. nega o antecedente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-3-denied-condition-2",
+		"section": "logic",
+		"family": "denied-condition",
+		"level": 3,
+		"rules": [
+			"condição negada em dois passos"
+		],
+		"seed": 21000,
+		"hash": "412ac91aad81dbb2",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. nega o antecedente",
+			"4. nega o antecedente, no sentido oposto",
+			"5. nega o antecedente",
+			"6. nega o antecedente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-3-denied-condition-3",
+		"section": "logic",
+		"family": "denied-condition",
+		"level": 3,
+		"rules": [
+			"condição negada em dois passos"
+		],
+		"seed": 22000,
+		"hash": "b12de6ddd46b8682",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. nega o antecedente",
+			"4. nega o antecedente, no sentido oposto",
+			"5. nega o antecedente",
+			"6. nega o antecedente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-3-denied-condition-4",
+		"section": "logic",
+		"family": "denied-condition",
+		"level": 3,
+		"rules": [
+			"condição negada em dois passos"
+		],
+		"seed": 23000,
+		"hash": "1f61e9c5c63be145",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. nega o antecedente",
+			"4. nega o antecedente, no sentido oposto",
+			"5. nega o antecedente",
+			"6. nega o antecedente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-3-denied-condition-5",
+		"section": "logic",
+		"family": "denied-condition",
+		"level": 3,
+		"rules": [
+			"condição negada em dois passos"
+		],
+		"seed": 24000,
+		"hash": "7f4c90a6b2c36751",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. nega o antecedente",
+			"4. nega o antecedente, no sentido oposto",
+			"5. nega o antecedente",
+			"6. nega o antecedente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-3-order-with-negations-1",
+		"section": "logic",
+		"family": "order-with-negations",
+		"level": 3,
+		"rules": [
+			"ordem em três passos",
+			"negação"
+		],
+		"seed": 25000,
+		"hash": "19d0ae4da5f5066d",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-3-order-with-negations-2",
+		"section": "logic",
+		"family": "order-with-negations",
+		"level": 3,
+		"rules": [
+			"ordem em três passos",
+			"negação"
+		],
+		"seed": 26000,
+		"hash": "768eb4f10fc10fee",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-3-order-with-negations-3",
+		"section": "logic",
+		"family": "order-with-negations",
+		"level": 3,
+		"rules": [
+			"ordem em três passos",
+			"negação"
+		],
+		"seed": 27000,
+		"hash": "c70708e303290924",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-3-order-with-negations-4",
+		"section": "logic",
+		"family": "order-with-negations",
+		"level": 3,
+		"rules": [
+			"ordem em três passos",
+			"negação"
+		],
+		"seed": 28000,
+		"hash": "e1b388991cd47ac4",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-3-order-with-negations-5",
+		"section": "logic",
+		"family": "order-with-negations",
+		"level": 3,
+		"rules": [
+			"ordem em três passos",
+			"negação"
+		],
+		"seed": 29000,
+		"hash": "ea6295985fb08495",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. compara pessoas que as afirmações não ligam",
+			"4. compara pessoas que as afirmações não ligam, no sentido oposto",
+			"5. compara pessoas que as afirmações não ligam",
+			"6. compara pessoas que as afirmações não ligam, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-4-some-in-categories-1",
+		"section": "logic",
+		"family": "some-in-categories",
+		"level": 4,
+		"rules": [
+			"parte de um grupo",
+			"grupo dentro de grupo"
+		],
+		"seed": 30000,
+		"hash": "7b8bea74c1d2a27a",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. liga dois grupos só porque estão no mesmo grupo maior",
+			"4. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-4-some-in-categories-2",
+		"section": "logic",
+		"family": "some-in-categories",
+		"level": 4,
+		"rules": [
+			"parte de um grupo",
+			"grupo dentro de grupo"
+		],
+		"seed": 31000,
+		"hash": "c57294f6e15455db",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. liga dois grupos só porque estão no mesmo grupo maior",
+			"4. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-4-some-in-categories-3",
+		"section": "logic",
+		"family": "some-in-categories",
+		"level": 4,
+		"rules": [
+			"parte de um grupo",
+			"grupo dentro de grupo"
+		],
+		"seed": 32000,
+		"hash": "fbf2168437be97b5",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. liga dois grupos só porque estão no mesmo grupo maior",
+			"4. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-4-some-in-categories-4",
+		"section": "logic",
+		"family": "some-in-categories",
+		"level": 4,
+		"rules": [
+			"parte de um grupo",
+			"grupo dentro de grupo"
+		],
+		"seed": 33000,
+		"hash": "aadec9526087c2e6",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. liga dois grupos só porque estão no mesmo grupo maior",
+			"4. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-4-some-in-categories-5",
+		"section": "logic",
+		"family": "some-in-categories",
+		"level": 4,
+		"rules": [
+			"parte de um grupo",
+			"grupo dentro de grupo"
+		],
+		"seed": 34000,
+		"hash": "7041294d21fffe96",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. liga dois grupos só porque estão no mesmo grupo maior",
+			"4. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-4-one-of-two-1",
+		"section": "logic",
+		"family": "one-of-two",
+		"level": 4,
+		"rules": [
+			"condição negada",
+			"uma de duas",
+			"condição cumprida"
+		],
+		"seed": 35000,
+		"hash": "b5447891404e000f",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. afirma o consequente",
+			"4. afirma o consequente, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-4-one-of-two-2",
+		"section": "logic",
+		"family": "one-of-two",
+		"level": 4,
+		"rules": [
+			"condição negada",
+			"uma de duas",
+			"condição cumprida"
+		],
+		"seed": 36000,
+		"hash": "dd3a23ba13c302a3",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. afirma o consequente",
+			"4. afirma o consequente, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-4-one-of-two-3",
+		"section": "logic",
+		"family": "one-of-two",
+		"level": 4,
+		"rules": [
+			"condição negada",
+			"uma de duas",
+			"condição cumprida"
+		],
+		"seed": 37000,
+		"hash": "e5d1b1c29f99d364",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. afirma o consequente",
+			"4. afirma o consequente, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-4-one-of-two-4",
+		"section": "logic",
+		"family": "one-of-two",
+		"level": 4,
+		"rules": [
+			"condição negada",
+			"uma de duas",
+			"condição cumprida"
+		],
+		"seed": 38000,
+		"hash": "ac3b46d17a189497",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. afirma o consequente",
+			"4. afirma o consequente, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-4-one-of-two-5",
+		"section": "logic",
+		"family": "one-of-two",
+		"level": 4,
+		"rules": [
+			"condição negada",
+			"uma de duas",
+			"condição cumprida"
+		],
+		"seed": 39000,
+		"hash": "2e9b95580c1b4008",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. afirma o consequente",
+			"4. afirma o consequente, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-5-both-cases-1",
+		"section": "logic",
+		"family": "both-cases",
+		"level": 5,
+		"rules": [
+			"dois casos com o mesmo fim",
+			"condição invertida",
+			"condição cumprida"
+		],
+		"seed": 40000,
+		"hash": "f27df5e7255a800b",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. escolhe um dos casos",
+			"4. escolhe um dos casos, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-5-both-cases-2",
+		"section": "logic",
+		"family": "both-cases",
+		"level": 5,
+		"rules": [
+			"dois casos com o mesmo fim",
+			"condição invertida",
+			"condição cumprida"
+		],
+		"seed": 41000,
+		"hash": "0018f93841461cdb",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. escolhe um dos casos",
+			"4. escolhe um dos casos, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-5-both-cases-3",
+		"section": "logic",
+		"family": "both-cases",
+		"level": 5,
+		"rules": [
+			"dois casos com o mesmo fim",
+			"condição invertida",
+			"condição cumprida"
+		],
+		"seed": 42000,
+		"hash": "a6525792706255a9",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. escolhe um dos casos",
+			"4. escolhe um dos casos, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-5-both-cases-4",
+		"section": "logic",
+		"family": "both-cases",
+		"level": 5,
+		"rules": [
+			"dois casos com o mesmo fim",
+			"condição invertida",
+			"condição cumprida"
+		],
+		"seed": 43000,
+		"hash": "16c59ac26308cb02",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. escolhe um dos casos",
+			"4. escolhe um dos casos, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-5-both-cases-5",
+		"section": "logic",
+		"family": "both-cases",
+		"level": 5,
+		"rules": [
+			"dois casos com o mesmo fim",
+			"condição invertida",
+			"condição cumprida"
+		],
+		"seed": 44000,
+		"hash": "6ec36e48b82a3e34",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. escolhe um dos casos",
+			"4. escolhe um dos casos, no sentido oposto",
+			"5. afirma o consequente",
+			"6. afirma o consequente, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-5-some-outside-categories-1",
+		"section": "logic",
+		"family": "some-outside-categories",
+		"level": 5,
+		"rules": [
+			"parte fora de um grupo",
+			"grupo dentro de grupo em três passos"
+		],
+		"seed": 45000,
+		"hash": "140ea597827a832b",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. entende “alguns não” como “alguns sim”",
+			"4. entende “alguns não” como “alguns sim”, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-5-some-outside-categories-2",
+		"section": "logic",
+		"family": "some-outside-categories",
+		"level": 5,
+		"rules": [
+			"parte fora de um grupo",
+			"grupo dentro de grupo em três passos"
+		],
+		"seed": 46000,
+		"hash": "2dd80a677f2e3c69",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. entende “alguns não” como “alguns sim”",
+			"4. entende “alguns não” como “alguns sim”, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-5-some-outside-categories-3",
+		"section": "logic",
+		"family": "some-outside-categories",
+		"level": 5,
+		"rules": [
+			"parte fora de um grupo",
+			"grupo dentro de grupo em três passos"
+		],
+		"seed": 47000,
+		"hash": "8b9089dd6fbf2cbc",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. entende “alguns não” como “alguns sim”",
+			"4. entende “alguns não” como “alguns sim”, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-5-some-outside-categories-4",
+		"section": "logic",
+		"family": "some-outside-categories",
+		"level": 5,
+		"rules": [
+			"parte fora de um grupo",
+			"grupo dentro de grupo em três passos"
+		],
+		"seed": 48000,
+		"hash": "97c2e6fccc436386",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. entende “alguns não” como “alguns sim”",
+			"4. entende “alguns não” como “alguns sim”, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	},
+	{
+		"id": "logic-5-some-outside-categories-5",
+		"section": "logic",
+		"family": "some-outside-categories",
+		"level": 5,
+		"rules": [
+			"parte fora de um grupo",
+			"grupo dentro de grupo em três passos"
+		],
+		"seed": 49000,
+		"hash": "b0e62b6f1a2bedf5",
+		"correctOption": 1,
+		"errors": [
+			"2. nega a conclusão",
+			"3. entende “alguns não” como “alguns sim”",
+			"4. entende “alguns não” como “alguns sim”, no sentido oposto",
+			"5. liga dois grupos só porque estão no mesmo grupo maior",
+			"6. liga dois grupos só porque estão no mesmo grupo maior, no sentido oposto"
+		]
+	}
+]

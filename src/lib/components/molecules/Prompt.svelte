@@ -20,5 +20,5 @@
 		{content.text}
 	</p>
 {:else}
-	<p class="text-lg text-pretty">{statement}</p>
+	<p class="text-lg text-pretty whitespace-pre-line">{statement}</p>
 {/if}

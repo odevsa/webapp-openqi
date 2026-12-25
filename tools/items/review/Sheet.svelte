@@ -23,8 +23,8 @@
 	{:else if content.type === 'text'}
 		<p class="text-center font-mono text-2xl text-balance whitespace-pre-wrap">{content.text}</p>
 	{:else}
-		<p>{statement?.['pt-BR']}</p>
-		<p lang="en" class="text-muted">{statement?.en}</p>
+		<p class="whitespace-pre-line">{statement?.['pt-BR']}</p>
+		<p lang="en" class="whitespace-pre-line text-muted">{statement?.en}</p>
 	{/if}
 {/snippet}
 
