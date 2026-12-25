@@ -20,6 +20,7 @@ Web app estático (SvelteKit 3, Svelte 5, TypeScript) que aplica 60 questões so
 | `src/lib/styles`         | Tokens, temas e registro de temas                                      |
 | `src/routes`             | Páginas, que ligam as camadas                                          |
 | `messages`               | Textos por idioma                                                      |
+| `data`                   | Parâmetros dos itens, versionados                                      |
 | `tools`                  | Código de Node: itens, verificações e build. Nunca importado por `src` |
 | `tests`                  | Integração e ponta a ponta                                             |
 

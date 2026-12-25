@@ -1,0 +1,21 @@
+{
+	"version": 1,
+	"status": "provisional",
+	"general": {
+		"discrimination": 1.3,
+		"difficultyByLevel": {
+			"1": -2,
+			"2": -1,
+			"3": 0,
+			"4": 1,
+			"5": 2
+		},
+		"guessingBySection": {
+			"matrices": 0.125,
+			"series": 0.16666666666666666,
+			"rotation": 0.16666666666666666,
+			"logic": 0.16666666666666666
+		}
+	},
+	"items": {}
+}
