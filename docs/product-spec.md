@@ -199,7 +199,8 @@ Critérios de aceite:
 - Informa que o QI não é ajustado por idade e é uma estimativa de raciocínio, sem os índices de velocidade, memória de trabalho e compreensão verbal que compõem o QI total de testes como o WAIS.
 - Traz uma avaliação breve: a faixa do QI em linguagem neutra, o que ela significa e fatores gerais que podem influenciar um resultado (genética, escolaridade, saúde, sono, ansiedade, atenção, prática e margem de erro). Deixa claro que o teste não revela a causa do resultado de uma pessoa.
 - Traz uma comparação com pessoas famosas, vinda de um arquivo próprio com nome, QI, tipo do dado (teste relatado, autodeclarado ou estimativa histórica), escala e fonte. Só entra quem tiver fonte conferida, e o tipo do dado é sempre visível. Sem nome confiável próximo do resultado, a comparação não aparece.
-- Botões: refazer o teste e entender o cálculo. Ao refazer, avisa que repetir testes tende a elevar a pontuação por prática.
+- Botões: compartilhar o resultado, refazer o teste e entender o cálculo. Ao refazer, avisa que repetir testes tende a elevar a pontuação por prática.
+- Compartilhar gera um cartão quadrado em PNG, com a pontuação, o intervalo, a curva, o aviso de que não é diagnóstico e o domínio do site, para baixar ou compartilhar.
 - Tom neutro e respeitoso em toda a faixa, sem rótulos nem comparações depreciativas.
 
 Critérios de aceite:
@@ -221,7 +222,7 @@ Página própria, acessível do início e do resultado, em linguagem simples, co
 - O tempo: por que não há limite nem pontos por rapidez e como testes profissionais usam o tempo.
 - Limitações: calibração provisória, ausência de normas por idade, aplicação sem supervisão, efeito de prática e limites da proteção do gabarito.
 - Diferença para uma avaliação profissional: testes como o WAIS são aplicados individualmente por profissional habilitado, com subtestes variados e normas por idade.
-- Privacidade: nada sai do navegador, com botão para apagar os dados salvos.
+- Privacidade: o app é local-first, e a pessoa decide o que fazer com os dados dela, como exportar o resultado. Tem botão para apagar os dados salvos.
 - Referências com links conferidos na fonte: Condon e Revelle (2014), sobre o ICAR; Raven, sobre as Matrizes Progressivas; Carpenter, Just e Shell (1990), sobre as regras das matrizes; Koch e colaboradores (2022), sobre o OMIB; e uma obra de referência sobre TRI. Não invente referências, números ou citações.
 
 Critérios de aceite:

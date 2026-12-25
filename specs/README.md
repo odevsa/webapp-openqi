@@ -26,6 +26,7 @@ Situação da divisão: **aprovada** em 2026-12-25. A 003 passou para depois da 
 | 009 Rotação espacial       | 75 itens calculados em 3D                                               | 2.4               |
 | 010 Raciocínio lógico      | 50 itens equivalentes nos dois idiomas                                  | 2.4               |
 | 011 Como funciona          | Página explicativa com referências conferidas                           | 2.9               |
+| 012 Compartilhar resultado | Cartão quadrado em PNG para baixar ou compartilhar                      | 2.8               |
 
 As especificações 003, 008, 009 e 010 só terminam com todos os itens aprovados pelo revisor ([ADR 0011](../docs/adr/0011-revisao-dos-itens-por-agente.md)).
 

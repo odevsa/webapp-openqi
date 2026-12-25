@@ -4,7 +4,7 @@
 
 **OpenQI**
 
-**An open source reasoning test that estimates your IQ and shows its margin of error.**
+**An open source, local-first reasoning test that estimates your IQ and shows its margin of error.**
 
 [![CI](https://img.shields.io/github/actions/workflow/status/odevsa/webapp-openqi/ci.yml?branch=main&label=CI&style=flat-square)](https://github.com/odevsa/webapp-openqi/actions/workflows/ci.yml)
 [![Svelte](https://img.shields.io/badge/Svelte-5-blue?style=flat-square&logo=svelte)](https://svelte.dev/)
@@ -33,7 +33,8 @@
 - **Famous People**: Well-known people with a similar score, only with a checked source, and always saying if it was a test or a historical estimate.
 - **Open Method**: A page explains the calculation, with its formulas, parameters, limits and references.
 - **No Time Limit**: The test measures reasoning, not speed. Progress is saved in the browser, so you can stop and continue later.
-- **Private**: Nothing leaves your browser, and the app makes no request to third parties.
+- **Local-First**: Everything runs and stays in your browser, and the app makes no request to third parties. What to do with your data, such as exporting the result, is your choice.
+- **Result Card**: Download or share your result as a square image with the normal curve.
 - **Accessible**: The whole test can be taken with the keyboard, from 320 px wide screens up.
 - **3 Theme Options**: Automatic (follows the system live), Light and Dark.
 - **2 Languages**: English and Português (Brasil). The system language is used by default.
