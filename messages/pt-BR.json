@@ -18,5 +18,12 @@
 	"settings_title": "Configurações",
 	"settings_close": "Fechar configurações",
 	"theme_auto": "Automático (sistema)",
-	"language_auto": "Automático (sistema)"
+	"language_auto": "Automático (sistema)",
+	"section_matrices": "Matrizes",
+	"section_series": "Séries",
+	"section_rotation": "Rotação espacial",
+	"section_logic": "Raciocínio lógico",
+	"fictitious_prompt": "{section} · Nível {level} · {text}",
+	"fictitious_correct": "Correta",
+	"fictitious_wrong": "Errada {number}"
 }

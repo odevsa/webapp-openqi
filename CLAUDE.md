@@ -24,7 +24,7 @@ Web app estático (SvelteKit 3, Svelte 5, TypeScript) que aplica 60 questões so
 | `tools`                  | Código de Node: itens, verificações e build. Nunca importado por `src` |
 | `tests`                  | Integração e ponta a ponta                                             |
 
-`src/lib/paraglide`, `build` e `.svelte-kit` são gerados: não edite.
+`src/lib/paraglide`, `static/banks`, `build` e `.svelte-kit` são gerados: não edite.
 
 ## Comandos
 
@@ -32,6 +32,7 @@ Web app estático (SvelteKit 3, Svelte 5, TypeScript) que aplica 60 questões so
 | -------------------- | --------------------------------------------------------------------- |
 | Preparar             | `npm run setup`                                                       |
 | Executar             | `npm run dev` ou `npm run storybook`                                  |
+| Gerar questões       | `npm run items:generate`                                              |
 | Testar               | `npm run test:unit`, `npm run test:e2e`                               |
 | Verificação rápida   | `npm run verify:quick`                                                |
 | Verificação completa | `npm run verify`                                                      |

@@ -11,12 +11,12 @@
 		"setup": "npm ci && playwright install chromium",
 		"dev": "vite dev",
 		"storybook": "storybook dev -p 6006",
-		"build": "node tools/build/assert-production-bank.ts && vite build && npm run build:scan",
-		"build:preview": "vite build --mode preview-bank && npm run build:scan",
+		"build": "node tools/build/assert-production-bank.ts && npm run items:generate && vite build && npm run build:scan",
+		"build:preview": "npm run items:generate && vite build --mode preview-bank && npm run build:scan",
 		"build:scan": "node tools/build/scan-build.ts build",
 		"build:storybook": "storybook build --quiet --disable-telemetry",
 		"preview": "vite preview",
-		"prepare": "npm run i18n:compile && svelte-kit sync",
+		"prepare": "npm run i18n:compile && npm run items:generate && svelte-kit sync",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
 		"format": "prettier --write .",
 		"format:check": "prettier --check .",
@@ -26,7 +26,8 @@
 		"test:unit": "vitest --run",
 		"test:e2e": "playwright test",
 		"verify:quick": "node tools/dev/run-parallel.ts format:check lint check i18n:check test:unit",
-		"verify": "npm run verify:quick && node tools/dev/run-parallel.ts test:e2e build:storybook"
+		"verify": "npm run verify:quick && node tools/dev/run-parallel.ts test:e2e build:storybook",
+		"items:generate": "node tools/items/build-banks.ts"
 	},
 	"devDependencies": {
 		"@axe-core/playwright": "^4.14.1",

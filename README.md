@@ -23,6 +23,7 @@ No Linux, se o navegador dos testes não abrir, instale as bibliotecas dele com 
 | Catálogo de componentes                                              | `npm run storybook`                         |
 | Verificação rápida (formato, lint, tipos, textos e testes unitários) | `npm run verify:quick`                      |
 | Verificação completa (inclui ponta a ponta e Storybook)              | `npm run verify`                            |
+| Gerar os arquivos de questões                                        | `npm run items:generate`                    |
 | Build com questões fictícias                                         | `npm run build:preview` e `npm run preview` |
 | Build de produção                                                    | `npm run build`                             |
 

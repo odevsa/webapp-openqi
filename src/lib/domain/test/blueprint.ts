@@ -8,15 +8,19 @@ export interface SectionBlueprint {
 	/** Questions of each level in one test. */
 	questionsPerLevel: number;
 	optionsPerQuestion: number;
+	/** Questions of the section in one test. */
+	slotCount: number;
 }
 
 /** Single source of the structure of the test, in the order it is taken (ADR 0003). */
-export const sections: readonly SectionBlueprint[] = [
-	{ id: 'matrices', questionsPerLevel: 4, optionsPerQuestion: 8 },
-	{ id: 'series', questionsPerLevel: 3, optionsPerQuestion: 6 },
-	{ id: 'rotation', questionsPerLevel: 3, optionsPerQuestion: 6 },
-	{ id: 'logic', questionsPerLevel: 2, optionsPerQuestion: 6 }
-];
+export const sections: readonly SectionBlueprint[] = (
+	[
+		{ id: 'matrices', questionsPerLevel: 4, optionsPerQuestion: 8 },
+		{ id: 'series', questionsPerLevel: 3, optionsPerQuestion: 6 },
+		{ id: 'rotation', questionsPerLevel: 3, optionsPerQuestion: 6 },
+		{ id: 'logic', questionsPerLevel: 2, optionsPerQuestion: 6 }
+	] as const
+).map((section) => ({ ...section, slotCount: section.questionsPerLevel * levels.length }));
 
 export interface Slot {
 	section: SectionId;

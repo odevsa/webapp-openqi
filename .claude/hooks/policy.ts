@@ -2,6 +2,7 @@
 
 const generatedPaths = [
 	/^src\/lib\/paraglide\//,
+	/^static\/banks\//,
 	/^build\//,
 	/^storybook-static\//,
 	/^\.svelte-kit\//,

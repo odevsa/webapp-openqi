@@ -32,3 +32,5 @@ project.inlang/cache/
 /storybook-static
 # Playwright
 playwright-report
+# Question banks
+/static/banks
