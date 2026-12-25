@@ -1,8 +1,7 @@
 <script lang="ts">
 	import type { Example, Statements } from '#lib/domain/test/question-bank.ts';
 	import Button from '../atoms/Button.svelte';
-	import OptionGroup from '../molecules/OptionGroup.svelte';
-	import Prompt from '../molecules/Prompt.svelte';
+	import SolvedExample from '../molecules/SolvedExample.svelte';
 
 	interface Props {
 		/** Position of the section in the test and its size. */
@@ -48,19 +47,13 @@
 		<p class="text-pretty text-muted">{advice}</p>
 		<div class="pt-2"><Button onclick={onstart}>{startLabel}</Button></div>
 	</div>
-	<section class="space-y-4 rounded-panel border border-border bg-surface p-4 sm:p-6">
-		<h2 class="font-semibold">{exampleTitle}</h2>
-		<div class="mx-auto max-w-64">
-			<Prompt content={example.prompt} statement={statements[example.id]} {figureLabel} />
-		</div>
-		<OptionGroup
-			label={optionsLabel}
-			{optionLabel}
-			options={example.options}
-			{statements}
-			value={example.solutionId}
-			readonly
-		/>
-		<p class="text-pretty">{explanation}</p>
-	</section>
+	<SolvedExample
+		title={exampleTitle}
+		{example}
+		{explanation}
+		{statements}
+		{figureLabel}
+		{optionsLabel}
+		{optionLabel}
+	/>
 </div>

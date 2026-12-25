@@ -61,6 +61,9 @@
 			{:else}
 				<Button href={testUrl}>{m.home_start()}</Button>
 			{/if}
+			<Button variant="ghost" href={pageUrl('/how-it-works/', testMode.active)}>
+				{m.how_title()}
+			</Button>
 		</div>
 		<p class="text-sm text-muted">{m.home_privacy()}</p>
 	</div>

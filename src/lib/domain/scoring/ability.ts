@@ -5,8 +5,14 @@ export interface Ability {
 	standardError: number;
 }
 
-const gridSize = 81;
-const grid = Array.from({ length: gridSize }, (_, index) => (index - 40) / 10);
+/** Abilities that the estimation considers, at the same distance from each other. */
+export const abilityGrid = { minimum: -4, maximum: 4, points: 81 };
+
+const pointsPerUnit = (abilityGrid.points - 1) / (abilityGrid.maximum - abilityGrid.minimum);
+const grid = Array.from(
+	{ length: abilityGrid.points },
+	(_, index) => (index + abilityGrid.minimum * pointsPerUnit) / pointsPerUnit
+);
 const logPrior = grid.map((theta) => (-theta * theta) / 2);
 
 /**

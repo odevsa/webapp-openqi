@@ -13,6 +13,8 @@ export interface SessionStore {
 	/** Items shown in any attempt. */
 	readSeen(): ReadonlySet<string>;
 	addSeen(itemId: string): void;
+	/** Erases the test and the items shown in any attempt. */
+	eraseAll(): void;
 }
 
 export interface QuestionSource {
@@ -20,6 +22,8 @@ export interface QuestionSource {
 	/** Statements of the bank and of the examples in the current language. */
 	loadStatements(): Promise<Statements>;
 	loadExamples(): Promise<Example[]>;
+	/** Statements of the examples only, for pages that do not need the bank. */
+	loadExampleStatements(): Promise<Statements>;
 }
 
 export type Scorer = (submission: Submission, bankVersion: string) => Promise<Score>;

@@ -40,7 +40,8 @@ const answerKey: AnswerKey = Object.fromEntries(
 const questions: QuestionSource = {
 	loadBank: () => Promise.resolve(bank),
 	loadStatements: () => Promise.resolve({}),
-	loadExamples: () => Promise.resolve([])
+	loadExamples: () => Promise.resolve([]),
+	loadExampleStatements: () => Promise.resolve({})
 };
 const score = (submission: Parameters<typeof scoreSubmission>[0]) =>
 	Promise.resolve(scoreSubmission(submission, answerKey));
@@ -58,7 +59,11 @@ beforeEach(() => {
 		write: (session) => (saved = structuredClone(session)),
 		clear: () => (saved = null),
 		readSeen: () => seen,
-		addSeen: (id) => seen.add(id)
+		addSeen: (id) => seen.add(id),
+		eraseAll: () => {
+			saved = null;
+			seen.clear();
+		}
 	};
 });
 

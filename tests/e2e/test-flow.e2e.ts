@@ -1,5 +1,5 @@
-import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
+import { expectAccessible } from './expect-accessible.ts';
 import { answerQuestion, answerQuestions, nextButton, openQuestion } from './take-test.ts';
 
 test.setTimeout(60_000);
@@ -11,15 +11,6 @@ async function start(page: Page, address = '/?test') {
 	await page.getByRole('link', { name: 'Start the test' }).click();
 	await expect(page.getByRole('heading', { name: 'Matrices' })).toBeVisible();
 }
-
-const expectAccessible = async (page: Page) => {
-	await page.evaluate(() => Promise.all(document.getAnimations().map((a) => a.finished)));
-	expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
-	const overflow = await page.evaluate(
-		() => document.documentElement.scrollWidth - document.documentElement.clientWidth
-	);
-	expect(overflow).toBe(0);
-};
 
 test('takes the whole test and shows the IQ of levels 1 to 3', async ({ page }) => {
 	const requests: string[] = [];

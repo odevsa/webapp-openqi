@@ -12,13 +12,14 @@
 	import ScoreSummary from '#lib/components/organisms/ScoreSummary.svelte';
 	import { closestPeople } from '#lib/domain/scoring/famous-people.ts';
 	import { averageBand, bandOf } from '#lib/domain/scoring/score-band.ts';
-	import { displayedIqRange, toDisplayedScore } from '#lib/domain/scoring/score-display.ts';
-	import { iqMean } from '#lib/domain/scoring/score.ts';
+	import { toDisplayedScore } from '#lib/domain/scoring/score-display.ts';
 	import { loadFamousPeople } from '#lib/infrastructure/famous-people/file-famous-people.ts';
 	import { bankFor, isTestMode } from '#lib/infrastructure/test/bank-files.ts';
 	import { environmentFor } from '#lib/infrastructure/test/environment.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { getLocale } from '#lib/paraglide/runtime.js';
+	import { describeCurve } from '../describe-curve.ts';
+	import { formatNumber } from '../format-number.ts';
 	import { pageUrl } from '../navigation.ts';
 
 	let result = $state.raw<TestResult>();
@@ -27,9 +28,6 @@
 	let content = $state<HTMLElement>();
 
 	const shown = $derived(result && toDisplayedScore(result.score));
-
-	const format = (value: number, digits: number) =>
-		new Intl.NumberFormat(getLocale(), { maximumFractionDigits: digits }).format(value);
 
 	const scoreText = $derived.by(() => {
 		if (!shown) return '';
@@ -41,7 +39,7 @@
 	const sentencePercentile = $derived.by(() => {
 		if (!shown) return '';
 		const isNearAnEnd = shown.percentile < 1 || shown.percentile > 99;
-		return format(shown.percentile, isNearAnEnd ? 1 : 0);
+		return formatNumber(shown.percentile, isNearAnEnd ? 1 : 0);
 	});
 
 	/** Beyond the limits, the exact score is unknown, so nobody can be close to it. */
@@ -99,19 +97,13 @@
 					sentence={m.result_sentence({ percentile: sentencePercentile })}
 					details={[
 						{ label: m.result_interval(), value: m.result_interval_value(shown.interval) },
-						{ label: m.result_percentile(), value: format(shown.percentile, 1) }
+						{ label: m.result_percentile(), value: formatNumber(shown.percentile, 1) }
 					]}
 				/>
 				<NormalCurve
 					iq={shown.iq}
 					interval={shown.interval}
-					description={m.curve_description({
-						...displayedIqRange,
-						...shown.interval,
-						mean: iqMean,
-						iq: scoreText,
-						percentile: format(shown.percentile, 1)
-					})}
+					description={describeCurve(shown, scoreText)}
 				/>
 			</div>
 			<div class="space-y-3">
@@ -152,7 +144,12 @@
 					}))}
 				/>
 			{/if}
-			<Button variant="secondary" onclick={() => (confirming = true)}>{m.result_redo()}</Button>
+			<div class="flex flex-wrap gap-3">
+				<Button variant="secondary" onclick={() => (confirming = true)}>{m.result_redo()}</Button>
+				<Button variant="ghost" href={pageUrl('/how-it-works/', isTestMode(page.url))}>
+					{m.how_title()}
+				</Button>
+			</div>
 		</div>
 	{/if}
 </div>

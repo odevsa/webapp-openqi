@@ -1,4 +1,6 @@
 <script lang="ts">
+	import TextLink from '../atoms/TextLink.svelte';
+
 	interface Props {
 		title: string;
 		description: string;
@@ -28,13 +30,9 @@
 				<span class="font-mono text-xl font-medium">{iq}</span>
 				<span class="text-sm">{kind}</span>
 				<span class="text-sm text-muted">{scale}</span>
-				<a
-					href={source.url}
-					rel="external noreferrer"
-					class="mt-auto pt-2 text-sm text-primary underline underline-offset-4 hover:text-primary-hover"
-				>
-					{source.label}
-				</a>
+				<p class="mt-auto pt-2 text-sm">
+					<TextLink href={source.url} external>{source.label}</TextLink>
+				</p>
 			</li>
 		{/each}
 	</ul>

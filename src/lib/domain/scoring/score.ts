@@ -4,7 +4,7 @@ import { normalCumulative } from './normal.ts';
 export const iqMean = 100;
 export const iqStandardDeviation = 15;
 /** Standard errors on each side of the estimate in a 95% interval. */
-const intervalWidth = 1.96;
+export const intervalWidth = 1.96;
 
 export interface Score extends Ability {
 	iq: number;

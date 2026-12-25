@@ -1,6 +1,6 @@
 import type { QuestionSource, Scorer, SessionStore } from '#lib/application/ports.ts';
 import { createWorkerScorer } from '#lib/infrastructure/scoring/worker-scorer.ts';
-import { bankFor, type BankId, type PageUrl } from './bank-files.ts';
+import { bankFor, bankIds, type BankId, type PageUrl } from './bank-files.ts';
 import { createBrowserSessionStore } from './browser-session-store.ts';
 import { createFileQuestionSource } from './file-question-source.ts';
 
@@ -12,9 +12,8 @@ export interface TestEnvironment {
 
 const environments = new Map<BankId, TestEnvironment>();
 
-/** Adapters of the bank chosen by the address. Pages share them, and so the progress in memory. */
-export function environmentFor(url: PageUrl): TestEnvironment {
-	const bankId = bankFor(url);
+/** Pages share the adapters of a bank, and so the progress in memory. */
+function environmentOf(bankId: BankId): TestEnvironment {
 	const existing = environments.get(bankId);
 	if (existing) return existing;
 	const created = {
@@ -25,3 +24,10 @@ export function environmentFor(url: PageUrl): TestEnvironment {
 	environments.set(bankId, created);
 	return created;
 }
+
+/** Adapters of the bank chosen by the address. */
+export const environmentFor = (url: PageUrl) => environmentOf(bankFor(url));
+
+/** Erases the tests of every bank from this browser. */
+export const eraseSavedTests = () =>
+	bankIds.forEach((bankId) => environmentOf(bankId).store.eraseAll());

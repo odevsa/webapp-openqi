@@ -1,7 +1,7 @@
-import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { storageKeys } from '../../src/lib/infrastructure/preferences/boot-script.ts';
 import { themes } from '../../src/lib/styles/themes.ts';
+import { expectAccessible } from './expect-accessible.ts';
 
 const pages = [
 	{ path: '/', lang: 'en', settings: 'Settings', language: 'Language' },
@@ -18,15 +18,6 @@ for (const { path, lang, settings, language } of pages) {
 				if (message.type() === 'error') errors.push(message.text());
 			});
 			page.on('pageerror', (error) => errors.push(error.message));
-			const expectAccessible = async () => {
-				await page.evaluate(() => Promise.all(document.getAnimations().map((a) => a.finished)));
-				const { violations } = await new AxeBuilder({ page }).analyze();
-				expect(violations).toEqual([]);
-				const overflow = await page.evaluate(
-					() => document.documentElement.scrollWidth - document.documentElement.clientWidth
-				);
-				expect(overflow).toBe(0);
-			};
 			await page.addInitScript(([key, value]) => localStorage.setItem(key, value), [
 				storageKeys.theme,
 				id
@@ -36,12 +27,12 @@ for (const { path, lang, settings, language } of pages) {
 			await expect(html(page)).toHaveAttribute('lang', lang);
 			await expect(html(page)).toHaveAttribute('data-theme', id);
 			await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
-			await expectAccessible();
+			await expectAccessible(page);
 
 			await page.getByRole('button', { name: settings }).click();
 			await page.getByRole('combobox', { name: language }).click();
 			await expect(page.getByRole('listbox', { name: language })).toBeVisible();
-			await expectAccessible();
+			await expectAccessible(page);
 			expect(errors).toEqual([]);
 		});
 	}

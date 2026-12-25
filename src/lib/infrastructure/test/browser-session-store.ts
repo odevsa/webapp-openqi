@@ -43,6 +43,14 @@ export function createBrowserSessionStore(bankId: BankId): SessionStore {
 		);
 	}
 
+	function erase(key: string): void {
+		memory.delete(key);
+		access(
+			() => localStorage.removeItem(key),
+			() => undefined
+		);
+	}
+
 	function readSeen(): Set<string> {
 		const seen = parse(read(keys.seen) ?? '[]');
 		return new Set(Array.isArray(seen) ? seen.filter((id) => typeof id === 'string') : []);
@@ -58,13 +66,8 @@ export function createBrowserSessionStore(bankId: BankId): SessionStore {
 			return saved === null ? null : parse(saved);
 		},
 		write: (session) => write(keys.session, session),
-		clear() {
-			memory.delete(keys.session);
-			access(
-				() => localStorage.removeItem(keys.session),
-				() => undefined
-			);
-		},
+		clear: () => erase(keys.session),
+		eraseAll: () => Object.values(keys).forEach(erase),
 		readSeen,
 		addSeen(itemId) {
 			const seen = readSeen();

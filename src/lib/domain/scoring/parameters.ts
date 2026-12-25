@@ -59,7 +59,8 @@ function parseItem(value: unknown, path: string): ItemParameters {
 	};
 }
 
-function parseGeneral(value: unknown): GeneralParameters {
+/** Reads the parameters that every item without its own ones uses. */
+export function parseGeneralParameters(value: unknown): GeneralParameters {
 	const fields = fieldsAt(value, 'general');
 	const difficulties = fieldsAt(fields.difficultyByLevel, 'general.difficultyByLevel');
 	const guessing = fieldsAt(fields.guessingBySection, 'general.guessingBySection');
@@ -92,7 +93,7 @@ export function parseParameterFile(value: unknown): ParameterFile {
 	return {
 		version: numberAt(fields, 'version', 'file'),
 		status,
-		general: parseGeneral(fields.general),
+		general: parseGeneralParameters(fields.general),
 		items
 	};
 }

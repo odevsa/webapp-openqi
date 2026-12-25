@@ -2,7 +2,8 @@ import { asset } from '$app/paths';
 import type { AssetPath } from '$app/types';
 import { usesFictitiousItems } from '#lib/infrastructure/config/build-mode.ts';
 
-export type BankId = 'real' | 'fictitious';
+export const bankIds = ['real', 'fictitious'] as const;
+export type BankId = (typeof bankIds)[number];
 
 /** The part of a URL that chooses the bank. SvelteKit gives a read-only URL. */
 export interface PageUrl {

@@ -34,6 +34,7 @@ function once<T>(load: () => Promise<T>): () => Promise<T> {
 export function createFileQuestionSource(bankId: BankId): QuestionSource {
 	const statementsOf = (directory: string) =>
 		download<Statements>(`${directory}/statements.${getLocale()}.json`);
+	const loadExampleStatements = once(() => statementsOf('examples'));
 	return {
 		loadBank: once(async () => {
 			const bank = await download<QuestionBank>(`${bankId}/questions.json`);
@@ -42,9 +43,10 @@ export function createFileQuestionSource(bankId: BankId): QuestionSource {
 			return bank;
 		}),
 		loadStatements: once(async () => {
-			const [items, examples] = await Promise.all([statementsOf(bankId), statementsOf('examples')]);
+			const [items, examples] = await Promise.all([statementsOf(bankId), loadExampleStatements()]);
 			return { ...items, ...examples };
 		}),
-		loadExamples: once(() => download<Example[]>('examples/questions.json'))
+		loadExamples: once(() => download<Example[]>('examples/questions.json')),
+		loadExampleStatements
 	};
 }
