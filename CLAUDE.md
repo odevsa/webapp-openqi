@@ -28,17 +28,17 @@ Web app estático (SvelteKit 3, Svelte 5, TypeScript) que aplica 60 questões so
 
 ## Comandos
 
-| Ação                 | Comando                                                               |
-| -------------------- | --------------------------------------------------------------------- |
-| Preparar             | `npm run setup`                                                       |
-| Executar             | `npm run dev` ou `npm run storybook`                                  |
-| Gerar questões       | `npm run items:generate`                                              |
-| Testar               | `npm run test:unit`, `npm run test:e2e`                               |
-| Verificação rápida   | `npm run verify:quick`                                                |
-| Verificação completa | `npm run verify`                                                      |
-| Compilar             | `npm run build:preview` (base fictícia) ou `npm run build` (produção) |
+| Ação                 | Comando                                                                 |
+| -------------------- | ----------------------------------------------------------------------- |
+| Preparar             | `npm run setup`                                                         |
+| Executar             | `npm run dev` ou `npm run storybook`                                    |
+| Gerar questões       | `npm run items:generate`                                                |
+| Testar               | `npm run test:unit`, `npm run test:e2e`                                 |
+| Verificação rápida   | `npm run verify:quick`                                                  |
+| Verificação completa | `npm run verify`                                                        |
+| Compilar             | `npm run build` (publicação) ou `npm run build:preview` (base fictícia) |
 
-O `build` de produção falha de propósito até o banco ter 300 itens aprovados ([ADR 0007](docs/adr/0007-builds-de-producao-e-preview.md)).
+Até o banco ter 300 itens aprovados, o `build` gera a versão de demonstração ([ADR 0010](docs/adr/0010-publicar-demonstracao-ate-o-banco-completo.md)).
 
 ## Trabalho
 

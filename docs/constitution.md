@@ -59,7 +59,7 @@ Uma funcionalidade só está pronta quando:
 
 - atende aos critérios de aceite da especificação;
 - respeita as camadas, sem duplicação nem solução ad hoc não aprovada;
-- passa em formatação, lint, tipos, testes e build, com execução real e não presumida. Até o banco estar completo, vale o `build:preview` ([ADR 0007](adr/0007-builds-de-producao-e-preview.md));
+- passa em formatação, lint, tipos, testes e build, com execução real e não presumida. Até o banco estar completo, vale a versão de demonstração ([ADR 0010](adr/0010-publicar-demonstracao-ate-o-banco-completo.md));
 - reutiliza ou estende os componentes existentes;
 - funciona nos temas light e dark, em inglês e português, no celular e no desktop, e por teclado;
 - não expõe gabarito nem pistas no build;

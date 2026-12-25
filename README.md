@@ -81,18 +81,18 @@ Add `?test` to the address to use the fictitious bank, where the options say "Co
 
 ## Development & Building
 
-| Command                  | Description                                                       |
-| :----------------------- | :---------------------------------------------------------------- |
-| `npm run dev`            | Run the app in development mode                                   |
-| `npm run storybook`      | Open the component catalog                                        |
-| `npm run items:generate` | Generate the question files                                       |
-| `npm run test:unit`      | Run the unit and component tests                                  |
-| `npm run test:e2e`       | Build the app and run the end-to-end tests                        |
-| `npm run format`         | Format the code                                                   |
-| `npm run verify:quick`   | Check formatting, lint, types, translations and unit tests        |
-| `npm run verify`         | Run every check; must pass before a change is done                |
-| `npm run build:preview`  | Build into `build/` with the fictitious bank and a notice         |
-| `npm run build`          | Production build; fails until the 300 real questions are approved |
+| Command                  | Description                                                    |
+| :----------------------- | :------------------------------------------------------------- |
+| `npm run dev`            | Run the app in development mode                                |
+| `npm run storybook`      | Open the component catalog                                     |
+| `npm run items:generate` | Generate the question files                                    |
+| `npm run test:unit`      | Run the unit and component tests                               |
+| `npm run test:e2e`       | Build the app and run the end-to-end tests                     |
+| `npm run format`         | Format the code                                                |
+| `npm run verify:quick`   | Check formatting, lint, types, translations and unit tests     |
+| `npm run verify`         | Run every check; must pass before a change is done             |
+| `npm run build:preview`  | Build with the fictitious bank and a notice, whatever the bank |
+| `npm run build`          | Build to publish; a demo until the 300 questions are approved  |
 
 The scoring and the rules of the test are pure code, separate from the interface. Read the [architecture decisions](docs/adr/README.md) to find your way around. The project documentation is in Portuguese.
 

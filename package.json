@@ -12,7 +12,7 @@
 		"setup": "npm ci && playwright install chromium",
 		"dev": "vite dev",
 		"storybook": "storybook dev -p 6006",
-		"build": "node tools/build/assert-production-bank.ts && npm run items:generate && vite build && npm run build:scan",
+		"build": "npm run items:generate && node tools/build/build-app.ts && npm run build:scan",
 		"build:preview": "npm run items:generate && vite build --mode preview-bank && npm run build:scan",
 		"build:scan": "node tools/build/scan-build.ts build",
 		"build:storybook": "storybook build --quiet --disable-telemetry",
