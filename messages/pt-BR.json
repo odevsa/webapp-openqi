@@ -107,6 +107,13 @@
 	"limits_title": "Limites deste resultado",
 	"limits_description": "A pontuação mede raciocínio e não é ajustada por idade. O QI total de uma avaliação profissional também inclui velocidade de processamento, memória de trabalho e compreensão verbal.",
 	"disclaimer": "Este resultado é apenas para curiosidade e não é um diagnóstico. Para uma avaliação completa, procure um psicólogo ou neuropsicólogo. Se tiver preocupações com a saúde, procure também um médico.",
+	"famous_title": "Pessoas conhecidas com pontuação parecida",
+	"famous_description": "É só uma curiosidade. Os testes e as escalas são diferentes deste, então os números não são diretamente comparáveis. As estimativas históricas foram deduzidas de biografias: essas pessoas nunca fizeram um teste.",
+	"famous_type_reportedTest": "Teste relatado",
+	"famous_type_selfReported": "Autodeclarado",
+	"famous_type_historicalEstimate": "Estimativa histórica",
+	"famous_iq": "QI {iq}",
+	"famous_source": "Fonte: {title}",
 	"result_redo": "Refazer o teste",
 	"redo_title": "Refazer o teste?",
 	"redo_description": "Este resultado será apagado. A pontuação tende a subir com a prática, então um segundo resultado pode ser maior sem mudança de capacidade."

@@ -107,6 +107,13 @@
 	"limits_title": "Limits of this result",
 	"limits_description": "The score measures reasoning, and is not adjusted for age. The full IQ of a professional assessment also includes processing speed, working memory and verbal comprehension.",
 	"disclaimer": "This result is only for curiosity and is not a diagnosis. For a complete assessment, see a psychologist or neuropsychologist. If you have health concerns, also see a doctor.",
+	"famous_title": "Well-known people with a similar score",
+	"famous_description": "This is only for curiosity. The tests and scales differ from this one, so the numbers are not directly comparable. The historical estimates were inferred from biographies: those people never took a test.",
+	"famous_type_reportedTest": "Reported test",
+	"famous_type_selfReported": "Self-reported",
+	"famous_type_historicalEstimate": "Historical estimate",
+	"famous_iq": "IQ {iq}",
+	"famous_source": "Source: {title}",
 	"result_redo": "Take the test again",
 	"redo_title": "Take the test again?",
 	"redo_description": "This result will be erased. Scores tend to rise with practice, so a second result may be higher without a change in ability."

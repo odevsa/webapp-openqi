@@ -42,6 +42,13 @@ test('takes the whole test and shows the IQ of levels 1 to 3', async ({ page }) 
 	await expect(page.getByText('Many answers took less than 3 seconds')).toBeVisible();
 	await expect(page.getByText('have not been tested yet')).toBeVisible();
 	await expect(page.getByText('is not a diagnosis')).toBeVisible();
+	const people = page.getByRole('listitem');
+	await expect(people).toHaveText([
+		/J\. D\. Salinger.*IQ 104.*Reported test/s,
+		/Miguel de Cervantes.*IQ 110.*Historical estimate/s
+	]);
+	await expect(people.getByRole('link', { name: /^Source: / })).toHaveCount(2);
+	expect(new Set(requests.map((url) => new URL(url).origin)).size).toBe(1);
 	expect(requests.filter(isAnswerKey)).toHaveLength(1);
 	expect(errors).toEqual([]);
 	await expectAccessible(page);
@@ -177,6 +184,7 @@ test('keeps the answers when the answer key fails to download', async ({ page, c
 	await expect(page.getByRole('alert')).toContainText('could not be calculated');
 	await page.getByRole('button', { name: 'Try again' }).click();
 	await expect(page.getByText('145 or more', { exact: true })).toBeVisible();
+	await expect(page.getByText('Well-known people')).toBeHidden();
 });
 
 test('works in memory when the browser blocks storage', async ({ page }) => {

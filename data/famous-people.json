@@ -1,0 +1,243 @@
+{
+	"sources": {
+		"cox-1926": {
+			"type": "historicalEstimate",
+			"scale": {
+				"pt-BR": "escala Stanford-Binet, para os 17 a 26 anos",
+				"en": "Stanford-Binet scale, for ages 17 to 26"
+			},
+			"title": "Cox, The Early Mental Traits of Three Hundred Geniuses (1926)",
+			"url": "https://archive.org/details/geneticstudiesof011555mbp"
+		},
+		"spiegel-1987": {
+			"type": "reportedTest",
+			"scale": {
+				"pt-BR": "testes de Eysenck; em outro teste do mesmo estudo, 123",
+				"en": "Eysenck tests; 123 on another test of the same study"
+			},
+			"title": "Der Spiegel 52/1987, Genieblitze und Blackouts",
+			"url": "https://www.spiegel.de/politik/genieblitze-und-blackouts-a-1a1cbaba-0002-0001-0000-000013526693"
+		},
+		"psychology-today-2011": {
+			"type": "reportedTest",
+			"scale": {
+				"pt-BR": "teste escolar, escala não informada",
+				"en": "school test, scale not stated"
+			},
+			"title": "Psychology Today (2011), Polymath Physicist Richard Feynman’s “Low” IQ",
+			"url": "https://www.psychologytoday.com/us/blog/finding-the-next-einstein/201112/polymath-physicist-richard-feynmans-low-iq-and-finding-another"
+		},
+		"reeves-2006": {
+			"type": "reportedTest",
+			"scale": {
+				"pt-BR": "teste antes do ensino médio, escala não informada",
+				"en": "test before high school, scale not stated"
+			},
+			"title": "Thomas Reeves, Presidential IQ (History News Network, 2006)",
+			"url": "https://historynewsnetwork.org/blog/31513"
+		},
+		"time-1961": {
+			"type": "reportedTest",
+			"scale": {
+				"pt-BR": "teste escolar, escala não informada",
+				"en": "school test, scale not stated"
+			},
+			"title": "Time (1961), Sonny",
+			"url": "https://content.time.com/time/subscriber/article/0,33009,938775-8,00.html"
+		}
+	},
+	"people": [
+		{
+			"name": {
+				"pt-BR": "J. D. Salinger",
+				"en": "J. D. Salinger"
+			},
+			"iq": 104,
+			"source": "time-1961"
+		},
+		{
+			"name": {
+				"pt-BR": "Miguel de Cervantes",
+				"en": "Miguel de Cervantes"
+			},
+			"iq": 110,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "James Cook",
+				"en": "James Cook"
+			},
+			"iq": 115,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "John F. Kennedy",
+				"en": "John F. Kennedy"
+			},
+			"iq": 119,
+			"source": "reeves-2006"
+		},
+		{
+			"name": {
+				"pt-BR": "Richard Feynman",
+				"en": "Richard Feynman"
+			},
+			"iq": 125,
+			"source": "psychology-today-2011"
+		},
+		{
+			"name": {
+				"pt-BR": "Hans Christian Andersen",
+				"en": "Hans Christian Andersen"
+			},
+			"iq": 125,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Jean-Jacques Rousseau",
+				"en": "Jean-Jacques Rousseau"
+			},
+			"iq": 125,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Nicolau Copérnico",
+				"en": "Nicolaus Copernicus"
+			},
+			"iq": 130,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Molière",
+				"en": "Molière"
+			},
+			"iq": 130,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Jonathan Swift",
+				"en": "Jonathan Swift"
+			},
+			"iq": 130,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Garry Kasparov",
+				"en": "Garry Kasparov"
+			},
+			"iq": 135,
+			"source": "spiegel-1987"
+		},
+		{
+			"name": {
+				"pt-BR": "Rembrandt",
+				"en": "Rembrandt"
+			},
+			"iq": 135,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "George Washington",
+				"en": "George Washington"
+			},
+			"iq": 135,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Simón Bolívar",
+				"en": "Simón Bolívar"
+			},
+			"iq": 135,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Charles Darwin",
+				"en": "Charles Darwin"
+			},
+			"iq": 140,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Ludwig van Beethoven",
+				"en": "Ludwig van Beethoven"
+			},
+			"iq": 140,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Abraham Lincoln",
+				"en": "Abraham Lincoln"
+			},
+			"iq": 140,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Johann Sebastian Bach",
+				"en": "Johann Sebastian Bach"
+			},
+			"iq": 140,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Joseph Haydn",
+				"en": "Joseph Haydn"
+			},
+			"iq": 140,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Immanuel Kant",
+				"en": "Immanuel Kant"
+			},
+			"iq": 145,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Benjamin Franklin",
+				"en": "Benjamin Franklin"
+			},
+			"iq": 145,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Honoré de Balzac",
+				"en": "Honoré de Balzac"
+			},
+			"iq": 145,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "Carlos Lineu",
+				"en": "Carl Linnaeus"
+			},
+			"iq": 145,
+			"source": "cox-1926"
+		},
+		{
+			"name": {
+				"pt-BR": "George Sand",
+				"en": "George Sand"
+			},
+			"iq": 150,
+			"source": "cox-1926"
+		}
+	]
+}

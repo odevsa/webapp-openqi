@@ -30,6 +30,7 @@
 - **Balanced Tests**: Each test draws 60 questions from a bank of 300, with fixed amounts per section and difficulty level. Five attempts in a row do not repeat a question.
 - **Item Response Theory**: Three-parameter logistic model with EAP estimation, checked against reference vectors and a simulation of 20 thousand people.
 - **Honest Results**: IQ, 95% interval and percentile on the normal curve, a plain explanation, and clear notices about what the number cannot tell.
+- **Famous People**: Well-known people with a similar score, only with a checked source, and always saying if it was a test or a historical estimate.
 - **No Time Limit**: The test measures reasoning, not speed. Progress is saved in the browser, so you can stop and continue later.
 - **Private**: Nothing leaves your browser, and the app makes no request to third parties.
 - **Accessible**: The whole test can be taken with the keyboard, from 320 px wide screens up.

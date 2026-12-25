@@ -7,11 +7,14 @@
 	import Notice from '#lib/components/atoms/Notice.svelte';
 	import ConfirmDialog from '#lib/components/molecules/ConfirmDialog.svelte';
 	import MessagePanel from '#lib/components/molecules/MessagePanel.svelte';
+	import FamousPeople from '#lib/components/organisms/FamousPeople.svelte';
 	import NormalCurve from '#lib/components/organisms/NormalCurve.svelte';
 	import ScoreSummary from '#lib/components/organisms/ScoreSummary.svelte';
+	import { closestPeople } from '#lib/domain/scoring/famous-people.ts';
 	import { averageBand, bandOf } from '#lib/domain/scoring/score-band.ts';
 	import { displayedIqRange, toDisplayedScore } from '#lib/domain/scoring/score-display.ts';
 	import { iqMean } from '#lib/domain/scoring/score.ts';
+	import { loadFamousPeople } from '#lib/infrastructure/famous-people/file-famous-people.ts';
 	import { bankFor, isTestMode } from '#lib/infrastructure/test/bank-files.ts';
 	import { environmentFor } from '#lib/infrastructure/test/environment.ts';
 	import { m } from '#lib/paraglide/messages.js';
@@ -40,6 +43,11 @@
 		const isNearAnEnd = shown.percentile < 1 || shown.percentile > 99;
 		return format(shown.percentile, isNearAnEnd ? 1 : 0);
 	});
+
+	/** Beyond the limits, the exact score is unknown, so nobody can be close to it. */
+	const famousPeople = $derived(
+		!shown || shown.limit ? [] : closestPeople(loadFamousPeople(getLocale()), shown.iq)
+	);
 
 	async function load() {
 		failed = false;
@@ -131,6 +139,19 @@
 					<p class="text-muted">{m.limits_description()}</p>
 				</section>
 			</div>
+			{#if famousPeople.length > 0}
+				<FamousPeople
+					title={m.famous_title()}
+					description={m.famous_description()}
+					people={famousPeople.map(({ name, iq, type, scale, source }) => ({
+						name,
+						iq: m.famous_iq({ iq }),
+						kind: m[`famous_type_${type}`](),
+						scale,
+						source: { label: m.famous_source({ title: source.title }), url: source.url }
+					}))}
+				/>
+			{/if}
 			<Button variant="secondary" onclick={() => (confirming = true)}>{m.result_redo()}</Button>
 		</div>
 	{/if}
