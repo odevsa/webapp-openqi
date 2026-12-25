@@ -1,6 +1,5 @@
 import { expect, test } from '@playwright/test';
 import { expectAccessible } from './expect-accessible.ts';
-import { answerQuestions } from './take-test.ts';
 
 for (const { path, link, title, formulas } of [
 	{
@@ -43,26 +42,6 @@ for (const { path, link, title, formulas } of [
 			expect(new Set(requests.map((url) => new URL(url).origin)).size).toBe(1);
 			expect(errors).toEqual([]);
 		});
-
-test('erases the saved test after a confirmation and keeps the theme', async ({ page }) => {
-	await page.goto('/?test');
-	await page.evaluate(() => localStorage.setItem('openqi.theme', 'dark'));
-	await page.getByRole('link', { name: 'Start the test' }).click();
-	await answerQuestions(page, { to: 1 });
-	await page.goto('/how-it-works/?test');
-	const erase = page.getByRole('button', { name: 'Erase test data' });
-	await erase.click();
-	await page.getByRole('button', { name: 'Cancel' }).last().click();
-	await expect(page.getByText('was erased from this browser')).toBeHidden();
-	await erase.click();
-	await page.getByRole('dialog').getByRole('button', { name: 'Erase test data' }).click();
-	await expect(page.getByText('was erased from this browser')).toBeVisible();
-	expect(await page.evaluate(() => Object.keys(localStorage))).toEqual(['openqi.theme']);
-
-	await page.getByRole('link', { name: 'Back to the start' }).click();
-	await expect(page).toHaveURL(/\/\?test$/);
-	await expect(page.getByRole('link', { name: 'Start the test' })).toBeVisible();
-});
 
 test('offers to try again when the examples fail to download', async ({ page }) => {
 	await page.route('**/banks/examples/questions.json', (route) => route.abort(), { times: 1 });

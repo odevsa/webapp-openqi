@@ -1,6 +1,5 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
-	import { goto } from '$app/navigation';
+	import { afterNavigate, goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import { findSavedTest } from '#lib/application/take-test.ts';
 	import Button from '#lib/components/atoms/Button.svelte';
@@ -17,7 +16,8 @@
 	let canSave = $state(true);
 	let confirming = $state(false);
 
-	onMount(() => {
+	// The data can also be erased with this page open.
+	afterNavigate(() => {
 		const { store } = environmentFor(page.url);
 		saved = findSavedTest(store);
 		canSave = store.isPersistent;
@@ -48,6 +48,11 @@
 		<h1 class="text-display text-balance">{m.home_title()}</h1>
 		<p class="text-lg text-pretty text-muted">{m.home_description()}</p>
 		{#if page.state.message === 'noResult'}<Notice>{m.no_result()}</Notice>{/if}
+		<div aria-live="polite" class="empty:hidden">
+			{#if page.state.message === 'testsErased'}
+				<Notice tone="success">{m.settings_erase_done()}</Notice>
+			{/if}
+		</div>
 		{#if saved === 'discarded'}<Notice tone="warning">{m.saved_discarded()}</Notice>{/if}
 		{#if !canSave}<Notice tone="warning">{m.storage_blocked()}</Notice>{/if}
 		{#if saved === 'inProgress'}<p class="font-medium">{m.home_in_progress()}</p>{/if}

@@ -16,6 +16,10 @@
 	"error_back_home": "Back to the start",
 	"settings_title": "Settings",
 	"settings_close": "Close settings",
+	"settings_erase": "Erase test data",
+	"settings_erase_title": "Erase the test data?",
+	"settings_erase_description": "The test in progress, the result and the list of questions you have seen will be erased. This cannot be undone. The language and the theme stay as they are; to erase them, choose Automatic in each one.",
+	"settings_erase_done": "The test data was erased from this browser.",
 	"theme_auto": "Automatic (system)",
 	"language_auto": "Automatic (system)",
 	"section_matrices": "Matrices",
@@ -171,11 +175,7 @@
 	"how_professional_title": "Difference from a professional assessment",
 	"how_professional_text": "Tests such as the WAIS are given individually by a qualified professional, with varied tasks and norms by age. The professional also considers the history of the person. This test does not replace that assessment and cannot be used for a diagnosis.",
 	"how_privacy_title": "Privacy",
-	"how_privacy_text": "The app is local-first: it runs in your browser and does not send your data. The browser keeps only the test in progress or finished, the list of questions you have seen and your choices of language and theme. You decide what to do with your data, such as exporting the result as an image.",
-	"how_erase": "Erase test data",
-	"how_erase_title": "Erase the test data?",
-	"how_erase_description": "The test in progress, the result and the list of questions you have seen will be erased. This cannot be undone. The language and the theme stay as they are; to erase them, choose Automatic in the settings.",
-	"how_erase_done": "The test data was erased from this browser.",
+	"how_privacy_text": "The app is local-first: it runs in your browser and does not send your data. The browser keeps only the test in progress or finished, the list of questions you have seen and your choices of language and theme. You decide what to do with your data, such as exporting the result as an image. To erase the test data, open the settings.",
 	"how_references_title": "References",
 	"how_references_text": "Studies that guide the kinds of question and the calculation. The questions of this test are original and do not come from them."
 }

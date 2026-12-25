@@ -21,7 +21,9 @@
 			open: true,
 			onclose: () => undefined,
 			language: setting('Language', ['English', 'Português']),
-			theme: setting('Theme', ['Light', 'Dark'])
+			theme: setting('Theme', ['Light', 'Dark']),
+			eraseLabel: 'Erase test data',
+			onerase: () => undefined
 		}
 	});
 </script>

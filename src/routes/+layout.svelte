@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import type { Path } from '$app/types';
@@ -6,6 +7,7 @@
 	import Button from '#lib/components/atoms/Button.svelte';
 	import Icon from '#lib/components/atoms/Icon.svelte';
 	import Notice from '#lib/components/atoms/Notice.svelte';
+	import ConfirmDialog from '#lib/components/molecules/ConfirmDialog.svelte';
 	import SettingsDialog from '#lib/components/organisms/SettingsDialog.svelte';
 	import SiteHeader from '#lib/components/organisms/SiteHeader.svelte';
 	import PageTemplate from '#lib/components/templates/PageTemplate.svelte';
@@ -19,6 +21,7 @@
 		type LocalePreference,
 		type ThemePreference
 	} from '#lib/infrastructure/preferences/preferences.ts';
+	import { eraseSavedTests } from '#lib/infrastructure/test/environment.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { baseLocale, locales, localizeHref, type Locale } from '#lib/paraglide/runtime.js';
 	import { themes } from '#lib/styles/themes.ts';
@@ -31,6 +34,7 @@
 
 	const testMode = createTestMode();
 	let settingsOpen = $state(false);
+	let confirmingErasure = $state(false);
 	let localePreference = $state<LocalePreference>(automatic);
 	let themePreference = $state<ThemePreference>(automatic);
 
@@ -67,6 +71,14 @@
 	function handleLocaleChange(preference: LocalePreference) {
 		localePreference = preference;
 		chooseLocale(preference, urlOf);
+	}
+
+	/** Leaves the current page, which could save again the test that it shows. */
+	async function eraseTests() {
+		eraseSavedTests();
+		confirmingErasure = false;
+		settingsOpen = false;
+		await goto(pageUrl('/', testMode.active), { state: { message: 'testsErased' } });
 	}
 </script>
 
@@ -116,4 +128,16 @@
 		options: themeOptions,
 		onchange: handleThemeChange
 	}}
+	eraseLabel={m.settings_erase()}
+	onerase={() => (confirmingErasure = true)}
+/>
+
+<ConfirmDialog
+	title={m.settings_erase_title()}
+	description={m.settings_erase_description()}
+	confirmLabel={m.settings_erase()}
+	cancelLabel={m.cancel()}
+	open={confirmingErasure}
+	onconfirm={eraseTests}
+	oncancel={() => (confirmingErasure = false)}
 />

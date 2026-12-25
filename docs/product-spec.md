@@ -222,7 +222,7 @@ Página própria, acessível do início e do resultado, em linguagem simples, co
 - O tempo: por que não há limite nem pontos por rapidez e como testes profissionais usam o tempo.
 - Limitações: calibração provisória, ausência de normas por idade, aplicação sem supervisão, efeito de prática e limites da proteção do gabarito.
 - Diferença para uma avaliação profissional: testes como o WAIS são aplicados individualmente por profissional habilitado, com subtestes variados e normas por idade.
-- Privacidade: o app é local-first, e a pessoa decide o que fazer com os dados dela, como exportar o resultado. Tem botão para apagar os dados salvos.
+- Privacidade: o app é local-first, e a pessoa decide o que fazer com os dados dela, como exportar o resultado. Indica onde apagar os dados salvos.
 - Referências com links conferidos na fonte: Condon e Revelle (2014), sobre o ICAR; Raven, sobre as Matrizes Progressivas; Carpenter, Just e Shell (1990), sobre as regras das matrizes; Koch e colaboradores (2022), sobre o OMIB; e uma obra de referência sobre TRI. Não invente referências, números ou citações.
 
 Critérios de aceite:
@@ -343,6 +343,7 @@ Veja [constitution.md](constitution.md).
 ### 9.4 Configurações e temas
 
 - Idioma e tema ficam em uma janela de configurações, aberta por um botão no cabeçalho de todas as telas. Abri-la durante o teste não perde o progresso.
+- A janela tem um botão para apagar os dados dos testes, com confirmação.
 
 - Comece com exatamente dois temas: light e dark.
 - Paleta inicial: proponha uma coerente com a direção visual.

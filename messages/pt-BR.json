@@ -16,6 +16,10 @@
 	"error_back_home": "Voltar ao início",
 	"settings_title": "Configurações",
 	"settings_close": "Fechar configurações",
+	"settings_erase": "Apagar dados dos testes",
+	"settings_erase_title": "Apagar os dados dos testes?",
+	"settings_erase_description": "O teste em andamento, o resultado e a lista de questões já vistas serão apagados. Não dá para desfazer. O idioma e o tema continuam como estão; para apagá-los, escolha Automático em cada um.",
+	"settings_erase_done": "Os dados dos testes foram apagados deste navegador.",
 	"theme_auto": "Automático (sistema)",
 	"language_auto": "Automático (sistema)",
 	"section_matrices": "Matrizes",
@@ -171,11 +175,7 @@
 	"how_professional_title": "Diferença para uma avaliação profissional",
 	"how_professional_text": "Testes como o WAIS são aplicados individualmente por um profissional habilitado, com tarefas variadas e normas por idade. O profissional também considera a história da pessoa. Este teste não substitui essa avaliação e não serve para diagnóstico.",
 	"how_privacy_title": "Privacidade",
-	"how_privacy_text": "O app é local-first: funciona no seu navegador e não envia seus dados. O navegador guarda só o teste em andamento ou concluído, a lista de questões que você já viu e suas escolhas de idioma e tema. Você decide o que fazer com seus dados, como exportar o resultado em uma imagem.",
-	"how_erase": "Apagar dados dos testes",
-	"how_erase_title": "Apagar os dados dos testes?",
-	"how_erase_description": "O teste em andamento, o resultado e a lista de questões já vistas serão apagados. Não dá para desfazer. O idioma e o tema continuam como estão; para apagá-los, escolha Automático nas configurações.",
-	"how_erase_done": "Os dados dos testes foram apagados deste navegador.",
+	"how_privacy_text": "O app é local-first: funciona no seu navegador e não envia seus dados. O navegador guarda só o teste em andamento ou concluído, a lista de questões que você já viu e suas escolhas de idioma e tema. Você decide o que fazer com seus dados, como exportar o resultado em uma imagem. Para apagar os dados dos testes, abra as configurações.",
 	"how_references_title": "Referências",
 	"how_references_text": "Estudos que orientam o tipo de questão e o cálculo. As questões deste teste são originais, não vêm deles."
 }

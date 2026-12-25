@@ -7,7 +7,7 @@ declare global {
 		// interface PageData {}
 		interface PageState {
 			/** Message for the start page after a redirect. */
-			message?: 'noResult';
+			message?: 'noResult' | 'testsErased';
 		}
 		// interface Platform {}
 	}

@@ -16,6 +16,7 @@ Idioma e tema saem do cabeçalho e vão para uma janela de configurações. Os d
 6. A lista do Select tem a mesma largura, borda, raio e altura de linha do campo, com os textos alinhados.
 7. Select e janela funcionam por teclado e seguem os padrões WAI-ARIA de combobox somente seleção e de diálogo modal. Esc fecha primeiro a lista e depois a janela, e o foco volta ao botão.
 8. Com o armazenamento bloqueado, a escolha de tema vale até recarregar, sem erro.
+9. Um botão apaga, após confirmação, o teste, o resultado e a lista de questões vistas. Idioma e tema são mantidos. Depois, o app volta ao Início com uma mensagem, para que a tela aberta não salve de novo o que foi apagado. Cancelar volta às configurações.
 
 ## Fora do escopo
 

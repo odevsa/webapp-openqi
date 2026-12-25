@@ -4,7 +4,6 @@
 	import Button from '#lib/components/atoms/Button.svelte';
 	import Notice from '#lib/components/atoms/Notice.svelte';
 	import TextLink from '#lib/components/atoms/TextLink.svelte';
-	import ConfirmDialog from '#lib/components/molecules/ConfirmDialog.svelte';
 	import SolvedExample from '#lib/components/molecules/SolvedExample.svelte';
 	import NormalCurve from '#lib/components/organisms/NormalCurve.svelte';
 	import { abilityGrid } from '#lib/domain/scoring/ability.ts';
@@ -26,7 +25,7 @@
 	} from '#lib/domain/test/blueprint.ts';
 	import type { Example, Statements } from '#lib/domain/test/question-bank.ts';
 	import { generalParameters } from '#lib/infrastructure/scoring/general-parameters.ts';
-	import { environmentFor, eraseSavedTests } from '#lib/infrastructure/test/environment.ts';
+	import { environmentFor } from '#lib/infrastructure/test/environment.ts';
 	import { m } from '#lib/paraglide/messages.js';
 	import { describeCurve } from '../describe-curve.ts';
 	import { formatNumber } from '../format-number.ts';
@@ -37,8 +36,6 @@
 	const testMode = createTestMode();
 	let loaded = $state.raw<{ examples: Example[]; statements: Statements }>();
 	let failed = $state(false);
-	let confirming = $state(false);
-	let erased = $state(false);
 
 	const sampleScore = toDisplayedScore(toScore({ theta: 0.5, standardError: 0.3 }));
 	const scale = { mean: iqMean, deviation: iqStandardDeviation };
@@ -105,12 +102,6 @@
 	}
 
 	onMount(loadExamples);
-
-	function erase() {
-		eraseSavedTests();
-		confirming = false;
-		erased = true;
-	}
 </script>
 
 <svelte:head>
@@ -226,10 +217,6 @@
 
 {#snippet privacy()}
 	<p>{m.how_privacy_text()}</p>
-	<Button variant="secondary" onclick={() => (confirming = true)}>{m.how_erase()}</Button>
-	<div role="status">
-		{#if erased}<Notice tone="success">{m.how_erase_done()}</Notice>{/if}
-	</div>
 {/snippet}
 
 {#snippet bibliography()}
@@ -271,13 +258,3 @@
 		</div>
 	</div>
 </div>
-
-<ConfirmDialog
-	title={m.how_erase_title()}
-	description={m.how_erase_description()}
-	confirmLabel={m.how_erase()}
-	cancelLabel={m.cancel()}
-	open={confirming}
-	onconfirm={erase}
-	oncancel={() => (confirming = false)}
-/>
