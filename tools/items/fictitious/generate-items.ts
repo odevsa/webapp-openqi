@@ -63,6 +63,8 @@ export function generateFictitiousItems(seed: number): SourceItem[] {
 				section,
 				level,
 				family: `fictitious-${slot}`,
+				rules: [],
+				seed,
 				prompt,
 				options: Array.from({ length: optionsPerQuestion }, (_, number) => ({
 					content: optionContent,

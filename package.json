@@ -28,7 +28,9 @@
 		"test:e2e": "playwright test",
 		"verify:quick": "node tools/dev/run-parallel.ts format:check lint check i18n:check test:unit",
 		"verify": "npm run verify:quick && node tools/dev/run-parallel.ts test:e2e build:storybook",
-		"items:generate": "node tools/items/build-banks.ts"
+		"items:generate": "node tools/items/build-banks.ts",
+		"items:review": "node tools/items/review/prepare-batches.ts",
+		"items:record": "node tools/items/review/record-answers.ts"
 	},
 	"devDependencies": {
 		"@axe-core/playwright": "^4.14.1",

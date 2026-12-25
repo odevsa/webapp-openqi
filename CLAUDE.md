@@ -33,6 +33,7 @@ Web app estático (SvelteKit 3, Svelte 5, TypeScript) que aplica 60 questões so
 | Preparar             | `npm run setup`                                                         |
 | Executar             | `npm run dev` ou `npm run storybook`                                    |
 | Gerar questões       | `npm run items:generate`                                                |
+| Revisar questões     | `npm run items:review`, agente `item-reviewer`, `npm run items:record`  |
 | Testar               | `npm run test:unit`, `npm run test:e2e`                                 |
 | Verificação rápida   | `npm run verify:quick`                                                  |
 | Verificação completa | `npm run verify`                                                        |

@@ -34,3 +34,5 @@ project.inlang/cache/
 playwright-report
 # Question banks
 /static/banks
+# Item review in progress
+/.review/

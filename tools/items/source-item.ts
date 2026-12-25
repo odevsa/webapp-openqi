@@ -20,6 +20,9 @@ export interface SourceItem {
 	level: Level;
 	/** Items with the same rule and another look. */
 	family: string;
+	/** Rules that lead to the correct option. */
+	rules: string[];
+	seed: number;
 	prompt: SourceContent;
 	options: SourceOption[];
 }

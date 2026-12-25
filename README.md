@@ -86,6 +86,8 @@ Add `?test` to the address to use the fictitious bank, where the options say "Co
 | `npm run dev`            | Run the app in development mode                                |
 | `npm run storybook`      | Open the component catalog                                     |
 | `npm run items:generate` | Generate the question files                                    |
+| `npm run items:review`   | Draw the unreviewed questions for the reviewer agent           |
+| `npm run items:record`   | Compare its answers with the key and save the approvals        |
 | `npm run test:unit`      | Run the unit and component tests                               |
 | `npm run test:e2e`       | Build the app and run the end-to-end tests                     |
 | `npm run format`         | Format the code                                                |

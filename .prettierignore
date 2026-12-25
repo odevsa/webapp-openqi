@@ -13,3 +13,6 @@ bun.lockb
 /build/
 /storybook-static/
 src/app.html
+
+# Written by items:generate
+/data/items/

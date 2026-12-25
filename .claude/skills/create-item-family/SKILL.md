@@ -9,5 +9,7 @@ argument-hint: '[seção] [nível]'
 3. Escreva o gerador em `tools/items/generators`, com semente fixa e no máximo 5 itens por família.
 4. Garanta que o solucionador em `tools/items/solvers` resolva o item sem importar o gerador e encontre exatamente uma resposta.
 5. Execute a validação do banco e corrija a causa de cada falha no gerador, nunca no arquivo gerado.
-6. Gere a folha de contato e peça a revisão humana. **Não aprove itens por conta própria.**
-7. Peça ao agente `psychometrics-reviewer` que confira nível, distribuição e alternativas.
+6. Execute `npm run items:review`, que prepara os lotes de fichas em `.review`. Chame um agente `item-reviewer` para cada lote, informando só a pasta.
+7. Execute `npm run items:record`. Corrija no gerador a causa de cada reprovação, anotada em `data/item-reviews.json`, e repita até não haver pendentes.
+8. Peça ao agente `psychometrics-reviewer` que confira nível, distribuição e alternativas.
+9. Informe ao usuário só quantidades e tipos de defeito, sem questões nem respostas.

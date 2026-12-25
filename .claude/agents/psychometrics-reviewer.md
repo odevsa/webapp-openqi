@@ -14,4 +14,4 @@ Verifique:
 - itens com uma única resposta defensável, nível coerente e incorretas plausíveis;
 - textos sem alegação de validade, causa ou diagnóstico, e números com fonte.
 
-Você não aprova itens: a aprovação é humana. Relate cada problema com arquivo, linha, efeito na medida e correção.
+Você não aprova itens: isso cabe ao `item-reviewer`. Relate cada problema com arquivo, linha, efeito na medida e correção.

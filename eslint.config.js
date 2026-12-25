@@ -74,6 +74,16 @@ export default defineConfig(
 		'Components receive data through properties.'
 	),
 	{
+		// A solver that knew the generator would only repeat its mistakes.
+		files: ['tools/items/solvers/**'],
+		rules: {
+			'no-restricted-imports': [
+				'error',
+				{ patterns: [{ regex: '/generators/', message: 'Solvers do not know the generators.' }] }
+			]
+		}
+	},
+	{
 		files: ['src/**/*.svelte'],
 		rules: {
 			'no-restricted-syntax': [

@@ -29,9 +29,9 @@ Fonte única dos princípios e das regras permanentes do projeto. O produto e o 
 - DOM, SVG, nomes de arquivo e textos alternativos não trazem pistas.
 - O gabarito só é baixado ao concluir a última seção, e a correção ocorre em um Web Worker.
 - O app nunca informa quais questões a pessoa acertou.
-- Geradores, solucionador e folha de contato nunca chegam ao navegador. Produção não tem source maps nem logs.
+- Geradores, solucionador e fichas de revisão nunca chegam ao navegador. Produção não tem source maps nem logs.
 - Itens de testes protegidos (WAIS, Raven, Cattell, Mensa) não são copiados, redesenhados nem adaptados.
-- Nenhum item real entra no banco sem revisão visual humana.
+- Nenhum item real entra no banco sem a aprovação do revisor, que o resolve sem ver o gabarito ([ADR 0011](adr/0011-revisao-dos-itens-por-agente.md)). Questões e respostas não são mostradas ao responsável pelo projeto, que vai fazer o teste.
 
 ## 4. Privacidade
 

@@ -1,0 +1,2227 @@
+[
+	{
+		"id": "matrices-1-count-progression-1",
+		"section": "matrices",
+		"family": "count-progression",
+		"level": 1,
+		"rules": [
+			"count: progression"
+		],
+		"seed": 0,
+		"hash": "d741db56e556f349",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: muda algo que é igual em toda a matriz",
+			"3. quantidade: repete a célula ao lado",
+			"4. quantidade: repete a célula ao lado; preenchimento: muda algo que é igual em toda a matriz",
+			"5. quantidade: repete a primeira célula da linha",
+			"6. quantidade: repete a primeira célula da linha; preenchimento: muda algo que é igual em toda a matriz",
+			"7. quantidade: avança um passo a mais",
+			"8. quantidade: avança um passo a mais; preenchimento: muda algo que é igual em toda a matriz"
+		]
+	},
+	{
+		"id": "matrices-1-count-progression-2",
+		"section": "matrices",
+		"family": "count-progression",
+		"level": 1,
+		"rules": [
+			"count: progression"
+		],
+		"seed": 1000,
+		"hash": "3e9c1551b6724b90",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: muda algo que é igual em toda a matriz",
+			"3. quantidade: repete a primeira célula da linha",
+			"4. quantidade: repete a primeira célula da linha; preenchimento: muda algo que é igual em toda a matriz",
+			"5. quantidade: avança um passo a mais",
+			"6. quantidade: avança um passo a mais; preenchimento: muda algo que é igual em toda a matriz",
+			"7. quantidade: repete a célula ao lado",
+			"8. quantidade: repete a célula ao lado; preenchimento: muda algo que é igual em toda a matriz"
+		]
+	},
+	{
+		"id": "matrices-1-count-progression-3",
+		"section": "matrices",
+		"family": "count-progression",
+		"level": 1,
+		"rules": [
+			"count: progression"
+		],
+		"seed": 2000,
+		"hash": "7c69d4acffa272f1",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: muda algo que é igual em toda a matriz",
+			"3. quantidade: avança um passo a mais",
+			"4. quantidade: avança um passo a mais; preenchimento: muda algo que é igual em toda a matriz",
+			"5. quantidade: repete a primeira célula da linha",
+			"6. quantidade: repete a primeira célula da linha; preenchimento: muda algo que é igual em toda a matriz",
+			"7. quantidade: repete a célula ao lado",
+			"8. quantidade: repete a célula ao lado; preenchimento: muda algo que é igual em toda a matriz"
+		]
+	},
+	{
+		"id": "matrices-1-count-progression-4",
+		"section": "matrices",
+		"family": "count-progression",
+		"level": 1,
+		"rules": [
+			"count: progression"
+		],
+		"seed": 3000,
+		"hash": "b81710772b23fb14",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: muda algo que é igual em toda a matriz",
+			"3. quantidade: repete a célula de cima",
+			"4. quantidade: repete a célula de cima; preenchimento: muda algo que é igual em toda a matriz",
+			"5. quantidade: avança um passo a mais",
+			"6. quantidade: avança um passo a mais; preenchimento: muda algo que é igual em toda a matriz",
+			"7. quantidade: repete a primeira célula da linha",
+			"8. quantidade: repete a primeira célula da linha; preenchimento: muda algo que é igual em toda a matriz"
+		]
+	},
+	{
+		"id": "matrices-1-count-progression-5",
+		"section": "matrices",
+		"family": "count-progression",
+		"level": 1,
+		"rules": [
+			"count: progression"
+		],
+		"seed": 4000,
+		"hash": "28fe19bcdf652e4b",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: muda algo que é igual em toda a matriz",
+			"3. quantidade: repete a célula de cima",
+			"4. quantidade: repete a célula de cima; preenchimento: muda algo que é igual em toda a matriz",
+			"5. quantidade: repete a célula ao lado",
+			"6. quantidade: repete a célula ao lado; preenchimento: muda algo que é igual em toda a matriz",
+			"7. quantidade: repete a primeira célula da linha",
+			"8. quantidade: repete a primeira célula da linha; preenchimento: muda algo que é igual em toda a matriz"
+		]
+	},
+	{
+		"id": "matrices-1-rotation-progression-1",
+		"section": "matrices",
+		"family": "rotation-progression",
+		"level": 1,
+		"rules": [
+			"rotation: progression"
+		],
+		"seed": 5000,
+		"hash": "8bbf3e0b061b9dc0",
+		"correctOption": 1,
+		"errors": [
+			"2. rotação: repete a célula de cima",
+			"3. rotação: avança um passo a mais",
+			"4. rotação: repete a célula ao lado",
+			"5. rotação: repete a primeira célula da linha",
+			"6. rotação: usa um valor de outra parte da matriz",
+			"7. rotação: usa um valor de outra parte da matriz",
+			"8. rotação: usa um valor de outra parte da matriz"
+		]
+	},
+	{
+		"id": "matrices-1-rotation-progression-2",
+		"section": "matrices",
+		"family": "rotation-progression",
+		"level": 1,
+		"rules": [
+			"rotation: progression"
+		],
+		"seed": 6000,
+		"hash": "40b9c3d0b383c909",
+		"correctOption": 1,
+		"errors": [
+			"2. rotação: repete a primeira célula da linha",
+			"3. rotação: avança um passo a mais",
+			"4. rotação: repete a célula ao lado",
+			"5. rotação: repete a célula de cima",
+			"6. rotação: usa um valor de outra parte da matriz",
+			"7. rotação: usa um valor de outra parte da matriz",
+			"8. rotação: usa um valor que não aparece na matriz"
+		]
+	},
+	{
+		"id": "matrices-1-rotation-progression-3",
+		"section": "matrices",
+		"family": "rotation-progression",
+		"level": 1,
+		"rules": [
+			"rotation: progression"
+		],
+		"seed": 7000,
+		"hash": "a964a5299fed79a1",
+		"correctOption": 1,
+		"errors": [
+			"2. rotação: repete a primeira célula da linha",
+			"3. rotação: repete a célula ao lado",
+			"4. rotação: avança um passo a mais",
+			"5. rotação: repete a célula de cima",
+			"6. rotação: usa um valor que não aparece na matriz",
+			"7. rotação: usa um valor de outra parte da matriz",
+			"8. rotação: usa um valor que não aparece na matriz"
+		]
+	},
+	{
+		"id": "matrices-1-rotation-progression-4",
+		"section": "matrices",
+		"family": "rotation-progression",
+		"level": 1,
+		"rules": [
+			"rotation: progression"
+		],
+		"seed": 8000,
+		"hash": "6afff7bc7811ab16",
+		"correctOption": 1,
+		"errors": [
+			"2. rotação: repete a célula de cima",
+			"3. rotação: repete a primeira célula da linha",
+			"4. rotação: repete a célula ao lado",
+			"5. rotação: avança um passo a mais",
+			"6. rotação: usa um valor de outra parte da matriz",
+			"7. rotação: usa um valor de outra parte da matriz",
+			"8. rotação: usa um valor que não aparece na matriz"
+		]
+	},
+	{
+		"id": "matrices-1-rotation-progression-5",
+		"section": "matrices",
+		"family": "rotation-progression",
+		"level": 1,
+		"rules": [
+			"rotation: progression"
+		],
+		"seed": 9000,
+		"hash": "3496a5a4be9dcab5",
+		"correctOption": 1,
+		"errors": [
+			"2. rotação: repete a célula ao lado",
+			"3. rotação: avança um passo a mais",
+			"4. rotação: repete a primeira célula da linha",
+			"5. rotação: repete a célula de cima",
+			"6. rotação: usa um valor de outra parte da matriz",
+			"7. rotação: usa um valor de outra parte da matriz",
+			"8. rotação: usa um valor que não aparece na matriz"
+		]
+	},
+	{
+		"id": "matrices-1-position-progression-1",
+		"section": "matrices",
+		"family": "position-progression",
+		"level": 1,
+		"rules": [
+			"position: progression"
+		],
+		"seed": 10000,
+		"hash": "f6938eb4a2fc8518",
+		"correctOption": 1,
+		"errors": [
+			"2. posição: repete a célula de cima",
+			"3. posição: repete a primeira célula da linha",
+			"4. posição: repete a célula ao lado",
+			"5. posição: usa um valor de outra parte da matriz",
+			"6. posição: usa um valor de outra parte da matriz",
+			"7. posição: usa um valor que não aparece na matriz",
+			"8. posição: usa um valor de outra parte da matriz"
+		]
+	},
+	{
+		"id": "matrices-1-position-progression-2",
+		"section": "matrices",
+		"family": "position-progression",
+		"level": 1,
+		"rules": [
+			"position: progression"
+		],
+		"seed": 11000,
+		"hash": "921b50b9ea779ec8",
+		"correctOption": 1,
+		"errors": [
+			"2. posição: repete a primeira célula da linha",
+			"3. posição: avança um passo a mais",
+			"4. posição: repete a célula ao lado",
+			"5. posição: usa um valor que não aparece na matriz",
+			"6. posição: usa um valor de outra parte da matriz",
+			"7. posição: usa um valor de outra parte da matriz",
+			"8. posição: usa um valor de outra parte da matriz"
+		]
+	},
+	{
+		"id": "matrices-1-position-progression-3",
+		"section": "matrices",
+		"family": "position-progression",
+		"level": 1,
+		"rules": [
+			"position: progression"
+		],
+		"seed": 12000,
+		"hash": "0c14c5eb6478bf82",
+		"correctOption": 1,
+		"errors": [
+			"2. posição: repete a célula ao lado",
+			"3. posição: repete a primeira célula da linha",
+			"4. posição: avança um passo a mais",
+			"5. posição: usa um valor de outra parte da matriz",
+			"6. posição: usa um valor que não aparece na matriz",
+			"7. posição: usa um valor de outra parte da matriz",
+			"8. posição: usa um valor de outra parte da matriz"
+		]
+	},
+	{
+		"id": "matrices-1-position-progression-4",
+		"section": "matrices",
+		"family": "position-progression",
+		"level": 1,
+		"rules": [
+			"position: progression"
+		],
+		"seed": 13000,
+		"hash": "3d6cf577d8a15b8b",
+		"correctOption": 1,
+		"errors": [
+			"2. posição: repete a célula de cima",
+			"3. posição: avança um passo a mais",
+			"4. posição: repete a célula ao lado",
+			"5. posição: usa um valor de outra parte da matriz",
+			"6. posição: usa um valor que não aparece na matriz",
+			"7. posição: usa um valor de outra parte da matriz",
+			"8. posição: usa um valor de outra parte da matriz"
+		]
+	},
+	{
+		"id": "matrices-1-position-progression-5",
+		"section": "matrices",
+		"family": "position-progression",
+		"level": 1,
+		"rules": [
+			"position: progression"
+		],
+		"seed": 14000,
+		"hash": "ce41e26aeccb983d",
+		"correctOption": 1,
+		"errors": [
+			"2. posição: repete a primeira célula da linha",
+			"3. posição: repete a célula ao lado",
+			"4. posição: avança um passo a mais",
+			"5. posição: usa um valor de outra parte da matriz",
+			"6. posição: usa um valor que não aparece na matriz",
+			"7. posição: usa um valor de outra parte da matriz",
+			"8. posição: usa um valor de outra parte da matriz"
+		]
+	},
+	{
+		"id": "matrices-1-shape-constant-1",
+		"section": "matrices",
+		"family": "shape-constant",
+		"level": 1,
+		"rules": [
+			"shape: constant"
+		],
+		"seed": 15000,
+		"hash": "bd4184be265a4d5e",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: muda algo que é igual em toda a matriz",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; preenchimento: muda algo que é igual em toda a matriz",
+			"5. forma: usa um valor que não aparece na matriz",
+			"6. forma: usa um valor que não aparece na matriz; preenchimento: muda algo que é igual em toda a matriz",
+			"7. forma: usa um valor que não aparece na matriz",
+			"8. forma: usa um valor que não aparece na matriz; preenchimento: muda algo que é igual em toda a matriz"
+		]
+	},
+	{
+		"id": "matrices-1-shape-constant-2",
+		"section": "matrices",
+		"family": "shape-constant",
+		"level": 1,
+		"rules": [
+			"shape: constant"
+		],
+		"seed": 16000,
+		"hash": "de6321c9b42ee9f8",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: muda algo que é igual em toda a matriz",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; preenchimento: muda algo que é igual em toda a matriz",
+			"5. forma: usa um valor que não aparece na matriz",
+			"6. forma: usa um valor que não aparece na matriz; preenchimento: muda algo que é igual em toda a matriz",
+			"7. forma: usa um valor de outra parte da matriz",
+			"8. forma: usa um valor de outra parte da matriz; preenchimento: muda algo que é igual em toda a matriz"
+		]
+	},
+	{
+		"id": "matrices-1-shape-constant-3",
+		"section": "matrices",
+		"family": "shape-constant",
+		"level": 1,
+		"rules": [
+			"shape: constant"
+		],
+		"seed": 17000,
+		"hash": "09624b601a7ed356",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: muda algo que é igual em toda a matriz",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; preenchimento: muda algo que é igual em toda a matriz",
+			"5. forma: usa um valor que não aparece na matriz",
+			"6. forma: usa um valor que não aparece na matriz; preenchimento: muda algo que é igual em toda a matriz",
+			"7. forma: usa um valor que não aparece na matriz",
+			"8. forma: usa um valor que não aparece na matriz; preenchimento: muda algo que é igual em toda a matriz"
+		]
+	},
+	{
+		"id": "matrices-1-shape-constant-4",
+		"section": "matrices",
+		"family": "shape-constant",
+		"level": 1,
+		"rules": [
+			"shape: constant"
+		],
+		"seed": 18000,
+		"hash": "80317d8b500de1de",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: muda algo que é igual em toda a matriz",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; preenchimento: muda algo que é igual em toda a matriz",
+			"5. forma: usa um valor que não aparece na matriz",
+			"6. forma: usa um valor que não aparece na matriz; preenchimento: muda algo que é igual em toda a matriz",
+			"7. forma: usa um valor que não aparece na matriz",
+			"8. forma: usa um valor que não aparece na matriz; preenchimento: muda algo que é igual em toda a matriz"
+		]
+	},
+	{
+		"id": "matrices-1-shape-constant-5",
+		"section": "matrices",
+		"family": "shape-constant",
+		"level": 1,
+		"rules": [
+			"shape: constant"
+		],
+		"seed": 19000,
+		"hash": "7b74e1556882f51e",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: muda algo que é igual em toda a matriz",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; preenchimento: muda algo que é igual em toda a matriz",
+			"5. forma: usa um valor que não aparece na matriz",
+			"6. forma: usa um valor que não aparece na matriz; preenchimento: muda algo que é igual em toda a matriz",
+			"7. forma: usa um valor de outra parte da matriz",
+			"8. forma: usa um valor de outra parte da matriz; preenchimento: muda algo que é igual em toda a matriz"
+		]
+	},
+	{
+		"id": "matrices-2-count-progression-shape-constant-1",
+		"section": "matrices",
+		"family": "count-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"count: progression",
+			"shape: constant"
+		],
+		"seed": 20000,
+		"hash": "14c2080555a6506b",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. quantidade: repete a primeira célula da linha",
+			"4. quantidade: repete a primeira célula da linha; forma: repete a célula de cima",
+			"5. quantidade: repete a célula ao lado",
+			"6. quantidade: repete a célula ao lado; forma: repete a célula de cima",
+			"7. quantidade: avança um passo a mais",
+			"8. quantidade: avança um passo a mais; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-count-progression-shape-constant-2",
+		"section": "matrices",
+		"family": "count-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"count: progression",
+			"shape: constant"
+		],
+		"seed": 21000,
+		"hash": "c5e95cefa07c21b5",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. quantidade: repete a célula ao lado",
+			"4. quantidade: repete a célula ao lado; forma: repete a célula de cima",
+			"5. quantidade: avança um passo a mais",
+			"6. quantidade: avança um passo a mais; forma: repete a célula de cima",
+			"7. quantidade: repete a primeira célula da linha",
+			"8. quantidade: repete a primeira célula da linha; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-count-progression-shape-constant-3",
+		"section": "matrices",
+		"family": "count-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"count: progression",
+			"shape: constant"
+		],
+		"seed": 22000,
+		"hash": "db3a1f83644bb0d3",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. quantidade: avança um passo a mais",
+			"4. quantidade: avança um passo a mais; forma: repete a célula de cima",
+			"5. quantidade: repete a primeira célula da linha",
+			"6. quantidade: repete a primeira célula da linha; forma: repete a célula de cima",
+			"7. quantidade: repete a célula ao lado",
+			"8. quantidade: repete a célula ao lado; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-count-progression-shape-constant-4",
+		"section": "matrices",
+		"family": "count-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"count: progression",
+			"shape: constant"
+		],
+		"seed": 23000,
+		"hash": "6721e3dde01330d1",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. quantidade: repete a célula de cima",
+			"4. quantidade: repete a célula de cima; forma: repete a célula de cima",
+			"5. quantidade: repete a primeira célula da linha",
+			"6. quantidade: repete a primeira célula da linha; forma: repete a célula de cima",
+			"7. quantidade: usa um valor de outra parte da matriz",
+			"8. quantidade: usa um valor de outra parte da matriz; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-count-progression-shape-constant-5",
+		"section": "matrices",
+		"family": "count-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"count: progression",
+			"shape: constant"
+		],
+		"seed": 24000,
+		"hash": "755254d1039d6444",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. quantidade: repete a célula ao lado",
+			"4. quantidade: repete a célula ao lado; forma: repete a célula de cima",
+			"5. quantidade: repete a primeira célula da linha",
+			"6. quantidade: repete a primeira célula da linha; forma: repete a célula de cima",
+			"7. quantidade: repete a célula de cima",
+			"8. quantidade: repete a célula de cima; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-rotation-progression-fill-constant-1",
+		"section": "matrices",
+		"family": "rotation-progression-fill-constant",
+		"level": 2,
+		"rules": [
+			"rotation: progression",
+			"fill: constant"
+		],
+		"seed": 25000,
+		"hash": "eacaf95ae579efe5",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. rotação: avança um passo a mais",
+			"4. rotação: avança um passo a mais; preenchimento: repete a célula de cima",
+			"5. rotação: repete a célula ao lado",
+			"6. rotação: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"7. rotação: repete a primeira célula da linha",
+			"8. rotação: repete a primeira célula da linha; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-rotation-progression-fill-constant-2",
+		"section": "matrices",
+		"family": "rotation-progression-fill-constant",
+		"level": 2,
+		"rules": [
+			"rotation: progression",
+			"fill: constant"
+		],
+		"seed": 26000,
+		"hash": "924a5893da78c5fe",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. rotação: repete a célula de cima",
+			"4. rotação: repete a célula de cima; preenchimento: repete a célula de cima",
+			"5. rotação: avança um passo a mais",
+			"6. rotação: avança um passo a mais; preenchimento: repete a célula de cima",
+			"7. rotação: repete a primeira célula da linha",
+			"8. rotação: repete a primeira célula da linha; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-rotation-progression-fill-constant-3",
+		"section": "matrices",
+		"family": "rotation-progression-fill-constant",
+		"level": 2,
+		"rules": [
+			"rotation: progression",
+			"fill: constant"
+		],
+		"seed": 27000,
+		"hash": "5a736529aa3d6cf5",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. rotação: repete a célula ao lado",
+			"4. rotação: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"5. rotação: repete a primeira célula da linha",
+			"6. rotação: repete a primeira célula da linha; preenchimento: repete a célula de cima",
+			"7. rotação: avança um passo a mais",
+			"8. rotação: avança um passo a mais; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-rotation-progression-fill-constant-4",
+		"section": "matrices",
+		"family": "rotation-progression-fill-constant",
+		"level": 2,
+		"rules": [
+			"rotation: progression",
+			"fill: constant"
+		],
+		"seed": 28000,
+		"hash": "afdc8c9195f609c6",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. rotação: repete a célula ao lado",
+			"4. rotação: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"5. rotação: repete a primeira célula da linha",
+			"6. rotação: repete a primeira célula da linha; preenchimento: repete a célula de cima",
+			"7. rotação: avança um passo a mais",
+			"8. rotação: avança um passo a mais; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-rotation-progression-fill-constant-5",
+		"section": "matrices",
+		"family": "rotation-progression-fill-constant",
+		"level": 2,
+		"rules": [
+			"rotation: progression",
+			"fill: constant"
+		],
+		"seed": 29000,
+		"hash": "7f87c4ba31b16803",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. rotação: repete a primeira célula da linha",
+			"4. rotação: repete a primeira célula da linha; preenchimento: repete a célula de cima",
+			"5. rotação: avança um passo a mais",
+			"6. rotação: avança um passo a mais; preenchimento: repete a célula de cima",
+			"7. rotação: repete a célula de cima",
+			"8. rotação: repete a célula de cima; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-position-progression-shape-constant-1",
+		"section": "matrices",
+		"family": "position-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"position: progression",
+			"shape: constant"
+		],
+		"seed": 30000,
+		"hash": "c1b2edc2d951cdd1",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. posição: avança um passo a mais",
+			"4. posição: avança um passo a mais; forma: repete a célula de cima",
+			"5. posição: repete a célula ao lado",
+			"6. posição: repete a célula ao lado; forma: repete a célula de cima",
+			"7. posição: repete a primeira célula da linha",
+			"8. posição: repete a primeira célula da linha; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-position-progression-shape-constant-2",
+		"section": "matrices",
+		"family": "position-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"position: progression",
+			"shape: constant"
+		],
+		"seed": 31000,
+		"hash": "ca18a6b079572d5b",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. posição: repete a célula ao lado",
+			"4. posição: repete a célula ao lado; forma: repete a célula de cima",
+			"5. posição: avança um passo a mais",
+			"6. posição: avança um passo a mais; forma: repete a célula de cima",
+			"7. posição: repete a célula de cima",
+			"8. posição: repete a célula de cima; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-position-progression-shape-constant-3",
+		"section": "matrices",
+		"family": "position-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"position: progression",
+			"shape: constant"
+		],
+		"seed": 32000,
+		"hash": "0a8b33aec548c3a6",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. posição: avança um passo a mais",
+			"4. posição: avança um passo a mais; forma: repete a célula de cima",
+			"5. posição: repete a primeira célula da linha",
+			"6. posição: repete a primeira célula da linha; forma: repete a célula de cima",
+			"7. posição: repete a célula ao lado",
+			"8. posição: repete a célula ao lado; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-position-progression-shape-constant-4",
+		"section": "matrices",
+		"family": "position-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"position: progression",
+			"shape: constant"
+		],
+		"seed": 33000,
+		"hash": "81bc749bd84c9c56",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. posição: avança um passo a mais",
+			"4. posição: avança um passo a mais; forma: repete a célula de cima",
+			"5. posição: repete a célula de cima",
+			"6. posição: repete a célula de cima; forma: repete a célula de cima",
+			"7. posição: repete a primeira célula da linha",
+			"8. posição: repete a primeira célula da linha; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-position-progression-shape-constant-5",
+		"section": "matrices",
+		"family": "position-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"position: progression",
+			"shape: constant"
+		],
+		"seed": 34000,
+		"hash": "e9c8d5f2b4ae3c7a",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. posição: repete a célula ao lado",
+			"4. posição: repete a célula ao lado; forma: repete a célula de cima",
+			"5. posição: repete a primeira célula da linha",
+			"6. posição: repete a primeira célula da linha; forma: repete a célula de cima",
+			"7. posição: avança um passo a mais",
+			"8. posição: avança um passo a mais; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-size-progression-shape-constant-1",
+		"section": "matrices",
+		"family": "size-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"size: progression",
+			"shape: constant"
+		],
+		"seed": 35000,
+		"hash": "ee8165194f93f7ea",
+		"correctOption": 1,
+		"errors": [
+			"2. tamanho: repete a primeira célula da linha",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; tamanho: repete a primeira célula da linha",
+			"5. forma: usa um valor de outra parte da matriz",
+			"6. forma: usa um valor de outra parte da matriz; tamanho: repete a primeira célula da linha",
+			"7. forma: usa um valor que não aparece na matriz",
+			"8. forma: usa um valor que não aparece na matriz; tamanho: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-2-size-progression-shape-constant-2",
+		"section": "matrices",
+		"family": "size-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"size: progression",
+			"shape: constant"
+		],
+		"seed": 36000,
+		"hash": "f707965a9e0a1d40",
+		"correctOption": 1,
+		"errors": [
+			"2. tamanho: repete a célula de cima",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; tamanho: repete a célula de cima",
+			"5. forma: usa um valor que não aparece na matriz",
+			"6. forma: usa um valor que não aparece na matriz; tamanho: repete a célula de cima",
+			"7. forma: usa um valor que não aparece na matriz",
+			"8. forma: usa um valor que não aparece na matriz; tamanho: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-2-size-progression-shape-constant-3",
+		"section": "matrices",
+		"family": "size-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"size: progression",
+			"shape: constant"
+		],
+		"seed": 37000,
+		"hash": "db7e26db10992e4c",
+		"correctOption": 1,
+		"errors": [
+			"2. tamanho: repete a primeira célula da linha",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; tamanho: repete a primeira célula da linha",
+			"5. forma: usa um valor que não aparece na matriz",
+			"6. forma: usa um valor que não aparece na matriz; tamanho: repete a primeira célula da linha",
+			"7. forma: usa um valor que não aparece na matriz",
+			"8. forma: usa um valor que não aparece na matriz; tamanho: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-2-size-progression-shape-constant-4",
+		"section": "matrices",
+		"family": "size-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"size: progression",
+			"shape: constant"
+		],
+		"seed": 38000,
+		"hash": "26bd4b19c9f42939",
+		"correctOption": 1,
+		"errors": [
+			"2. tamanho: repete a célula ao lado",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; tamanho: repete a célula ao lado",
+			"5. forma: usa um valor que não aparece na matriz",
+			"6. forma: usa um valor que não aparece na matriz; tamanho: repete a célula ao lado",
+			"7. forma: usa um valor de outra parte da matriz",
+			"8. forma: usa um valor de outra parte da matriz; tamanho: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-2-size-progression-shape-constant-5",
+		"section": "matrices",
+		"family": "size-progression-shape-constant",
+		"level": 2,
+		"rules": [
+			"size: progression",
+			"shape: constant"
+		],
+		"seed": 39000,
+		"hash": "b9f88c7d9d2059db",
+		"correctOption": 1,
+		"errors": [
+			"2. tamanho: repete a célula de cima",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; tamanho: repete a célula de cima",
+			"5. forma: usa um valor que não aparece na matriz",
+			"6. forma: usa um valor que não aparece na matriz; tamanho: repete a célula de cima",
+			"7. forma: usa um valor de outra parte da matriz",
+			"8. forma: usa um valor de outra parte da matriz; tamanho: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-3-count-progression-shape-distribution-1",
+		"section": "matrices",
+		"family": "count-progression-shape-distribution",
+		"level": 3,
+		"rules": [
+			"count: progression",
+			"shape: distribution-of-three"
+		],
+		"seed": 40000,
+		"hash": "9b29cd83c7181fe5",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a primeira célula da linha",
+			"3. quantidade: avança um passo a mais",
+			"4. quantidade: avança um passo a mais; forma: repete a primeira célula da linha",
+			"5. quantidade: repete a célula ao lado",
+			"6. quantidade: repete a célula ao lado; forma: repete a primeira célula da linha",
+			"7. quantidade: repete a célula de cima",
+			"8. quantidade: repete a célula de cima; forma: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-3-count-progression-shape-distribution-2",
+		"section": "matrices",
+		"family": "count-progression-shape-distribution",
+		"level": 3,
+		"rules": [
+			"count: progression",
+			"shape: distribution-of-three"
+		],
+		"seed": 41000,
+		"hash": "697d112ea3e8556c",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula ao lado",
+			"3. quantidade: avança um passo a mais",
+			"4. quantidade: avança um passo a mais; forma: repete a célula ao lado",
+			"5. quantidade: repete a primeira célula da linha",
+			"6. quantidade: repete a primeira célula da linha; forma: repete a célula ao lado",
+			"7. quantidade: repete a célula ao lado",
+			"8. quantidade: repete a célula ao lado; forma: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-3-count-progression-shape-distribution-3",
+		"section": "matrices",
+		"family": "count-progression-shape-distribution",
+		"level": 3,
+		"rules": [
+			"count: progression",
+			"shape: distribution-of-three"
+		],
+		"seed": 42000,
+		"hash": "8966c00372ab9a94",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a primeira célula da linha",
+			"3. quantidade: avança um passo a mais",
+			"4. quantidade: avança um passo a mais; forma: repete a primeira célula da linha",
+			"5. quantidade: repete a primeira célula da linha",
+			"6. quantidade: repete a primeira célula da linha; forma: repete a primeira célula da linha",
+			"7. quantidade: repete a célula de cima",
+			"8. quantidade: repete a célula de cima; forma: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-3-count-progression-shape-distribution-4",
+		"section": "matrices",
+		"family": "count-progression-shape-distribution",
+		"level": 3,
+		"rules": [
+			"count: progression",
+			"shape: distribution-of-three"
+		],
+		"seed": 43000,
+		"hash": "56bb73f55b127166",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a primeira célula da linha",
+			"3. quantidade: repete a célula ao lado",
+			"4. quantidade: repete a célula ao lado; forma: repete a primeira célula da linha",
+			"5. quantidade: avança um passo a mais",
+			"6. quantidade: avança um passo a mais; forma: repete a primeira célula da linha",
+			"7. quantidade: repete a primeira célula da linha",
+			"8. quantidade: repete a primeira célula da linha; forma: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-3-count-progression-shape-distribution-5",
+		"section": "matrices",
+		"family": "count-progression-shape-distribution",
+		"level": 3,
+		"rules": [
+			"count: progression",
+			"shape: distribution-of-three"
+		],
+		"seed": 44000,
+		"hash": "3718f9cc1d637ffd",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula ao lado",
+			"3. quantidade: avança um passo a mais",
+			"4. quantidade: avança um passo a mais; forma: repete a célula ao lado",
+			"5. quantidade: repete a primeira célula da linha",
+			"6. quantidade: repete a primeira célula da linha; forma: repete a célula ao lado",
+			"7. quantidade: repete a célula ao lado",
+			"8. quantidade: repete a célula ao lado; forma: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-3-elements-addition-frame-constant-1",
+		"section": "matrices",
+		"family": "elements-addition-frame-constant",
+		"level": 3,
+		"rules": [
+			"elements: addition",
+			"frame: constant"
+		],
+		"seed": 45000,
+		"hash": "23737cf800182c13",
+		"correctOption": 1,
+		"errors": [
+			"2. moldura: repete a célula de cima",
+			"3. elementos: tira da segunda célula os elementos da primeira",
+			"4. elementos: tira da segunda célula os elementos da primeira; moldura: repete a célula de cima",
+			"5. elementos: tira da primeira célula os elementos da segunda",
+			"6. elementos: tira da primeira célula os elementos da segunda; moldura: repete a célula de cima",
+			"7. elementos: repete a célula de cima",
+			"8. elementos: repete a célula de cima; moldura: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-3-elements-addition-frame-constant-2",
+		"section": "matrices",
+		"family": "elements-addition-frame-constant",
+		"level": 3,
+		"rules": [
+			"elements: addition",
+			"frame: constant"
+		],
+		"seed": 46000,
+		"hash": "09b2fcec91fa67ee",
+		"correctOption": 1,
+		"errors": [
+			"2. moldura: repete a célula de cima",
+			"3. elementos: repete a primeira célula da linha",
+			"4. elementos: repete a primeira célula da linha; moldura: repete a célula de cima",
+			"5. elementos: tira da segunda célula os elementos da primeira",
+			"6. elementos: tira da segunda célula os elementos da primeira; moldura: repete a célula de cima",
+			"7. elementos: repete a célula de cima",
+			"8. elementos: repete a célula de cima; moldura: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-3-elements-addition-frame-constant-3",
+		"section": "matrices",
+		"family": "elements-addition-frame-constant",
+		"level": 3,
+		"rules": [
+			"elements: addition",
+			"frame: constant"
+		],
+		"seed": 47000,
+		"hash": "263491ac130d5f4f",
+		"correctOption": 1,
+		"errors": [
+			"2. moldura: repete a célula de cima",
+			"3. elementos: tira da primeira célula os elementos da segunda",
+			"4. elementos: tira da primeira célula os elementos da segunda; moldura: repete a célula de cima",
+			"5. elementos: repete a célula de cima",
+			"6. elementos: repete a célula de cima; moldura: repete a célula de cima",
+			"7. elementos: repete a célula ao lado",
+			"8. elementos: repete a célula ao lado; moldura: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-3-elements-addition-frame-constant-4",
+		"section": "matrices",
+		"family": "elements-addition-frame-constant",
+		"level": 3,
+		"rules": [
+			"elements: addition",
+			"frame: constant"
+		],
+		"seed": 48000,
+		"hash": "eaeca9266c731949",
+		"correctOption": 1,
+		"errors": [
+			"2. moldura: repete a célula de cima",
+			"3. elementos: repete a primeira célula da linha",
+			"4. elementos: repete a primeira célula da linha; moldura: repete a célula de cima",
+			"5. elementos: repete a célula de cima",
+			"6. elementos: repete a célula de cima; moldura: repete a célula de cima",
+			"7. elementos: repete a célula ao lado",
+			"8. elementos: repete a célula ao lado; moldura: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-3-elements-addition-frame-constant-5",
+		"section": "matrices",
+		"family": "elements-addition-frame-constant",
+		"level": 3,
+		"rules": [
+			"elements: addition",
+			"frame: constant"
+		],
+		"seed": 49000,
+		"hash": "6ae6bb0e15157319",
+		"correctOption": 1,
+		"errors": [
+			"2. moldura: repete a célula de cima",
+			"3. elementos: repete a célula ao lado",
+			"4. elementos: repete a célula ao lado; moldura: repete a célula de cima",
+			"5. elementos: repete a primeira célula da linha",
+			"6. elementos: repete a primeira célula da linha; moldura: repete a célula de cima",
+			"7. elementos: repete a célula de cima",
+			"8. elementos: repete a célula de cima; moldura: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-3-rotation-progression-fill-distribution-1",
+		"section": "matrices",
+		"family": "rotation-progression-fill-distribution",
+		"level": 3,
+		"rules": [
+			"rotation: progression",
+			"fill: distribution-of-three"
+		],
+		"seed": 50000,
+		"hash": "79022034c096108a",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula ao lado",
+			"3. rotação: repete a célula de cima",
+			"4. rotação: repete a célula de cima; preenchimento: repete a célula ao lado",
+			"5. rotação: avança um passo a mais",
+			"6. rotação: avança um passo a mais; preenchimento: repete a célula ao lado",
+			"7. rotação: repete a primeira célula da linha",
+			"8. rotação: repete a primeira célula da linha; preenchimento: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-3-rotation-progression-fill-distribution-2",
+		"section": "matrices",
+		"family": "rotation-progression-fill-distribution",
+		"level": 3,
+		"rules": [
+			"rotation: progression",
+			"fill: distribution-of-three"
+		],
+		"seed": 51000,
+		"hash": "3334e11dd7f85cfe",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. rotação: repete a célula de cima",
+			"4. rotação: repete a célula de cima; preenchimento: repete a célula de cima",
+			"5. rotação: avança um passo a mais",
+			"6. rotação: avança um passo a mais; preenchimento: repete a célula de cima",
+			"7. rotação: repete a célula ao lado",
+			"8. rotação: repete a célula ao lado; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-3-rotation-progression-fill-distribution-3",
+		"section": "matrices",
+		"family": "rotation-progression-fill-distribution",
+		"level": 3,
+		"rules": [
+			"rotation: progression",
+			"fill: distribution-of-three"
+		],
+		"seed": 52000,
+		"hash": "b54e73aabe26f00d",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula ao lado",
+			"3. rotação: avança um passo a mais",
+			"4. rotação: avança um passo a mais; preenchimento: repete a célula ao lado",
+			"5. rotação: repete a célula de cima",
+			"6. rotação: repete a célula de cima; preenchimento: repete a célula ao lado",
+			"7. rotação: repete a célula ao lado",
+			"8. rotação: repete a célula ao lado; preenchimento: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-3-rotation-progression-fill-distribution-4",
+		"section": "matrices",
+		"family": "rotation-progression-fill-distribution",
+		"level": 3,
+		"rules": [
+			"rotation: progression",
+			"fill: distribution-of-three"
+		],
+		"seed": 53000,
+		"hash": "809266d2ffd10e10",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a primeira célula da linha",
+			"3. rotação: repete a célula ao lado",
+			"4. rotação: repete a célula ao lado; preenchimento: repete a primeira célula da linha",
+			"5. rotação: repete a primeira célula da linha",
+			"6. rotação: repete a primeira célula da linha; preenchimento: repete a primeira célula da linha",
+			"7. rotação: repete a célula de cima",
+			"8. rotação: repete a célula de cima; preenchimento: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-3-rotation-progression-fill-distribution-5",
+		"section": "matrices",
+		"family": "rotation-progression-fill-distribution",
+		"level": 3,
+		"rules": [
+			"rotation: progression",
+			"fill: distribution-of-three"
+		],
+		"seed": 54000,
+		"hash": "0655c20e736751e3",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula ao lado",
+			"3. rotação: repete a célula de cima",
+			"4. rotação: repete a célula de cima; preenchimento: repete a célula ao lado",
+			"5. rotação: repete a célula ao lado",
+			"6. rotação: repete a célula ao lado; preenchimento: repete a célula ao lado",
+			"7. rotação: avança um passo a mais",
+			"8. rotação: avança um passo a mais; preenchimento: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-3-count-sum-shape-constant-1",
+		"section": "matrices",
+		"family": "count-sum-shape-constant",
+		"level": 3,
+		"rules": [
+			"count: sum",
+			"shape: constant"
+		],
+		"seed": 55000,
+		"hash": "db0361f3e2849be3",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. quantidade: repete a célula de cima",
+			"4. quantidade: repete a célula de cima; forma: repete a célula de cima",
+			"5. quantidade: repete a primeira célula da linha",
+			"6. quantidade: repete a primeira célula da linha; forma: repete a célula de cima",
+			"7. quantidade: erra a soma por um",
+			"8. quantidade: erra a soma por um; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-3-count-sum-shape-constant-2",
+		"section": "matrices",
+		"family": "count-sum-shape-constant",
+		"level": 3,
+		"rules": [
+			"count: sum",
+			"shape: constant"
+		],
+		"seed": 56000,
+		"hash": "abe586a77ddf882d",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. quantidade: erra a soma por um",
+			"4. quantidade: erra a soma por um; forma: repete a célula de cima",
+			"5. quantidade: erra a soma por um",
+			"6. quantidade: erra a soma por um; forma: repete a célula de cima",
+			"7. quantidade: repete a célula ao lado",
+			"8. quantidade: repete a célula ao lado; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-3-count-sum-shape-constant-3",
+		"section": "matrices",
+		"family": "count-sum-shape-constant",
+		"level": 3,
+		"rules": [
+			"count: sum",
+			"shape: constant"
+		],
+		"seed": 57000,
+		"hash": "e59345fc190fa711",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. quantidade: repete a primeira célula da linha",
+			"4. quantidade: repete a primeira célula da linha; forma: repete a célula de cima",
+			"5. quantidade: erra a soma por um",
+			"6. quantidade: erra a soma por um; forma: repete a célula de cima",
+			"7. quantidade: subtrai em vez de somar",
+			"8. quantidade: subtrai em vez de somar; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-3-count-sum-shape-constant-4",
+		"section": "matrices",
+		"family": "count-sum-shape-constant",
+		"level": 3,
+		"rules": [
+			"count: sum",
+			"shape: constant"
+		],
+		"seed": 58000,
+		"hash": "54622b9921ddeb8c",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. quantidade: repete a célula ao lado",
+			"4. quantidade: repete a célula ao lado; forma: repete a célula de cima",
+			"5. quantidade: subtrai em vez de somar",
+			"6. quantidade: subtrai em vez de somar; forma: repete a célula de cima",
+			"7. quantidade: repete a célula de cima",
+			"8. quantidade: repete a célula de cima; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-3-count-sum-shape-constant-5",
+		"section": "matrices",
+		"family": "count-sum-shape-constant",
+		"level": 3,
+		"rules": [
+			"count: sum",
+			"shape: constant"
+		],
+		"seed": 59000,
+		"hash": "46ea902c86331d0e",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. quantidade: repete a célula ao lado",
+			"4. quantidade: repete a célula ao lado; forma: repete a célula de cima",
+			"5. quantidade: erra a soma por um",
+			"6. quantidade: erra a soma por um; forma: repete a célula de cima",
+			"7. quantidade: erra a soma por um",
+			"8. quantidade: erra a soma por um; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-count-progression-shape-fill-distribution-1",
+		"section": "matrices",
+		"family": "count-progression-shape-fill-distribution",
+		"level": 4,
+		"rules": [
+			"count: progression",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 60000,
+		"hash": "4183476c5af79689",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. forma: repete a célula ao lado",
+			"4. forma: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"5. quantidade: repete a primeira célula da linha",
+			"6. quantidade: repete a primeira célula da linha; preenchimento: repete a célula de cima",
+			"7. quantidade: repete a primeira célula da linha; forma: repete a célula ao lado",
+			"8. quantidade: repete a primeira célula da linha; forma: repete a célula ao lado; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-count-progression-shape-fill-distribution-2",
+		"section": "matrices",
+		"family": "count-progression-shape-fill-distribution",
+		"level": 4,
+		"rules": [
+			"count: progression",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 61000,
+		"hash": "9c0e7237e6962b74",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a primeira célula da linha",
+			"3. forma: repete a célula ao lado",
+			"4. forma: repete a célula ao lado; preenchimento: repete a primeira célula da linha",
+			"5. quantidade: repete a célula de cima",
+			"6. quantidade: repete a célula de cima; preenchimento: repete a primeira célula da linha",
+			"7. quantidade: repete a célula de cima; forma: repete a célula ao lado",
+			"8. quantidade: repete a célula de cima; forma: repete a célula ao lado; preenchimento: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-4-count-progression-shape-fill-distribution-3",
+		"section": "matrices",
+		"family": "count-progression-shape-fill-distribution",
+		"level": 4,
+		"rules": [
+			"count: progression",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 62000,
+		"hash": "19598f15ef3e6420",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. forma: repete a célula ao lado",
+			"4. forma: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"5. quantidade: repete a célula de cima",
+			"6. quantidade: repete a célula de cima; preenchimento: repete a célula de cima",
+			"7. quantidade: repete a célula de cima; forma: repete a célula ao lado",
+			"8. quantidade: repete a célula de cima; forma: repete a célula ao lado; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-count-progression-shape-fill-distribution-4",
+		"section": "matrices",
+		"family": "count-progression-shape-fill-distribution",
+		"level": 4,
+		"rules": [
+			"count: progression",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 63000,
+		"hash": "9cd1c901c603ac56",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a primeira célula da linha",
+			"3. forma: repete a célula ao lado",
+			"4. forma: repete a célula ao lado; preenchimento: repete a primeira célula da linha",
+			"5. quantidade: repete a célula ao lado",
+			"6. quantidade: repete a célula ao lado; preenchimento: repete a primeira célula da linha",
+			"7. quantidade: repete a célula ao lado; forma: repete a célula ao lado",
+			"8. quantidade: repete a célula ao lado; forma: repete a célula ao lado; preenchimento: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-4-count-progression-shape-fill-distribution-5",
+		"section": "matrices",
+		"family": "count-progression-shape-fill-distribution",
+		"level": 4,
+		"rules": [
+			"count: progression",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 64000,
+		"hash": "77864aeaf1215537",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; preenchimento: repete a célula de cima",
+			"5. quantidade: repete a célula de cima",
+			"6. quantidade: repete a célula de cima; preenchimento: repete a célula de cima",
+			"7. quantidade: repete a célula de cima; forma: repete a célula de cima",
+			"8. quantidade: repete a célula de cima; forma: repete a célula de cima; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-elements-subtraction-shape-distribution-fill-constant-1",
+		"section": "matrices",
+		"family": "elements-subtraction-shape-distribution-fill-constant",
+		"level": 4,
+		"rules": [
+			"elements: subtraction",
+			"shape: distribution-of-three",
+			"fill: constant"
+		],
+		"seed": 65000,
+		"hash": "c53b6e5b3d6a1bd2",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. forma: repete a célula ao lado",
+			"4. forma: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"5. elementos: repete a célula ao lado",
+			"6. elementos: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"7. elementos: repete a célula ao lado; forma: repete a célula ao lado",
+			"8. elementos: repete a célula ao lado; forma: repete a célula ao lado; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-elements-subtraction-shape-distribution-fill-constant-2",
+		"section": "matrices",
+		"family": "elements-subtraction-shape-distribution-fill-constant",
+		"level": 4,
+		"rules": [
+			"elements: subtraction",
+			"shape: distribution-of-three",
+			"fill: constant"
+		],
+		"seed": 66000,
+		"hash": "9c7c0d4e128240c8",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. forma: repete a primeira célula da linha",
+			"4. forma: repete a primeira célula da linha; preenchimento: repete a célula de cima",
+			"5. elementos: repete a célula ao lado",
+			"6. elementos: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"7. elementos: repete a célula ao lado; forma: repete a primeira célula da linha",
+			"8. elementos: repete a célula ao lado; forma: repete a primeira célula da linha; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-elements-subtraction-shape-distribution-fill-constant-3",
+		"section": "matrices",
+		"family": "elements-subtraction-shape-distribution-fill-constant",
+		"level": 4,
+		"rules": [
+			"elements: subtraction",
+			"shape: distribution-of-three",
+			"fill: constant"
+		],
+		"seed": 67000,
+		"hash": "512168c02662d28b",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; preenchimento: repete a célula de cima",
+			"5. elementos: mantém só os elementos em comum",
+			"6. elementos: mantém só os elementos em comum; preenchimento: repete a célula de cima",
+			"7. elementos: mantém só os elementos em comum; forma: repete a célula de cima",
+			"8. elementos: mantém só os elementos em comum; forma: repete a célula de cima; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-elements-subtraction-shape-distribution-fill-constant-4",
+		"section": "matrices",
+		"family": "elements-subtraction-shape-distribution-fill-constant",
+		"level": 4,
+		"rules": [
+			"elements: subtraction",
+			"shape: distribution-of-three",
+			"fill: constant"
+		],
+		"seed": 68000,
+		"hash": "fa6fb7ef1cf2f323",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. forma: repete a célula ao lado",
+			"4. forma: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"5. elementos: mantém só os elementos em comum",
+			"6. elementos: mantém só os elementos em comum; preenchimento: repete a célula de cima",
+			"7. elementos: mantém só os elementos em comum; forma: repete a célula ao lado",
+			"8. elementos: mantém só os elementos em comum; forma: repete a célula ao lado; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-elements-subtraction-shape-distribution-fill-constant-5",
+		"section": "matrices",
+		"family": "elements-subtraction-shape-distribution-fill-constant",
+		"level": 4,
+		"rules": [
+			"elements: subtraction",
+			"shape: distribution-of-three",
+			"fill: constant"
+		],
+		"seed": 69000,
+		"hash": "7130fb3f4166fb63",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. forma: repete a célula ao lado",
+			"4. forma: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"5. elementos: repete a célula de cima",
+			"6. elementos: repete a célula de cima; preenchimento: repete a célula de cima",
+			"7. elementos: repete a célula de cima; forma: repete a célula ao lado",
+			"8. elementos: repete a célula de cima; forma: repete a célula ao lado; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-rotation-progression-frame-distribution-shape-constant-1",
+		"section": "matrices",
+		"family": "rotation-progression-frame-distribution-shape-constant",
+		"level": 4,
+		"rules": [
+			"rotation: progression",
+			"frame: distribution-of-three",
+			"shape: constant"
+		],
+		"seed": 70000,
+		"hash": "ff645343aadab302",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. moldura: repete a célula de cima",
+			"4. moldura: repete a célula de cima; forma: repete a célula de cima",
+			"5. rotação: repete a célula ao lado",
+			"6. rotação: repete a célula ao lado; forma: repete a célula de cima",
+			"7. rotação: repete a célula ao lado; moldura: repete a célula de cima",
+			"8. rotação: repete a célula ao lado; moldura: repete a célula de cima; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-rotation-progression-frame-distribution-shape-constant-2",
+		"section": "matrices",
+		"family": "rotation-progression-frame-distribution-shape-constant",
+		"level": 4,
+		"rules": [
+			"rotation: progression",
+			"frame: distribution-of-three",
+			"shape: constant"
+		],
+		"seed": 71000,
+		"hash": "c5214c2b1bf82bd5",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. moldura: repete a primeira célula da linha",
+			"4. moldura: repete a primeira célula da linha; forma: repete a célula de cima",
+			"5. rotação: avança um passo a mais",
+			"6. rotação: avança um passo a mais; forma: repete a célula de cima",
+			"7. rotação: avança um passo a mais; moldura: repete a primeira célula da linha",
+			"8. rotação: avança um passo a mais; moldura: repete a primeira célula da linha; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-rotation-progression-frame-distribution-shape-constant-3",
+		"section": "matrices",
+		"family": "rotation-progression-frame-distribution-shape-constant",
+		"level": 4,
+		"rules": [
+			"rotation: progression",
+			"frame: distribution-of-three",
+			"shape: constant"
+		],
+		"seed": 72000,
+		"hash": "468a1d32811a69a0",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. moldura: repete a célula de cima",
+			"4. moldura: repete a célula de cima; forma: repete a célula de cima",
+			"5. rotação: repete a célula de cima",
+			"6. rotação: repete a célula de cima; forma: repete a célula de cima",
+			"7. rotação: repete a célula de cima; moldura: repete a célula de cima",
+			"8. rotação: repete a célula de cima; moldura: repete a célula de cima; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-rotation-progression-frame-distribution-shape-constant-4",
+		"section": "matrices",
+		"family": "rotation-progression-frame-distribution-shape-constant",
+		"level": 4,
+		"rules": [
+			"rotation: progression",
+			"frame: distribution-of-three",
+			"shape: constant"
+		],
+		"seed": 73000,
+		"hash": "a96054a051c0a80d",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. moldura: repete a célula de cima",
+			"4. moldura: repete a célula de cima; forma: repete a célula de cima",
+			"5. rotação: repete a célula ao lado",
+			"6. rotação: repete a célula ao lado; forma: repete a célula de cima",
+			"7. rotação: repete a célula ao lado; moldura: repete a célula de cima",
+			"8. rotação: repete a célula ao lado; moldura: repete a célula de cima; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-rotation-progression-frame-distribution-shape-constant-5",
+		"section": "matrices",
+		"family": "rotation-progression-frame-distribution-shape-constant",
+		"level": 4,
+		"rules": [
+			"rotation: progression",
+			"frame: distribution-of-three",
+			"shape: constant"
+		],
+		"seed": 74000,
+		"hash": "13a5f98090ed13d6",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. moldura: repete a primeira célula da linha",
+			"4. moldura: repete a primeira célula da linha; forma: repete a célula de cima",
+			"5. rotação: repete a célula de cima",
+			"6. rotação: repete a célula de cima; forma: repete a célula de cima",
+			"7. rotação: repete a célula de cima; moldura: repete a primeira célula da linha",
+			"8. rotação: repete a célula de cima; moldura: repete a primeira célula da linha; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-position-progression-shape-fill-distribution-1",
+		"section": "matrices",
+		"family": "position-progression-shape-fill-distribution",
+		"level": 4,
+		"rules": [
+			"position: progression",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 75000,
+		"hash": "91ab98e593ff01a2",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. forma: repete a primeira célula da linha",
+			"4. forma: repete a primeira célula da linha; preenchimento: repete a célula de cima",
+			"5. posição: repete a célula de cima",
+			"6. posição: repete a célula de cima; preenchimento: repete a célula de cima",
+			"7. posição: repete a célula de cima; forma: repete a primeira célula da linha",
+			"8. posição: repete a célula de cima; forma: repete a primeira célula da linha; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-position-progression-shape-fill-distribution-2",
+		"section": "matrices",
+		"family": "position-progression-shape-fill-distribution",
+		"level": 4,
+		"rules": [
+			"position: progression",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 76000,
+		"hash": "b59419cfa32f0a9d",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. forma: repete a primeira célula da linha",
+			"4. forma: repete a primeira célula da linha; preenchimento: repete a célula de cima",
+			"5. posição: repete a célula ao lado",
+			"6. posição: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"7. posição: repete a célula ao lado; forma: repete a primeira célula da linha",
+			"8. posição: repete a célula ao lado; forma: repete a primeira célula da linha; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-4-position-progression-shape-fill-distribution-3",
+		"section": "matrices",
+		"family": "position-progression-shape-fill-distribution",
+		"level": 4,
+		"rules": [
+			"position: progression",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 77000,
+		"hash": "e73bbc9611591677",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula ao lado",
+			"3. forma: repete a célula ao lado",
+			"4. forma: repete a célula ao lado; preenchimento: repete a célula ao lado",
+			"5. posição: repete a célula de cima",
+			"6. posição: repete a célula de cima; preenchimento: repete a célula ao lado",
+			"7. posição: repete a célula de cima; forma: repete a célula ao lado",
+			"8. posição: repete a célula de cima; forma: repete a célula ao lado; preenchimento: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-4-position-progression-shape-fill-distribution-4",
+		"section": "matrices",
+		"family": "position-progression-shape-fill-distribution",
+		"level": 4,
+		"rules": [
+			"position: progression",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 78000,
+		"hash": "77e5706f083843b4",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a primeira célula da linha",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; preenchimento: repete a primeira célula da linha",
+			"5. posição: avança um passo a mais",
+			"6. posição: avança um passo a mais; preenchimento: repete a primeira célula da linha",
+			"7. posição: avança um passo a mais; forma: repete a célula de cima",
+			"8. posição: avança um passo a mais; forma: repete a célula de cima; preenchimento: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-4-position-progression-shape-fill-distribution-5",
+		"section": "matrices",
+		"family": "position-progression-shape-fill-distribution",
+		"level": 4,
+		"rules": [
+			"position: progression",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 79000,
+		"hash": "8ea9f1efd32ad1d4",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a primeira célula da linha",
+			"3. forma: repete a primeira célula da linha",
+			"4. forma: repete a primeira célula da linha; preenchimento: repete a primeira célula da linha",
+			"5. posição: repete a célula de cima",
+			"6. posição: repete a célula de cima; preenchimento: repete a primeira célula da linha",
+			"7. posição: repete a célula de cima; forma: repete a primeira célula da linha",
+			"8. posição: repete a célula de cima; forma: repete a primeira célula da linha; preenchimento: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-5-elements-xor-shape-fill-distribution-1",
+		"section": "matrices",
+		"family": "elements-xor-shape-fill-distribution",
+		"level": 5,
+		"rules": [
+			"elements: xor",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 80000,
+		"hash": "d307f3f5b9212baa",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula ao lado",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; preenchimento: repete a célula ao lado",
+			"5. elementos: tira da primeira célula os elementos da segunda",
+			"6. elementos: tira da primeira célula os elementos da segunda; preenchimento: repete a célula ao lado",
+			"7. elementos: tira da primeira célula os elementos da segunda; forma: repete a célula de cima",
+			"8. elementos: tira da primeira célula os elementos da segunda; forma: repete a célula de cima; preenchimento: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-5-elements-xor-shape-fill-distribution-2",
+		"section": "matrices",
+		"family": "elements-xor-shape-fill-distribution",
+		"level": 5,
+		"rules": [
+			"elements: xor",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 81000,
+		"hash": "078b2401bef57c40",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula ao lado",
+			"3. forma: repete a primeira célula da linha",
+			"4. forma: repete a primeira célula da linha; preenchimento: repete a célula ao lado",
+			"5. elementos: tira da primeira célula os elementos da segunda",
+			"6. elementos: tira da primeira célula os elementos da segunda; preenchimento: repete a célula ao lado",
+			"7. elementos: tira da primeira célula os elementos da segunda; forma: repete a primeira célula da linha",
+			"8. elementos: tira da primeira célula os elementos da segunda; forma: repete a primeira célula da linha; preenchimento: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-5-elements-xor-shape-fill-distribution-3",
+		"section": "matrices",
+		"family": "elements-xor-shape-fill-distribution",
+		"level": 5,
+		"rules": [
+			"elements: xor",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 82000,
+		"hash": "d8adf3aef23dc30c",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a primeira célula da linha",
+			"3. forma: repete a primeira célula da linha",
+			"4. forma: repete a primeira célula da linha; preenchimento: repete a primeira célula da linha",
+			"5. elementos: repete a primeira célula da linha",
+			"6. elementos: repete a primeira célula da linha; preenchimento: repete a primeira célula da linha",
+			"7. elementos: repete a primeira célula da linha; forma: repete a primeira célula da linha",
+			"8. elementos: repete a primeira célula da linha; forma: repete a primeira célula da linha; preenchimento: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-5-elements-xor-shape-fill-distribution-4",
+		"section": "matrices",
+		"family": "elements-xor-shape-fill-distribution",
+		"level": 5,
+		"rules": [
+			"elements: xor",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 83000,
+		"hash": "23eb0ea2768351b9",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula ao lado",
+			"3. forma: repete a célula de cima",
+			"4. forma: repete a célula de cima; preenchimento: repete a célula ao lado",
+			"5. elementos: tira da segunda célula os elementos da primeira",
+			"6. elementos: tira da segunda célula os elementos da primeira; preenchimento: repete a célula ao lado",
+			"7. elementos: tira da segunda célula os elementos da primeira; forma: repete a célula de cima",
+			"8. elementos: tira da segunda célula os elementos da primeira; forma: repete a célula de cima; preenchimento: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-5-elements-xor-shape-fill-distribution-5",
+		"section": "matrices",
+		"family": "elements-xor-shape-fill-distribution",
+		"level": 5,
+		"rules": [
+			"elements: xor",
+			"shape: distribution-of-three",
+			"fill: distribution-of-three"
+		],
+		"seed": 84000,
+		"hash": "2b7980e494162853",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a primeira célula da linha",
+			"3. forma: repete a célula ao lado",
+			"4. forma: repete a célula ao lado; preenchimento: repete a primeira célula da linha",
+			"5. elementos: repete a primeira célula da linha",
+			"6. elementos: repete a primeira célula da linha; preenchimento: repete a primeira célula da linha",
+			"7. elementos: repete a primeira célula da linha; forma: repete a célula ao lado",
+			"8. elementos: repete a primeira célula da linha; forma: repete a célula ao lado; preenchimento: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-5-elements-and-rotation-progression-fill-distribution-1",
+		"section": "matrices",
+		"family": "elements-and-rotation-progression-fill-distribution",
+		"level": 5,
+		"rules": [
+			"elements: and",
+			"rotation: progression",
+			"fill: distribution-of-three"
+		],
+		"seed": 85000,
+		"hash": "d264ac3a27e308c2",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula ao lado",
+			"3. rotação: repete a célula de cima",
+			"4. rotação: repete a célula de cima; preenchimento: repete a célula ao lado",
+			"5. elementos: tira da segunda célula os elementos da primeira",
+			"6. elementos: tira da segunda célula os elementos da primeira; preenchimento: repete a célula ao lado",
+			"7. elementos: tira da segunda célula os elementos da primeira; rotação: repete a célula de cima",
+			"8. elementos: tira da segunda célula os elementos da primeira; rotação: repete a célula de cima; preenchimento: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-5-elements-and-rotation-progression-fill-distribution-2",
+		"section": "matrices",
+		"family": "elements-and-rotation-progression-fill-distribution",
+		"level": 5,
+		"rules": [
+			"elements: and",
+			"rotation: progression",
+			"fill: distribution-of-three"
+		],
+		"seed": 86000,
+		"hash": "cbde3a1df506c7d6",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula de cima",
+			"3. rotação: avança um passo a mais",
+			"4. rotação: avança um passo a mais; preenchimento: repete a célula de cima",
+			"5. elementos: repete a célula de cima",
+			"6. elementos: repete a célula de cima; preenchimento: repete a célula de cima",
+			"7. elementos: repete a célula de cima; rotação: avança um passo a mais",
+			"8. elementos: repete a célula de cima; rotação: avança um passo a mais; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-5-elements-and-rotation-progression-fill-distribution-3",
+		"section": "matrices",
+		"family": "elements-and-rotation-progression-fill-distribution",
+		"level": 5,
+		"rules": [
+			"elements: and",
+			"rotation: progression",
+			"fill: distribution-of-three"
+		],
+		"seed": 87000,
+		"hash": "cb7195d09b68c201",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula ao lado",
+			"3. rotação: repete a primeira célula da linha",
+			"4. rotação: repete a primeira célula da linha; preenchimento: repete a célula ao lado",
+			"5. elementos: repete a célula ao lado",
+			"6. elementos: repete a célula ao lado; preenchimento: repete a célula ao lado",
+			"7. elementos: repete a célula ao lado; rotação: repete a primeira célula da linha",
+			"8. elementos: repete a célula ao lado; rotação: repete a primeira célula da linha; preenchimento: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-5-elements-and-rotation-progression-fill-distribution-4",
+		"section": "matrices",
+		"family": "elements-and-rotation-progression-fill-distribution",
+		"level": 5,
+		"rules": [
+			"elements: and",
+			"rotation: progression",
+			"fill: distribution-of-three"
+		],
+		"seed": 88000,
+		"hash": "9e6fd41a21c8af0f",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a célula ao lado",
+			"3. rotação: repete a célula de cima",
+			"4. rotação: repete a célula de cima; preenchimento: repete a célula ao lado",
+			"5. elementos: tira da segunda célula os elementos da primeira",
+			"6. elementos: tira da segunda célula os elementos da primeira; preenchimento: repete a célula ao lado",
+			"7. elementos: tira da segunda célula os elementos da primeira; rotação: repete a célula de cima",
+			"8. elementos: tira da segunda célula os elementos da primeira; rotação: repete a célula de cima; preenchimento: repete a célula ao lado"
+		]
+	},
+	{
+		"id": "matrices-5-elements-and-rotation-progression-fill-distribution-5",
+		"section": "matrices",
+		"family": "elements-and-rotation-progression-fill-distribution",
+		"level": 5,
+		"rules": [
+			"elements: and",
+			"rotation: progression",
+			"fill: distribution-of-three"
+		],
+		"seed": 89000,
+		"hash": "e8140f1839acfeba",
+		"correctOption": 1,
+		"errors": [
+			"2. preenchimento: repete a primeira célula da linha",
+			"3. rotação: avança um passo a mais",
+			"4. rotação: avança um passo a mais; preenchimento: repete a primeira célula da linha",
+			"5. elementos: tira da primeira célula os elementos da segunda",
+			"6. elementos: tira da primeira célula os elementos da segunda; preenchimento: repete a primeira célula da linha",
+			"7. elementos: tira da primeira célula os elementos da segunda; rotação: avança um passo a mais",
+			"8. elementos: tira da primeira célula os elementos da segunda; rotação: avança um passo a mais; preenchimento: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-5-elements-distribution-of-two-size-shape-distribution-1",
+		"section": "matrices",
+		"family": "elements-distribution-of-two-size-shape-distribution",
+		"level": 5,
+		"rules": [
+			"elements: distribution-of-two",
+			"size: distribution-of-three",
+			"shape: distribution-of-three"
+		],
+		"seed": 90000,
+		"hash": "c1b5be898c17c548",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a primeira célula da linha",
+			"3. tamanho: repete a primeira célula da linha",
+			"4. tamanho: repete a primeira célula da linha; forma: repete a primeira célula da linha",
+			"5. elementos: repete a célula ao lado",
+			"6. elementos: repete a célula ao lado; forma: repete a primeira célula da linha",
+			"7. elementos: repete a célula ao lado; tamanho: repete a primeira célula da linha",
+			"8. elementos: repete a célula ao lado; tamanho: repete a primeira célula da linha; forma: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-5-elements-distribution-of-two-size-shape-distribution-2",
+		"section": "matrices",
+		"family": "elements-distribution-of-two-size-shape-distribution",
+		"level": 5,
+		"rules": [
+			"elements: distribution-of-two",
+			"size: distribution-of-three",
+			"shape: distribution-of-three"
+		],
+		"seed": 91000,
+		"hash": "82428abc17e0ff18",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a primeira célula da linha",
+			"3. tamanho: repete a célula de cima",
+			"4. tamanho: repete a célula de cima; forma: repete a primeira célula da linha",
+			"5. elementos: junta todos os elementos",
+			"6. elementos: junta todos os elementos; forma: repete a primeira célula da linha",
+			"7. elementos: junta todos os elementos; tamanho: repete a célula de cima",
+			"8. elementos: junta todos os elementos; tamanho: repete a célula de cima; forma: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-5-elements-distribution-of-two-size-shape-distribution-3",
+		"section": "matrices",
+		"family": "elements-distribution-of-two-size-shape-distribution",
+		"level": 5,
+		"rules": [
+			"elements: distribution-of-two",
+			"size: distribution-of-three",
+			"shape: distribution-of-three"
+		],
+		"seed": 92000,
+		"hash": "e5c9aa3b23c225eb",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a primeira célula da linha",
+			"3. tamanho: repete a primeira célula da linha",
+			"4. tamanho: repete a primeira célula da linha; forma: repete a primeira célula da linha",
+			"5. elementos: mantém só os elementos em comum",
+			"6. elementos: mantém só os elementos em comum; forma: repete a primeira célula da linha",
+			"7. elementos: mantém só os elementos em comum; tamanho: repete a primeira célula da linha",
+			"8. elementos: mantém só os elementos em comum; tamanho: repete a primeira célula da linha; forma: repete a primeira célula da linha"
+		]
+	},
+	{
+		"id": "matrices-5-elements-distribution-of-two-size-shape-distribution-4",
+		"section": "matrices",
+		"family": "elements-distribution-of-two-size-shape-distribution",
+		"level": 5,
+		"rules": [
+			"elements: distribution-of-two",
+			"size: distribution-of-three",
+			"shape: distribution-of-three"
+		],
+		"seed": 93000,
+		"hash": "d6bf6ea957fc54b4",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. tamanho: repete a primeira célula da linha",
+			"4. tamanho: repete a primeira célula da linha; forma: repete a célula de cima",
+			"5. elementos: mantém só os elementos em comum",
+			"6. elementos: mantém só os elementos em comum; forma: repete a célula de cima",
+			"7. elementos: mantém só os elementos em comum; tamanho: repete a primeira célula da linha",
+			"8. elementos: mantém só os elementos em comum; tamanho: repete a primeira célula da linha; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-5-elements-distribution-of-two-size-shape-distribution-5",
+		"section": "matrices",
+		"family": "elements-distribution-of-two-size-shape-distribution",
+		"level": 5,
+		"rules": [
+			"elements: distribution-of-two",
+			"size: distribution-of-three",
+			"shape: distribution-of-three"
+		],
+		"seed": 94000,
+		"hash": "94b44bffa050358f",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima",
+			"3. tamanho: repete a célula de cima",
+			"4. tamanho: repete a célula de cima; forma: repete a célula de cima",
+			"5. elementos: repete a célula ao lado",
+			"6. elementos: repete a célula ao lado; forma: repete a célula de cima",
+			"7. elementos: repete a célula ao lado; tamanho: repete a célula de cima",
+			"8. elementos: repete a célula ao lado; tamanho: repete a célula de cima; forma: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-5-elements-or-rotation-progression-shape-distribution-fill-constant-1",
+		"section": "matrices",
+		"family": "elements-or-rotation-progression-shape-distribution-fill-constant",
+		"level": 5,
+		"rules": [
+			"elements: or",
+			"rotation: progression",
+			"shape: distribution-of-three",
+			"fill: constant"
+		],
+		"seed": 95000,
+		"hash": "a1de63e38b9bc5e2",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"3. rotação: repete a célula de cima; preenchimento: repete a célula de cima",
+			"4. rotação: repete a célula de cima; forma: repete a célula ao lado",
+			"5. elementos: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"6. elementos: repete a célula ao lado; forma: repete a célula ao lado",
+			"7. elementos: repete a célula ao lado; rotação: repete a célula de cima",
+			"8. elementos: repete a célula ao lado; rotação: repete a célula de cima; forma: repete a célula ao lado; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-5-elements-or-rotation-progression-shape-distribution-fill-constant-2",
+		"section": "matrices",
+		"family": "elements-or-rotation-progression-shape-distribution-fill-constant",
+		"level": 5,
+		"rules": [
+			"elements: or",
+			"rotation: progression",
+			"shape: distribution-of-three",
+			"fill: constant"
+		],
+		"seed": 96000,
+		"hash": "7159619a808b4d19",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima; preenchimento: repete a célula de cima",
+			"3. rotação: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"4. rotação: repete a célula ao lado; forma: repete a célula de cima",
+			"5. elementos: repete a primeira célula da linha; preenchimento: repete a célula de cima",
+			"6. elementos: repete a primeira célula da linha; forma: repete a célula de cima",
+			"7. elementos: repete a primeira célula da linha; rotação: repete a célula ao lado",
+			"8. elementos: repete a primeira célula da linha; rotação: repete a célula ao lado; forma: repete a célula de cima; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-5-elements-or-rotation-progression-shape-distribution-fill-constant-3",
+		"section": "matrices",
+		"family": "elements-or-rotation-progression-shape-distribution-fill-constant",
+		"level": 5,
+		"rules": [
+			"elements: or",
+			"rotation: progression",
+			"shape: distribution-of-three",
+			"fill: constant"
+		],
+		"seed": 97000,
+		"hash": "18b9b63b85eb541e",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a célula de cima; preenchimento: repete a célula de cima",
+			"3. rotação: repete a célula de cima; preenchimento: repete a célula de cima",
+			"4. rotação: repete a célula de cima; forma: repete a célula de cima",
+			"5. elementos: repete a célula ao lado; preenchimento: repete a célula de cima",
+			"6. elementos: repete a célula ao lado; forma: repete a célula de cima",
+			"7. elementos: repete a célula ao lado; rotação: repete a célula de cima",
+			"8. elementos: repete a célula ao lado; rotação: repete a célula de cima; forma: repete a célula de cima; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-5-elements-or-rotation-progression-shape-distribution-fill-constant-4",
+		"section": "matrices",
+		"family": "elements-or-rotation-progression-shape-distribution-fill-constant",
+		"level": 5,
+		"rules": [
+			"elements: or",
+			"rotation: progression",
+			"shape: distribution-of-three",
+			"fill: constant"
+		],
+		"seed": 98000,
+		"hash": "99c7852a80603c9e",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a primeira célula da linha; preenchimento: repete a célula de cima",
+			"3. rotação: repete a célula de cima; preenchimento: repete a célula de cima",
+			"4. rotação: repete a célula de cima; forma: repete a primeira célula da linha",
+			"5. elementos: repete a primeira célula da linha; preenchimento: repete a célula de cima",
+			"6. elementos: repete a primeira célula da linha; forma: repete a primeira célula da linha",
+			"7. elementos: repete a primeira célula da linha; rotação: repete a célula de cima",
+			"8. elementos: repete a primeira célula da linha; rotação: repete a célula de cima; forma: repete a primeira célula da linha; preenchimento: repete a célula de cima"
+		]
+	},
+	{
+		"id": "matrices-5-elements-or-rotation-progression-shape-distribution-fill-constant-5",
+		"section": "matrices",
+		"family": "elements-or-rotation-progression-shape-distribution-fill-constant",
+		"level": 5,
+		"rules": [
+			"elements: or",
+			"rotation: progression",
+			"shape: distribution-of-three",
+			"fill: constant"
+		],
+		"seed": 99000,
+		"hash": "0b3009429a1e9d29",
+		"correctOption": 1,
+		"errors": [
+			"2. forma: repete a primeira célula da linha; preenchimento: repete a célula de cima",
+			"3. rotação: repete a célula de cima; preenchimento: repete a célula de cima",
+			"4. rotação: repete a célula de cima; forma: repete a primeira célula da linha",
+			"5. elementos: mantém só os elementos em comum; preenchimento: repete a célula de cima",
+			"6. elementos: mantém só os elementos em comum; forma: repete a primeira célula da linha",
+			"7. elementos: mantém só os elementos em comum; rotação: repete a célula de cima",
+			"8. elementos: mantém só os elementos em comum; rotação: repete a célula de cima; forma: repete a primeira célula da linha; preenchimento: repete a célula de cima"
+		]
+	}
+]

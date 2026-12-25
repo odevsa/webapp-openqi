@@ -114,7 +114,7 @@ Validação automática obrigatória, que faz o build falhar:
 - Cada incorreta corresponde a um erro plausível de raciocínio.
 - A correta não pode ser descoberta só pelas alternativas. Exemplo: em matrizes, ela não pode ser sistematicamente a que reúne os atributos mais frequentes entre as opções.
 
-Além disso, crie uma folha de contato com todos os itens, somente para desenvolvimento, para revisão visual humana. Nenhum item entra no banco sem essa revisão.
+Além disso, um agente revisor resolve cada item a partir de fichas em imagem, sem ver o gabarito, e aponta defeitos. Nenhum item entra no banco sem essa aprovação. Não mostre questões nem respostas ao responsável pelo projeto, que vai fazer o teste.
 
 ### 2.5 Cálculo do QI
 
@@ -183,7 +183,7 @@ Nenhuma aplicação somente front-end consegue esconder o gabarito de forma abso
 - O gabarito e a ligação de cada item com seu nível e seus parâmetros ficam em um arquivo separado e ofuscado, baixado somente quando a pessoa conclui a última seção. Só os parâmetros gerais por nível e seção são públicos, para a página Como funciona. A correção ocorre em um Web Worker, que devolve apenas theta, EP, QI, intervalo e percentil.
 - Não informe quais questões a pessoa acertou.
 - O projeto é open source: o repositório é público e contém questões, geradores e respostas em texto legível. A proteção abaixo vale para o app em uso, não para quem procura o gabarito no repositório.
-- Produção sem source maps, sem logs e sem dados de teste, exceto a base fictícia da seção 2.10. Geradores, solucionador e folha de contato ficam fora do pacote. O Storybook usa só itens fictícios e não é publicado com o app.
+- Produção sem source maps, sem logs e sem dados de teste, exceto a base fictícia da seção 2.10. Geradores, solucionador e fichas de revisão ficam fora do pacote. O Storybook usa só itens fictícios e não é publicado com o app.
 
 Critérios de aceite:
 
