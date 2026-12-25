@@ -24,9 +24,12 @@
 	import { themes } from '#lib/styles/themes.ts';
 	import '#lib/styles/app.css';
 	import type { LayoutProps } from './$types';
+	import { pageUrl } from './navigation.ts';
+	import { createTestMode } from './test-mode.svelte.ts';
 
 	let { children }: LayoutProps = $props();
 
+	const testMode = createTestMode();
 	let settingsOpen = $state(false);
 	let localePreference = $state<LocalePreference>(automatic);
 	let themePreference = $state<ThemePreference>(automatic);
@@ -75,15 +78,17 @@
 </svelte:head>
 
 {#snippet fictitiousItemsNotice()}
-	<Notice tone="warning">{m.preview_notice()}</Notice>
+	<Notice tone="warning">
+		{testMode.active ? m.test_mode_notice() : m.preview_notice()}
+	</Notice>
 {/snippet}
 
 <PageTemplate
 	skipLabel={m.skip_to_content()}
-	notice={usesFictitiousItems ? fictitiousItemsNotice : undefined}
+	notice={usesFictitiousItems || testMode.active ? fictitiousItemsNotice : undefined}
 >
 	{#snippet header()}
-		<SiteHeader name={m.app_name()} {logo} homeHref={resolve(localizeHref('/') as Path)}>
+		<SiteHeader name={m.app_name()} {logo} homeHref={pageUrl('/', testMode.active)}>
 			{#snippet controls()}
 				<Button variant="ghost" iconLabel={m.settings_title()} onclick={openSettings}>
 					<Icon name="settings" />

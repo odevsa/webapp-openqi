@@ -10,7 +10,7 @@ Cada funcionalidade tem uma pasta `NNN-nome` com três arquivos:
 
 ## Divisão do escopo
 
-Situação da divisão: **aprovada** em 2026-12-25. A ordem é a de implementação.
+Situação da divisão: **aprovada** em 2026-12-25. A 003 passou para depois da 006, para que o teste completo possa ser feito com a base fictícia antes da revisão das matrizes.
 
 | Especificação              | Entrega                                                                    | Seções do produto |
 | -------------------------- | -------------------------------------------------------------------------- | ----------------- |

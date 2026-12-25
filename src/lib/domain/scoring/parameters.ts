@@ -7,10 +7,12 @@ export interface GeneralParameters {
 	guessingBySection: Record<SectionId, number>;
 }
 
+export type CalibrationStatus = 'provisional' | 'calibrated';
+
 export interface ParameterFile {
 	version: number;
 	/** "calibrated" requires real data, a report and an approved ADR. */
-	status: 'provisional' | 'calibrated';
+	status: CalibrationStatus;
 	general: GeneralParameters;
 	/** Parameters of single items. They have priority over the general ones. */
 	items: Record<string, ItemParameters>;

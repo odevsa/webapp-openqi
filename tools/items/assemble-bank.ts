@@ -7,6 +7,7 @@ import {
 	type Level,
 	type SectionId
 } from '../../src/lib/domain/test/blueprint.ts';
+import type { CalibrationStatus } from '../../src/lib/domain/scoring/parameters.ts';
 import type { Item, QuestionBank, Statements } from '../../src/lib/domain/test/question-bank.ts';
 import { locales, type Locale } from '../../src/lib/paraglide/runtime.js';
 import type { SourceContent, SourceItem } from './source-item.ts';
@@ -55,7 +56,11 @@ function groupInSlots(items: readonly SourceItem[], slotCount: number, name: str
  * Turns complete items into the public package, the statements of each language and the answer
  * key. The same items and seed always produce the same result.
  */
-export function assembleBank(items: readonly SourceItem[], seed: number): AssembledBank {
+export function assembleBank(
+	items: readonly SourceItem[],
+	seed: number,
+	calibration: CalibrationStatus
+): AssembledBank {
 	const random = createSeededRandom(seed);
 	const statements = Object.fromEntries(
 		locales.map((locale) => [locale, {}])
@@ -124,5 +129,5 @@ export function assembleBank(items: readonly SourceItem[], seed: number): Assemb
 
 	const content = { sections: publishedSections };
 	const version = createHash('sha256').update(JSON.stringify(content)).digest('hex').slice(0, 12);
-	return { questions: { version, ...content }, statements, answerKey };
+	return { questions: { version, calibration, ...content }, statements, answerKey };
 }

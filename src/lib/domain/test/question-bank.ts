@@ -1,10 +1,20 @@
+import type { CalibrationStatus } from '../scoring/parameters.ts';
 import { itemsPerSlot, sections, type SectionId } from './blueprint.ts';
 
 /** Meaning of a color. The interface maps it to a theme token. */
-export type FigureTone = 'foreground' | 'muted' | 'surface' | 'primary';
+export type FigureTone = 'foreground' | 'muted' | 'border' | 'surface' | 'primary';
 
 export type FigureShape =
-	| { type: 'path'; path: string; fill?: FigureTone; stroke?: FigureTone }
+	| {
+			type: 'path';
+			path: string;
+			/** Offset of the whole path. */
+			x?: number;
+			y?: number;
+			fill?: FigureTone;
+			stroke?: FigureTone;
+			dashed?: boolean;
+	  }
 	/** Draws the statement of the item or option that owns the figure, centered on the point. */
 	| { type: 'statement'; x: number; y: number; size: number };
 
@@ -35,7 +45,15 @@ export interface Item {
 /** Public package of questions. It has nothing that points to the correct options (ADR 0006). */
 export interface QuestionBank {
 	version: string;
+	/** Whether the item parameters come from real data. */
+	calibration: CalibrationStatus;
 	sections: { id: SectionId; slots: Item[][] }[];
+}
+
+/** Solved question of the instructions of a section. It is not in the bank and is not scored. */
+export interface Example extends Item {
+	section: SectionId;
+	solutionId: string;
 }
 
 /** Statements of one language, by the id of the item or option. */

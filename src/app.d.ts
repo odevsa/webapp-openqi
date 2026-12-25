@@ -5,7 +5,10 @@ declare global {
 		// interface Error {}
 		// interface Locals {}
 		// interface PageData {}
-		// interface PageState {}
+		interface PageState {
+			/** Message for the start page after a redirect. */
+			message?: 'noResult';
+		}
 		// interface Platform {}
 	}
 }

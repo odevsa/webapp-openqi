@@ -7,7 +7,7 @@ import { assembleBank } from './assemble-bank.ts';
 import { generateFictitiousItems } from './fictitious/generate-items.ts';
 
 const source = generateFictitiousItems(1);
-const { questions, statements, answerKey } = assembleBank(source, 1);
+const { questions, statements, answerKey } = assembleBank(source, 1, 'provisional');
 const items = questions.sections.flatMap((section) => section.slots.flat());
 const slotIds = questions.sections.flatMap((section) =>
 	section.slots.map((slot) => slot.map(({ id }) => id))
@@ -66,7 +66,7 @@ describe('public package', () => {
 	});
 
 	it('is deterministic', () => {
-		expect(assembleBank(generateFictitiousItems(1), 1)).toEqual({
+		expect(assembleBank(generateFictitiousItems(1), 1, 'provisional')).toEqual({
 			questions,
 			statements,
 			answerKey
@@ -99,7 +99,9 @@ describe('invalid sources', () => {
 			)
 		]
 	])('rejects %s', (_name, invalid) => {
-		expect(() => assembleBank(invalid, 1)).toThrow(/does not fit|incomplete|correct options/);
+		expect(() => assembleBank(invalid, 1, 'provisional')).toThrow(
+			/does not fit|incomplete|correct options/
+		);
 	});
 });
 

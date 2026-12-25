@@ -86,8 +86,8 @@ export default defineConfig(
 		}
 	},
 	{
-		// Atomic Design components receive resolved links through properties.
-		files: ['src/lib/components/**/*.svelte'],
+		// Components receive resolved links through properties, and pages get them from pageUrl.
+		files: ['src/lib/components/**/*.svelte', 'src/routes/**/*.svelte'],
 		rules: { 'svelte/no-navigation-without-resolve': 'off' }
 	}
 );

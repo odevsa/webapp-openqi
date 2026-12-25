@@ -37,5 +37,8 @@ export const slots: readonly Slot[] = sections.flatMap(({ id, questionsPerLevel 
 /** Interchangeable items in the bank for each slot. */
 export const itemsPerSlot = 5;
 
+/** Expected duration of the test. There is no time limit. */
+export const estimatedMinutes = { minimum: 45, maximum: 60 };
+
 export const questionCount = slots.length;
 export const bankSize = questionCount * itemsPerSlot;

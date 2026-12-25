@@ -9,6 +9,7 @@
 		/** Renders a link with the look of a button. */
 		href?: string;
 		disabled?: boolean;
+		type?: 'button' | 'submit';
 		onclick?: () => void;
 	}
 
@@ -18,6 +19,7 @@
 		iconLabel,
 		href,
 		disabled = false,
+		type = 'button',
 		onclick
 	}: Props = $props();
 
@@ -38,7 +40,7 @@
 {#if href && !disabled}
 	<a {href} class={classes} aria-label={iconLabel} {onclick}>{@render children()}</a>
 {:else}
-	<button type="button" class={classes} aria-label={iconLabel} {disabled} {onclick}>
+	<button {type} class={classes} aria-label={iconLabel} {disabled} {onclick}>
 		{@render children()}
 	</button>
 {/if}
