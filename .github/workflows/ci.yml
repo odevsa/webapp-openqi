@@ -19,8 +19,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # test:e2e runs build:preview, which includes the search for leaks.
-        command: ['verify:quick', 'test:e2e', 'build:storybook']
+        # build and test:e2e, which runs build:preview, include the search for leaks.
+        command: ['verify:quick', 'build', 'test:e2e', 'build:storybook']
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

@@ -478,7 +478,7 @@ tests/
 4. Apresente a divisão do escopo em especificações, nesta ordem de prioridade: pontuação com vetores e simulação; estrutura do teste e sorteio; matrizes; aplicação das questões com retomada; proteção do gabarito e correção no Web Worker; resultado com a curva; séries; rotação espacial; raciocínio lógico; página Como funciona. Aguarde aprovação.
 5. Implemente uma especificação por vez, como fatia completa e testada.
 6. Ao fim de cada uma, informe o que foi feito, o resultado das verificações e o que ficou pendente.
-   Enquanto o banco não tiver os 300 itens aprovados na distribuição definida, use a base fictícia da seção 2.10. O comando build publica: com o banco completo e aprovado, faz a versão real; antes disso, a de demonstração, com a base fictícia e o aviso. O comando build:preview sempre usa a base fictícia.
+   O comando build publica e falha se o banco não tiver os 300 itens aprovados na distribuição definida. O comando build:preview sempre usa a base fictícia.
 
 ## 16. DEFINIÇÃO DE PRONTO
 

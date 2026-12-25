@@ -15,3 +15,4 @@ Um ADR aceito não é reescrito. Para mudar uma decisão, crie outro que o subst
 | [0009](0009-idioma-e-tema-automaticos.md)                  | Idioma e tema automáticos em um site estático       |
 | [0010](0010-publicar-demonstracao-ate-o-banco-completo.md) | Publicar a demonstração até o banco estar completo  |
 | [0011](0011-revisao-dos-itens-por-agente.md)               | Revisão dos itens por um agente, sem ver o gabarito |
+| [0012](0012-publicar-so-o-banco-completo.md)               | Publicar só o banco completo                        |

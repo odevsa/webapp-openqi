@@ -39,7 +39,7 @@ Web app estático (SvelteKit 3, Svelte 5, TypeScript) que aplica 60 questões so
 | Verificação completa | `npm run verify`                                                        |
 | Compilar             | `npm run build` (publicação) ou `npm run build:preview` (base fictícia) |
 
-Até o banco ter 300 itens aprovados, o `build` gera a versão de demonstração ([ADR 0010](docs/adr/0010-publicar-demonstracao-ate-o-banco-completo.md)).
+O `build` falha se algum dos 300 itens não estiver aprovado ([ADR 0012](docs/adr/0012-publicar-so-o-banco-completo.md)).
 
 ## Trabalho
 

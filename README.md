@@ -23,7 +23,7 @@
 
 **OpenQI** is a web app that gives a 60-question reasoning test and estimates an IQ with Item Response Theory, the kind of model used in professional testing. Instead of a single number, it shows the score on the normal curve with its 95% interval. Everything runs in the browser: there is no server, no sign-up and no data collection.
 
-> **Status**: The test works from start to finish, but only with fictitious questions. The real question bank is being built, so results mean nothing yet.
+> **Status**: The bank has its 300 original questions, checked by independent solvers and a blind review by an AI agent. Their difficulty is still an estimate, because no sample of people has taken the test yet.
 
 ## Features
 
@@ -81,20 +81,20 @@ Add `?test` to the address to use the fictitious bank, where the options say "Co
 
 ## Development & Building
 
-| Command                  | Description                                                    |
-| :----------------------- | :------------------------------------------------------------- |
-| `npm run dev`            | Run the app in development mode                                |
-| `npm run storybook`      | Open the component catalog                                     |
-| `npm run items:generate` | Generate the question files                                    |
-| `npm run items:review`   | Draw the unreviewed questions for the reviewer agent           |
-| `npm run items:record`   | Compare its answers with the key and save the approvals        |
-| `npm run test:unit`      | Run the unit and component tests                               |
-| `npm run test:e2e`       | Build the app and run the end-to-end tests                     |
-| `npm run format`         | Format the code                                                |
-| `npm run verify:quick`   | Check formatting, lint, types, translations and unit tests     |
-| `npm run verify`         | Run every check; must pass before a change is done             |
-| `npm run build:preview`  | Build with the fictitious bank and a notice, whatever the bank |
-| `npm run build`          | Build to publish; a demo until the 300 questions are approved  |
+| Command                  | Description                                                         |
+| :----------------------- | :------------------------------------------------------------------ |
+| `npm run dev`            | Run the app in development mode                                     |
+| `npm run storybook`      | Open the component catalog                                          |
+| `npm run items:generate` | Generate the question files                                         |
+| `npm run items:review`   | Draw the unreviewed questions for the reviewer agent                |
+| `npm run items:record`   | Compare its answers with the key and save the approvals             |
+| `npm run test:unit`      | Run the unit and component tests                                    |
+| `npm run test:e2e`       | Build the app and run the end-to-end tests                          |
+| `npm run format`         | Format the code                                                     |
+| `npm run verify:quick`   | Check formatting, lint, types, translations and unit tests          |
+| `npm run verify`         | Run every check; must pass before a change is done                  |
+| `npm run build:preview`  | Build with the fictitious bank and a notice, whatever the bank      |
+| `npm run build`          | Build to publish; fails if any of the 300 questions is not approved |
 
 The scoring and the rules of the test are pure code, separate from the interface. Read the [architecture decisions](docs/adr/README.md) to find your way around. The project documentation is in Portuguese.
 
@@ -113,7 +113,7 @@ This project is spec-driven: new behavior starts with an approved spec in [`spec
 
 AI coding agents should start with [`CLAUDE.md`](CLAUDE.md).
 
-> **Spoiler warning**: The repository will include the questions and their answers. If you want to take the test, do not read them first.
+> **Spoiler warning**: The repository includes the questions and their answers. If you want to take the test, do not read them first.
 
 ## License
 
