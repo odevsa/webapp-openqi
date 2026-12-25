@@ -16,7 +16,9 @@
 		<Figure figure={content.figure} label={figureLabel} {statement} />
 	</div>
 {:else if content.type === 'text'}
-	<p class="py-4 text-center font-mono text-2xl whitespace-pre-wrap sm:text-3xl">{content.text}</p>
+	<p class="py-4 text-center font-mono text-2xl text-balance whitespace-pre-wrap sm:text-3xl">
+		{content.text}
+	</p>
 {:else}
 	<p class="text-lg text-pretty">{statement}</p>
 {/if}

@@ -1,0 +1,1427 @@
+[
+	{
+		"id": "series-1-constant-difference-1",
+		"section": "series",
+		"family": "constant-difference",
+		"level": 1,
+		"rules": [
+			"diferença constante"
+		],
+		"seed": 0,
+		"hash": "adb794f5dfefeb7f",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-1-constant-difference-2",
+		"section": "series",
+		"family": "constant-difference",
+		"level": 1,
+		"rules": [
+			"diferença constante"
+		],
+		"seed": 1000,
+		"hash": "588bd5049924f392",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais",
+			"3. volta ao penúltimo termo",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-1-constant-difference-3",
+		"section": "series",
+		"family": "constant-difference",
+		"level": 1,
+		"rules": [
+			"diferença constante"
+		],
+		"seed": 2000,
+		"hash": "af08776cc69da1a4",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. avança um passo a mais",
+			"5. erra a conta por 1",
+			"6. erra a conta por 2"
+		]
+	},
+	{
+		"id": "series-1-constant-difference-4",
+		"section": "series",
+		"family": "constant-difference",
+		"level": 1,
+		"rules": [
+			"diferença constante"
+		],
+		"seed": 3000,
+		"hash": "0e29c87be32320d9",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. avança um passo a mais",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-1-constant-difference-5",
+		"section": "series",
+		"family": "constant-difference",
+		"level": 1,
+		"rules": [
+			"diferença constante"
+		],
+		"seed": 4000,
+		"hash": "2dd2387f29767d10",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. volta ao penúltimo termo"
+		]
+	},
+	{
+		"id": "series-1-constant-ratio-1",
+		"section": "series",
+		"family": "constant-ratio",
+		"level": 1,
+		"rules": [
+			"razão constante"
+		],
+		"seed": 5001,
+		"hash": "8965fc322c137146",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. volta ao penúltimo termo",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-1-constant-ratio-2",
+		"section": "series",
+		"family": "constant-ratio",
+		"level": 1,
+		"rules": [
+			"razão constante"
+		],
+		"seed": 6001,
+		"hash": "e5b9337142014062",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-1-constant-ratio-3",
+		"section": "series",
+		"family": "constant-ratio",
+		"level": 1,
+		"rules": [
+			"razão constante"
+		],
+		"seed": 7004,
+		"hash": "10707c0d595bf351",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. avança um passo a mais",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-1-constant-ratio-4",
+		"section": "series",
+		"family": "constant-ratio",
+		"level": 1,
+		"rules": [
+			"razão constante"
+		],
+		"seed": 8001,
+		"hash": "e544e8cdc631be8d",
+		"correctOption": 1,
+		"errors": [
+			"2. erra a conta por 1",
+			"3. erra a conta por 2",
+			"4. volta ao penúltimo termo",
+			"5. erra a conta por 1",
+			"6. erra a conta por 2"
+		]
+	},
+	{
+		"id": "series-1-constant-ratio-5",
+		"section": "series",
+		"family": "constant-ratio",
+		"level": 1,
+		"rules": [
+			"razão constante"
+		],
+		"seed": 9000,
+		"hash": "202a777d08afd7e4",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. volta ao penúltimo termo",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-1-letters-constant-step-1",
+		"section": "series",
+		"family": "letters-constant-step",
+		"level": 1,
+		"rules": [
+			"passo constante no alfabeto"
+		],
+		"seed": 10004,
+		"hash": "557fa44bd5e88f75",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. avança um passo a mais"
+		]
+	},
+	{
+		"id": "series-1-letters-constant-step-2",
+		"section": "series",
+		"family": "letters-constant-step",
+		"level": 1,
+		"rules": [
+			"passo constante no alfabeto"
+		],
+		"seed": 11000,
+		"hash": "68d12dfd82b35b4b",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 5"
+		]
+	},
+	{
+		"id": "series-1-letters-constant-step-3",
+		"section": "series",
+		"family": "letters-constant-step",
+		"level": 1,
+		"rules": [
+			"passo constante no alfabeto"
+		],
+		"seed": 12000,
+		"hash": "585e16b359cee1b9",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 5"
+		]
+	},
+	{
+		"id": "series-1-letters-constant-step-4",
+		"section": "series",
+		"family": "letters-constant-step",
+		"level": 1,
+		"rules": [
+			"passo constante no alfabeto"
+		],
+		"seed": 13000,
+		"hash": "c4e19f6f7d40acc1",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais",
+			"3. volta ao penúltimo termo",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-1-letters-constant-step-5",
+		"section": "series",
+		"family": "letters-constant-step",
+		"level": 1,
+		"rules": [
+			"passo constante no alfabeto"
+		],
+		"seed": 14001,
+		"hash": "ecd30da9ab4a6238",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. avança um passo a mais",
+			"5. erra a conta por 1",
+			"6. erra a conta por 2"
+		]
+	},
+	{
+		"id": "series-2-growing-difference-1",
+		"section": "series",
+		"family": "growing-difference",
+		"level": 2,
+		"rules": [
+			"diferença que muda sempre pelo mesmo valor"
+		],
+		"seed": 15000,
+		"hash": "3c939c03da1a02d4",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. repete a última diferença",
+			"4. erra a conta por 1",
+			"5. avança um passo a mais",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-2-growing-difference-2",
+		"section": "series",
+		"family": "growing-difference",
+		"level": 2,
+		"rules": [
+			"diferença que muda sempre pelo mesmo valor"
+		],
+		"seed": 16000,
+		"hash": "ff37ff965e87b131",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. repete a última diferença",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. avança um passo a mais"
+		]
+	},
+	{
+		"id": "series-2-growing-difference-3",
+		"section": "series",
+		"family": "growing-difference",
+		"level": 2,
+		"rules": [
+			"diferença que muda sempre pelo mesmo valor"
+		],
+		"seed": 17000,
+		"hash": "188b61d30ea5bfcd",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-2-growing-difference-4",
+		"section": "series",
+		"family": "growing-difference",
+		"level": 2,
+		"rules": [
+			"diferença que muda sempre pelo mesmo valor"
+		],
+		"seed": 18000,
+		"hash": "8ff0121129d85e44",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais",
+			"3. repete a última diferença",
+			"4. erra a conta por 1",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-2-growing-difference-5",
+		"section": "series",
+		"family": "growing-difference",
+		"level": 2,
+		"rules": [
+			"diferença que muda sempre pelo mesmo valor"
+		],
+		"seed": 19000,
+		"hash": "98da67032ec10449",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. repete a última diferença",
+			"4. avança um passo a mais",
+			"5. erra a conta por 1",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-2-multiplied-difference-1",
+		"section": "series",
+		"family": "multiplied-difference",
+		"level": 2,
+		"rules": [
+			"diferença que dobra ou triplica"
+		],
+		"seed": 20000,
+		"hash": "08a11f8bfa897c07",
+		"correctOption": 1,
+		"errors": [
+			"2. erra a conta por 1",
+			"3. erra a conta por 2",
+			"4. repete a última diferença",
+			"5. volta ao penúltimo termo",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-2-multiplied-difference-2",
+		"section": "series",
+		"family": "multiplied-difference",
+		"level": 2,
+		"rules": [
+			"diferença que dobra ou triplica"
+		],
+		"seed": 21000,
+		"hash": "98e364141bc29442",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. volta ao penúltimo termo",
+			"4. erra a conta por 1",
+			"5. avança um passo a mais",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-2-multiplied-difference-3",
+		"section": "series",
+		"family": "multiplied-difference",
+		"level": 2,
+		"rules": [
+			"diferença que dobra ou triplica"
+		],
+		"seed": 22000,
+		"hash": "26ca26e5e1f06002",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. repete a última diferença",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. avança um passo a mais"
+		]
+	},
+	{
+		"id": "series-2-multiplied-difference-4",
+		"section": "series",
+		"family": "multiplied-difference",
+		"level": 2,
+		"rules": [
+			"diferença que dobra ou triplica"
+		],
+		"seed": 23000,
+		"hash": "62cf97b97dc14ae8",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. repete a última diferença",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-2-multiplied-difference-5",
+		"section": "series",
+		"family": "multiplied-difference",
+		"level": 2,
+		"rules": [
+			"diferença que dobra ou triplica"
+		],
+		"seed": 24000,
+		"hash": "15eafff859d7fb77",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-2-letters-growing-step-1",
+		"section": "series",
+		"family": "letters-growing-step",
+		"level": 2,
+		"rules": [
+			"passo no alfabeto que muda de um em um"
+		],
+		"seed": 25002,
+		"hash": "1806c630984e7573",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-2-letters-growing-step-2",
+		"section": "series",
+		"family": "letters-growing-step",
+		"level": 2,
+		"rules": [
+			"passo no alfabeto que muda de um em um"
+		],
+		"seed": 26001,
+		"hash": "150ae8358e29eedf",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. erra a conta por 2",
+			"4. volta ao penúltimo termo",
+			"5. erra a conta por 1",
+			"6. erra a conta por 2"
+		]
+	},
+	{
+		"id": "series-2-letters-growing-step-3",
+		"section": "series",
+		"family": "letters-growing-step",
+		"level": 2,
+		"rules": [
+			"passo no alfabeto que muda de um em um"
+		],
+		"seed": 27012,
+		"hash": "cfffcd73d27b00ae",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. volta ao penúltimo termo",
+			"4. erra a conta por 2",
+			"5. erra a conta por 1",
+			"6. erra a conta por 2"
+		]
+	},
+	{
+		"id": "series-2-letters-growing-step-4",
+		"section": "series",
+		"family": "letters-growing-step",
+		"level": 2,
+		"rules": [
+			"passo no alfabeto que muda de um em um"
+		],
+		"seed": 28000,
+		"hash": "86973e40bc030b8e",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. repete a última diferença",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-2-letters-growing-step-5",
+		"section": "series",
+		"family": "letters-growing-step",
+		"level": 2,
+		"rules": [
+			"passo no alfabeto que muda de um em um"
+		],
+		"seed": 29008,
+		"hash": "64d2a50843463fd8",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-3-alternating-additions-1",
+		"section": "series",
+		"family": "alternating-additions",
+		"level": 3,
+		"rules": [
+			"duas somas ou subtrações alternadas"
+		],
+		"seed": 30000,
+		"hash": "1ad0668a3494576a",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. avança um passo a mais",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-3-alternating-additions-2",
+		"section": "series",
+		"family": "alternating-additions",
+		"level": 3,
+		"rules": [
+			"duas somas ou subtrações alternadas"
+		],
+		"seed": 31000,
+		"hash": "7207dbc55c0308a6",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. avança um passo a mais",
+			"4. repete a última diferença",
+			"5. erra a conta por 1",
+			"6. erra a conta por 2"
+		]
+	},
+	{
+		"id": "series-3-alternating-additions-3",
+		"section": "series",
+		"family": "alternating-additions",
+		"level": 3,
+		"rules": [
+			"duas somas ou subtrações alternadas"
+		],
+		"seed": 32000,
+		"hash": "2e06fd613cbc2226",
+		"correctOption": 1,
+		"errors": [
+			"2. erra a conta por 1",
+			"3. erra a conta por 2",
+			"4. aplica a operação errada das duas",
+			"5. volta ao penúltimo termo",
+			"6. avança um passo a mais"
+		]
+	},
+	{
+		"id": "series-3-alternating-additions-4",
+		"section": "series",
+		"family": "alternating-additions",
+		"level": 3,
+		"rules": [
+			"duas somas ou subtrações alternadas"
+		],
+		"seed": 33000,
+		"hash": "7027d1d695a65425",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. volta ao penúltimo termo",
+			"4. avança um passo a mais",
+			"5. erra a conta por 1",
+			"6. erra a conta por 2"
+		]
+	},
+	{
+		"id": "series-3-alternating-additions-5",
+		"section": "series",
+		"family": "alternating-additions",
+		"level": 3,
+		"rules": [
+			"duas somas ou subtrações alternadas"
+		],
+		"seed": 34000,
+		"hash": "30e1490c29990fc6",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais",
+			"3. aplica a operação errada das duas",
+			"4. volta ao penúltimo termo",
+			"5. erra a conta por 1",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-3-alternating-multiplication-addition-1",
+		"section": "series",
+		"family": "alternating-multiplication-addition",
+		"level": 3,
+		"rules": [
+			"multiplicação e soma ou subtração alternadas"
+		],
+		"seed": 35000,
+		"hash": "340ceda95b98ab55",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. repete a última diferença",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-3-alternating-multiplication-addition-2",
+		"section": "series",
+		"family": "alternating-multiplication-addition",
+		"level": 3,
+		"rules": [
+			"multiplicação e soma ou subtração alternadas"
+		],
+		"seed": 36000,
+		"hash": "cc0b0f95a24031fc",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. avança um passo a mais",
+			"4. aplica a operação errada das duas",
+			"5. erra a conta por 1",
+			"6. erra a conta por 2"
+		]
+	},
+	{
+		"id": "series-3-alternating-multiplication-addition-3",
+		"section": "series",
+		"family": "alternating-multiplication-addition",
+		"level": 3,
+		"rules": [
+			"multiplicação e soma ou subtração alternadas"
+		],
+		"seed": 37001,
+		"hash": "3860f06bd21f8c84",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. aplica a operação errada das duas",
+			"4. avança um passo a mais",
+			"5. repete a última diferença",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-3-alternating-multiplication-addition-4",
+		"section": "series",
+		"family": "alternating-multiplication-addition",
+		"level": 3,
+		"rules": [
+			"multiplicação e soma ou subtração alternadas"
+		],
+		"seed": 38002,
+		"hash": "3f2983c2909cf9d5",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. aplica a operação errada das duas",
+			"5. repete a última diferença",
+			"6. avança um passo a mais"
+		]
+	},
+	{
+		"id": "series-3-alternating-multiplication-addition-5",
+		"section": "series",
+		"family": "alternating-multiplication-addition",
+		"level": 3,
+		"rules": [
+			"multiplicação e soma ou subtração alternadas"
+		],
+		"seed": 39002,
+		"hash": "685eaa9f125b3141",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. aplica a operação errada das duas",
+			"6. repete a última diferença"
+		]
+	},
+	{
+		"id": "series-3-letters-alternating-steps-1",
+		"section": "series",
+		"family": "letters-alternating-steps",
+		"level": 3,
+		"rules": [
+			"dois passos alternados no alfabeto"
+		],
+		"seed": 40000,
+		"hash": "a8643c7391ca97e5",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. aplica a operação errada das duas"
+		]
+	},
+	{
+		"id": "series-3-letters-alternating-steps-2",
+		"section": "series",
+		"family": "letters-alternating-steps",
+		"level": 3,
+		"rules": [
+			"dois passos alternados no alfabeto"
+		],
+		"seed": 41005,
+		"hash": "40cd00a5d4f33176",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-3-letters-alternating-steps-3",
+		"section": "series",
+		"family": "letters-alternating-steps",
+		"level": 3,
+		"rules": [
+			"dois passos alternados no alfabeto"
+		],
+		"seed": 42003,
+		"hash": "6a6cfb9b2b0bfa89",
+		"correctOption": 1,
+		"errors": [
+			"2. aplica a operação errada das duas",
+			"3. avança um passo a mais",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-3-letters-alternating-steps-4",
+		"section": "series",
+		"family": "letters-alternating-steps",
+		"level": 3,
+		"rules": [
+			"dois passos alternados no alfabeto"
+		],
+		"seed": 43002,
+		"hash": "8b583b68d341a8ba",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. avança um passo a mais",
+			"4. repete a última diferença",
+			"5. erra a conta por 1",
+			"6. erra a conta por 2"
+		]
+	},
+	{
+		"id": "series-3-letters-alternating-steps-5",
+		"section": "series",
+		"family": "letters-alternating-steps",
+		"level": 3,
+		"rules": [
+			"dois passos alternados no alfabeto"
+		],
+		"seed": 44012,
+		"hash": "106cc7e0cad16985",
+		"correctOption": 1,
+		"errors": [
+			"2. erra a conta por 1",
+			"3. erra a conta por 2",
+			"4. aplica a operação errada das duas",
+			"5. avança um passo a mais",
+			"6. volta ao penúltimo termo"
+		]
+	},
+	{
+		"id": "series-4-interleaved-same-direction-1",
+		"section": "series",
+		"family": "interleaved-same-direction",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de diferença constante, na mesma direção"
+		],
+		"seed": 45000,
+		"hash": "701740aa2b03451d",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. repete a última diferença",
+			"4. continua a outra série",
+			"5. aplica a regra ao último termo, que é da outra série",
+			"6. avança um passo a mais na série certa"
+		]
+	},
+	{
+		"id": "series-4-interleaved-same-direction-2",
+		"section": "series",
+		"family": "interleaved-same-direction",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de diferença constante, na mesma direção"
+		],
+		"seed": 46000,
+		"hash": "843b667047cb1c69",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais na série certa",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. continua a outra série"
+		]
+	},
+	{
+		"id": "series-4-interleaved-same-direction-3",
+		"section": "series",
+		"family": "interleaved-same-direction",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de diferença constante, na mesma direção"
+		],
+		"seed": 47000,
+		"hash": "378ef32402fa3ad1",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais na série certa",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-4-interleaved-same-direction-4",
+		"section": "series",
+		"family": "interleaved-same-direction",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de diferença constante, na mesma direção"
+		],
+		"seed": 48000,
+		"hash": "6fe185d4dc43226e",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. repete o último termo da série certa",
+			"4. continua a outra série",
+			"5. aplica a regra ao último termo, que é da outra série",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-4-interleaved-same-direction-5",
+		"section": "series",
+		"family": "interleaved-same-direction",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de diferença constante, na mesma direção"
+		],
+		"seed": 49000,
+		"hash": "c21144393b590a6e",
+		"correctOption": 1,
+		"errors": [
+			"2. continua a outra série",
+			"3. avança um passo a mais na série certa",
+			"4. erra a conta por 1",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-4-interleaved-opposite-directions-1",
+		"section": "series",
+		"family": "interleaved-opposite-directions",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de diferença constante, em direções opostas"
+		],
+		"seed": 50000,
+		"hash": "9133f59ed29522ae",
+		"correctOption": 1,
+		"errors": [
+			"2. continua a outra série",
+			"3. aplica a regra ao último termo, que é da outra série",
+			"4. volta ao penúltimo termo",
+			"5. erra a conta por 1",
+			"6. erra a conta por 2"
+		]
+	},
+	{
+		"id": "series-4-interleaved-opposite-directions-2",
+		"section": "series",
+		"family": "interleaved-opposite-directions",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de diferença constante, em direções opostas"
+		],
+		"seed": 51000,
+		"hash": "73eae60cd5475289",
+		"correctOption": 1,
+		"errors": [
+			"2. continua a outra série",
+			"3. volta ao penúltimo termo",
+			"4. erra a conta por 1",
+			"5. avança um passo a mais na série certa",
+			"6. repete a última diferença"
+		]
+	},
+	{
+		"id": "series-4-interleaved-opposite-directions-3",
+		"section": "series",
+		"family": "interleaved-opposite-directions",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de diferença constante, em direções opostas"
+		],
+		"seed": 52000,
+		"hash": "6ec18feb6f330d78",
+		"correctOption": 1,
+		"errors": [
+			"2. continua a outra série",
+			"3. aplica a regra ao último termo, que é da outra série",
+			"4. avança um passo a mais na série certa",
+			"5. erra a conta por 1",
+			"6. repete o último termo da série certa"
+		]
+	},
+	{
+		"id": "series-4-interleaved-opposite-directions-4",
+		"section": "series",
+		"family": "interleaved-opposite-directions",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de diferença constante, em direções opostas"
+		],
+		"seed": 53000,
+		"hash": "dfe04211db2c439f",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-4-interleaved-opposite-directions-5",
+		"section": "series",
+		"family": "interleaved-opposite-directions",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de diferença constante, em direções opostas"
+		],
+		"seed": 54000,
+		"hash": "f7633d301b3f6b53",
+		"correctOption": 1,
+		"errors": [
+			"2. aplica a regra ao último termo, que é da outra série",
+			"3. repete o último termo da série certa",
+			"4. continua a outra série",
+			"5. repete a última diferença",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-4-letters-interleaved-1",
+		"section": "series",
+		"family": "letters-interleaved",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de passo constante no alfabeto"
+		],
+		"seed": 55001,
+		"hash": "60c9bb978820f582",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais na série certa",
+			"3. aplica a regra ao último termo, que é da outra série",
+			"4. repete o último termo da série certa",
+			"5. continua a outra série",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-4-letters-interleaved-2",
+		"section": "series",
+		"family": "letters-interleaved",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de passo constante no alfabeto"
+		],
+		"seed": 56001,
+		"hash": "339c6e3a25b7683e",
+		"correctOption": 1,
+		"errors": [
+			"2. continua a outra série",
+			"3. avança um passo a mais na série certa",
+			"4. repete o último termo da série certa",
+			"5. erra a conta por 2",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-4-letters-interleaved-3",
+		"section": "series",
+		"family": "letters-interleaved",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de passo constante no alfabeto"
+		],
+		"seed": 57001,
+		"hash": "8a011fdcba59c206",
+		"correctOption": 1,
+		"errors": [
+			"2. aplica a regra ao último termo, que é da outra série",
+			"3. repete o último termo da série certa",
+			"4. continua a outra série",
+			"5. avança um passo a mais na série certa",
+			"6. erra a conta por 2"
+		]
+	},
+	{
+		"id": "series-4-letters-interleaved-4",
+		"section": "series",
+		"family": "letters-interleaved",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de passo constante no alfabeto"
+		],
+		"seed": 58002,
+		"hash": "4ab1445b74bf8de9",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. avança um passo a mais na série certa",
+			"4. aplica a regra ao último termo, que é da outra série",
+			"5. erra a conta por 1",
+			"6. volta ao penúltimo termo"
+		]
+	},
+	{
+		"id": "series-4-letters-interleaved-5",
+		"section": "series",
+		"family": "letters-interleaved",
+		"level": 4,
+		"rules": [
+			"duas séries intercaladas de passo constante no alfabeto"
+		],
+		"seed": 59002,
+		"hash": "204897c626483bb1",
+		"correctOption": 1,
+		"errors": [
+			"2. repete o último termo da série certa",
+			"3. aplica a regra ao último termo, que é da outra série",
+			"4. continua a outra série",
+			"5. repete a última diferença",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-5-interleaved-difference-ratio-1",
+		"section": "series",
+		"family": "interleaved-difference-ratio",
+		"level": 5,
+		"rules": [
+			"duas séries intercaladas: diferença constante e razão constante"
+		],
+		"seed": 60000,
+		"hash": "01673bac7ceae4f1",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais na série certa",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-5-interleaved-difference-ratio-2",
+		"section": "series",
+		"family": "interleaved-difference-ratio",
+		"level": 5,
+		"rules": [
+			"duas séries intercaladas: diferença constante e razão constante"
+		],
+		"seed": 61000,
+		"hash": "68d14977587a4bcc",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. avança um passo a mais na série certa",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-5-interleaved-difference-ratio-3",
+		"section": "series",
+		"family": "interleaved-difference-ratio",
+		"level": 5,
+		"rules": [
+			"duas séries intercaladas: diferença constante e razão constante"
+		],
+		"seed": 62000,
+		"hash": "10aa05c2c5808fdf",
+		"correctOption": 1,
+		"errors": [
+			"2. repete o último termo da série certa",
+			"3. repete a última diferença",
+			"4. avança um passo a mais na série certa",
+			"5. aplica a regra ao último termo, que é da outra série",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-5-interleaved-difference-ratio-4",
+		"section": "series",
+		"family": "interleaved-difference-ratio",
+		"level": 5,
+		"rules": [
+			"duas séries intercaladas: diferença constante e razão constante"
+		],
+		"seed": 63000,
+		"hash": "ed080a339a0b7f98",
+		"correctOption": 1,
+		"errors": [
+			"2. avança um passo a mais na série certa",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. repete a última diferença",
+			"6. aplica a regra ao último termo, que é da outra série"
+		]
+	},
+	{
+		"id": "series-5-interleaved-difference-ratio-5",
+		"section": "series",
+		"family": "interleaved-difference-ratio",
+		"level": 5,
+		"rules": [
+			"duas séries intercaladas: diferença constante e razão constante"
+		],
+		"seed": 64000,
+		"hash": "741b738dd367edf0",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. avança um passo a mais na série certa"
+		]
+	},
+	{
+		"id": "series-5-interleaved-difference-growing-1",
+		"section": "series",
+		"family": "interleaved-difference-growing",
+		"level": 5,
+		"rules": [
+			"duas séries intercaladas: diferença constante e diferença que cresce"
+		],
+		"seed": 65000,
+		"hash": "6f58c8728f80488e",
+		"correctOption": 1,
+		"errors": [
+			"2. repete o último termo da série certa",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-5-interleaved-difference-growing-2",
+		"section": "series",
+		"family": "interleaved-difference-growing",
+		"level": 5,
+		"rules": [
+			"duas séries intercaladas: diferença constante e diferença que cresce"
+		],
+		"seed": 66000,
+		"hash": "23d155bd1a004159",
+		"correctOption": 1,
+		"errors": [
+			"2. continua a outra série",
+			"3. volta ao penúltimo termo",
+			"4. aplica a regra ao último termo, que é da outra série",
+			"5. repete a última diferença",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-5-interleaved-difference-growing-3",
+		"section": "series",
+		"family": "interleaved-difference-growing",
+		"level": 5,
+		"rules": [
+			"duas séries intercaladas: diferença constante e diferença que cresce"
+		],
+		"seed": 67000,
+		"hash": "a6de55aa6c02b99a",
+		"correctOption": 1,
+		"errors": [
+			"2. continua a outra série",
+			"3. avança um passo a mais na série certa",
+			"4. erra a conta por 1",
+			"5. erra a conta por 2",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-5-interleaved-difference-growing-4",
+		"section": "series",
+		"family": "interleaved-difference-growing",
+		"level": 5,
+		"rules": [
+			"duas séries intercaladas: diferença constante e diferença que cresce"
+		],
+		"seed": 68000,
+		"hash": "44654092128fe030",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. erra a conta por 1",
+			"4. continua a outra série",
+			"5. repete a última diferença",
+			"6. aplica a regra ao último termo, que é da outra série"
+		]
+	},
+	{
+		"id": "series-5-interleaved-difference-growing-5",
+		"section": "series",
+		"family": "interleaved-difference-growing",
+		"level": 5,
+		"rules": [
+			"duas séries intercaladas: diferença constante e diferença que cresce"
+		],
+		"seed": 69000,
+		"hash": "1104de4a14360726",
+		"correctOption": 1,
+		"errors": [
+			"2. aplica a regra ao último termo, que é da outra série",
+			"3. avança um passo a mais na série certa",
+			"4. repete a última diferença",
+			"5. continua a outra série",
+			"6. volta ao penúltimo termo"
+		]
+	},
+	{
+		"id": "series-5-sum-of-two-previous-1",
+		"section": "series",
+		"family": "sum-of-two-previous",
+		"level": 5,
+		"rules": [
+			"soma dos dois termos anteriores, mais um valor fixo"
+		],
+		"seed": 70000,
+		"hash": "bb617c113daa35a7",
+		"correctOption": 1,
+		"errors": [
+			"2. volta ao penúltimo termo",
+			"3. soma os termos errados",
+			"4. esquece o valor fixo",
+			"5. troca o sinal do valor fixo",
+			"6. dobra o último termo"
+		]
+	},
+	{
+		"id": "series-5-sum-of-two-previous-2",
+		"section": "series",
+		"family": "sum-of-two-previous",
+		"level": 5,
+		"rules": [
+			"soma dos dois termos anteriores, mais um valor fixo"
+		],
+		"seed": 71000,
+		"hash": "1d1ebca891af9a53",
+		"correctOption": 1,
+		"errors": [
+			"2. esquece o valor fixo",
+			"3. troca o sinal do valor fixo",
+			"4. soma os termos errados",
+			"5. volta ao penúltimo termo",
+			"6. erra a conta por 1"
+		]
+	},
+	{
+		"id": "series-5-sum-of-two-previous-3",
+		"section": "series",
+		"family": "sum-of-two-previous",
+		"level": 5,
+		"rules": [
+			"soma dos dois termos anteriores, mais um valor fixo"
+		],
+		"seed": 72000,
+		"hash": "61bfe145b4962575",
+		"correctOption": 1,
+		"errors": [
+			"2. dobra o último termo",
+			"3. erra a conta por 1",
+			"4. erra a conta por 2",
+			"5. erra a conta por 3",
+			"6. erra a conta por 4"
+		]
+	},
+	{
+		"id": "series-5-sum-of-two-previous-4",
+		"section": "series",
+		"family": "sum-of-two-previous",
+		"level": 5,
+		"rules": [
+			"soma dos dois termos anteriores, mais um valor fixo"
+		],
+		"seed": 73000,
+		"hash": "4cb11f198cecbb29",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. dobra o último termo",
+			"4. esquece o valor fixo",
+			"5. troca o sinal do valor fixo",
+			"6. erra a conta por 3"
+		]
+	},
+	{
+		"id": "series-5-sum-of-two-previous-5",
+		"section": "series",
+		"family": "sum-of-two-previous",
+		"level": 5,
+		"rules": [
+			"soma dos dois termos anteriores, mais um valor fixo"
+		],
+		"seed": 74000,
+		"hash": "d53e97f102bfa12f",
+		"correctOption": 1,
+		"errors": [
+			"2. repete a última diferença",
+			"3. volta ao penúltimo termo",
+			"4. dobra o último termo",
+			"5. erra a conta por 1",
+			"6. erra a conta por 2"
+		]
+	}
+]

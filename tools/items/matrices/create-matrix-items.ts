@@ -8,11 +8,10 @@ import {
 	type MatrixFamily
 } from '../generators/matrices.ts';
 import { visualKey } from '../figures/visual-key.ts';
+import { createFromFirstValidSeed } from '../random-tools.ts';
 import { solveMatrix } from '../solvers/matrices.ts';
 import type { SourceItem } from '../source-item.ts';
 import { drawCell } from './draw-cell.ts';
-
-const attemptsPerItem = 1000;
 
 export interface MatrixItem {
 	item: SourceItem;
@@ -59,17 +58,15 @@ function isValid({ matrix, item }: MatrixItem): boolean {
 export function createMatrixItems(): MatrixItem[] {
 	const prompts = new Set<string>();
 	return matrixFamilies.flatMap((family, familyIndex) =>
-		Array.from({ length: itemsPerSlot }, (_, index) => {
-			const firstSeed = (familyIndex * itemsPerSlot + index) * attemptsPerItem;
-			for (let seed = firstSeed; seed < firstSeed + attemptsPerItem; seed++) {
+		Array.from({ length: itemsPerSlot }, (_, index) =>
+			createFromFirstValidSeed(familyIndex * itemsPerSlot + index, (seed) => {
 				const matrix = createMatrix(family, index, createSeededRandom(seed));
 				const item = toSourceItem(family, index, seed, matrix);
 				const prompt = visualKey(item.prompt.content);
-				if (!isValid({ item, matrix }) || prompts.has(prompt)) continue;
+				if (!isValid({ item, matrix }) || prompts.has(prompt)) return undefined;
 				prompts.add(prompt);
 				return { item, matrix };
-			}
-			throw new Error(`${family.id}: no valid matrix for item ${index + 1}`);
-		})
+			})
+		)
 	);
 }

@@ -398,5 +398,305 @@
 	"matrices-5-elements-xor-shape-fill-distribution-5": {
 		"hash": "2b7980e494162853",
 		"decision": "approved"
+	},
+	"series-1-constant-difference-1": {
+		"hash": "adb794f5dfefeb7f",
+		"decision": "approved"
+	},
+	"series-1-constant-difference-2": {
+		"hash": "588bd5049924f392",
+		"decision": "approved"
+	},
+	"series-1-constant-difference-3": {
+		"hash": "af08776cc69da1a4",
+		"decision": "approved"
+	},
+	"series-1-constant-difference-4": {
+		"hash": "0e29c87be32320d9",
+		"decision": "approved"
+	},
+	"series-1-constant-difference-5": {
+		"hash": "2dd2387f29767d10",
+		"decision": "approved"
+	},
+	"series-1-constant-ratio-1": {
+		"hash": "8965fc322c137146",
+		"decision": "approved"
+	},
+	"series-1-constant-ratio-2": {
+		"hash": "e5b9337142014062",
+		"decision": "approved"
+	},
+	"series-1-constant-ratio-3": {
+		"hash": "10707c0d595bf351",
+		"decision": "approved"
+	},
+	"series-1-constant-ratio-4": {
+		"hash": "e544e8cdc631be8d",
+		"decision": "approved"
+	},
+	"series-1-constant-ratio-5": {
+		"hash": "202a777d08afd7e4",
+		"decision": "approved"
+	},
+	"series-1-letters-constant-step-1": {
+		"hash": "557fa44bd5e88f75",
+		"decision": "approved"
+	},
+	"series-1-letters-constant-step-2": {
+		"hash": "68d12dfd82b35b4b",
+		"decision": "approved"
+	},
+	"series-1-letters-constant-step-3": {
+		"hash": "585e16b359cee1b9",
+		"decision": "approved"
+	},
+	"series-1-letters-constant-step-4": {
+		"hash": "c4e19f6f7d40acc1",
+		"decision": "approved"
+	},
+	"series-1-letters-constant-step-5": {
+		"hash": "ecd30da9ab4a6238",
+		"decision": "approved"
+	},
+	"series-2-growing-difference-1": {
+		"hash": "3c939c03da1a02d4",
+		"decision": "approved"
+	},
+	"series-2-growing-difference-2": {
+		"hash": "ff37ff965e87b131",
+		"decision": "approved"
+	},
+	"series-2-growing-difference-3": {
+		"hash": "188b61d30ea5bfcd",
+		"decision": "approved"
+	},
+	"series-2-growing-difference-4": {
+		"hash": "8ff0121129d85e44",
+		"decision": "approved"
+	},
+	"series-2-growing-difference-5": {
+		"hash": "98da67032ec10449",
+		"decision": "approved"
+	},
+	"series-2-letters-growing-step-1": {
+		"hash": "1806c630984e7573",
+		"decision": "approved"
+	},
+	"series-2-letters-growing-step-2": {
+		"hash": "150ae8358e29eedf",
+		"decision": "approved"
+	},
+	"series-2-letters-growing-step-3": {
+		"hash": "cfffcd73d27b00ae",
+		"decision": "approved"
+	},
+	"series-2-letters-growing-step-4": {
+		"hash": "86973e40bc030b8e",
+		"decision": "approved"
+	},
+	"series-2-letters-growing-step-5": {
+		"hash": "64d2a50843463fd8",
+		"decision": "approved"
+	},
+	"series-2-multiplied-difference-1": {
+		"hash": "08a11f8bfa897c07",
+		"decision": "approved"
+	},
+	"series-2-multiplied-difference-2": {
+		"hash": "98e364141bc29442",
+		"decision": "approved"
+	},
+	"series-2-multiplied-difference-3": {
+		"hash": "26ca26e5e1f06002",
+		"decision": "approved"
+	},
+	"series-2-multiplied-difference-4": {
+		"hash": "62cf97b97dc14ae8",
+		"decision": "approved"
+	},
+	"series-2-multiplied-difference-5": {
+		"hash": "15eafff859d7fb77",
+		"decision": "approved"
+	},
+	"series-3-alternating-additions-1": {
+		"hash": "1ad0668a3494576a",
+		"decision": "approved"
+	},
+	"series-3-alternating-additions-2": {
+		"hash": "7207dbc55c0308a6",
+		"decision": "approved"
+	},
+	"series-3-alternating-additions-3": {
+		"hash": "2e06fd613cbc2226",
+		"decision": "approved"
+	},
+	"series-3-alternating-additions-4": {
+		"hash": "7027d1d695a65425",
+		"decision": "approved"
+	},
+	"series-3-alternating-additions-5": {
+		"hash": "30e1490c29990fc6",
+		"decision": "approved"
+	},
+	"series-3-alternating-multiplication-addition-1": {
+		"hash": "340ceda95b98ab55",
+		"decision": "approved"
+	},
+	"series-3-alternating-multiplication-addition-2": {
+		"hash": "cc0b0f95a24031fc",
+		"decision": "approved"
+	},
+	"series-3-alternating-multiplication-addition-3": {
+		"hash": "3860f06bd21f8c84",
+		"decision": "approved"
+	},
+	"series-3-alternating-multiplication-addition-4": {
+		"hash": "3f2983c2909cf9d5",
+		"decision": "approved"
+	},
+	"series-3-alternating-multiplication-addition-5": {
+		"hash": "685eaa9f125b3141",
+		"decision": "approved"
+	},
+	"series-3-letters-alternating-steps-1": {
+		"hash": "a8643c7391ca97e5",
+		"decision": "approved"
+	},
+	"series-3-letters-alternating-steps-2": {
+		"hash": "40cd00a5d4f33176",
+		"decision": "approved"
+	},
+	"series-3-letters-alternating-steps-3": {
+		"hash": "6a6cfb9b2b0bfa89",
+		"decision": "approved"
+	},
+	"series-3-letters-alternating-steps-4": {
+		"hash": "8b583b68d341a8ba",
+		"decision": "approved"
+	},
+	"series-3-letters-alternating-steps-5": {
+		"hash": "106cc7e0cad16985",
+		"decision": "approved"
+	},
+	"series-4-interleaved-opposite-directions-1": {
+		"hash": "9133f59ed29522ae",
+		"decision": "approved"
+	},
+	"series-4-interleaved-opposite-directions-2": {
+		"hash": "73eae60cd5475289",
+		"decision": "approved"
+	},
+	"series-4-interleaved-opposite-directions-3": {
+		"hash": "6ec18feb6f330d78",
+		"decision": "approved"
+	},
+	"series-4-interleaved-opposite-directions-4": {
+		"hash": "dfe04211db2c439f",
+		"decision": "approved"
+	},
+	"series-4-interleaved-opposite-directions-5": {
+		"hash": "f7633d301b3f6b53",
+		"decision": "approved"
+	},
+	"series-4-interleaved-same-direction-1": {
+		"hash": "701740aa2b03451d",
+		"decision": "approved"
+	},
+	"series-4-interleaved-same-direction-2": {
+		"hash": "843b667047cb1c69",
+		"decision": "approved"
+	},
+	"series-4-interleaved-same-direction-3": {
+		"hash": "378ef32402fa3ad1",
+		"decision": "approved"
+	},
+	"series-4-interleaved-same-direction-4": {
+		"hash": "6fe185d4dc43226e",
+		"decision": "approved"
+	},
+	"series-4-interleaved-same-direction-5": {
+		"hash": "c21144393b590a6e",
+		"decision": "approved"
+	},
+	"series-4-letters-interleaved-1": {
+		"hash": "60c9bb978820f582",
+		"decision": "approved"
+	},
+	"series-4-letters-interleaved-2": {
+		"hash": "339c6e3a25b7683e",
+		"decision": "approved"
+	},
+	"series-4-letters-interleaved-3": {
+		"hash": "8a011fdcba59c206",
+		"decision": "approved"
+	},
+	"series-4-letters-interleaved-4": {
+		"hash": "4ab1445b74bf8de9",
+		"decision": "approved"
+	},
+	"series-4-letters-interleaved-5": {
+		"hash": "204897c626483bb1",
+		"decision": "approved"
+	},
+	"series-5-interleaved-difference-growing-1": {
+		"hash": "6f58c8728f80488e",
+		"decision": "approved"
+	},
+	"series-5-interleaved-difference-growing-2": {
+		"hash": "23d155bd1a004159",
+		"decision": "approved"
+	},
+	"series-5-interleaved-difference-growing-3": {
+		"hash": "a6de55aa6c02b99a",
+		"decision": "approved"
+	},
+	"series-5-interleaved-difference-growing-4": {
+		"hash": "44654092128fe030",
+		"decision": "approved"
+	},
+	"series-5-interleaved-difference-growing-5": {
+		"hash": "1104de4a14360726",
+		"decision": "approved"
+	},
+	"series-5-interleaved-difference-ratio-1": {
+		"hash": "01673bac7ceae4f1",
+		"decision": "approved"
+	},
+	"series-5-interleaved-difference-ratio-2": {
+		"hash": "68d14977587a4bcc",
+		"decision": "approved"
+	},
+	"series-5-interleaved-difference-ratio-3": {
+		"hash": "10aa05c2c5808fdf",
+		"decision": "approved"
+	},
+	"series-5-interleaved-difference-ratio-4": {
+		"hash": "ed080a339a0b7f98",
+		"decision": "approved"
+	},
+	"series-5-interleaved-difference-ratio-5": {
+		"hash": "741b738dd367edf0",
+		"decision": "approved"
+	},
+	"series-5-sum-of-two-previous-1": {
+		"hash": "bb617c113daa35a7",
+		"decision": "approved"
+	},
+	"series-5-sum-of-two-previous-2": {
+		"hash": "1d1ebca891af9a53",
+		"decision": "approved"
+	},
+	"series-5-sum-of-two-previous-3": {
+		"hash": "61bfe145b4962575",
+		"decision": "approved"
+	},
+	"series-5-sum-of-two-previous-4": {
+		"hash": "4cb11f198cecbb29",
+		"decision": "approved"
+	},
+	"series-5-sum-of-two-previous-5": {
+		"hash": "d53e97f102bfa12f",
+		"decision": "approved"
 	}
 }

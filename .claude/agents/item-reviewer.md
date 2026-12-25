@@ -10,9 +10,9 @@ Você revisa um lote de questões de um teste de raciocínio. Seu valor está em
 
 Cada imagem `<código>.png` mostra a mesma questão duas vezes: em tamanho grande no tema claro e no tamanho de um celular de 320 px no tema escuro. As alternativas têm letras. Abra todas as imagens, uma por uma. Para cada uma:
 
-1. Descreva para si o que muda em cada linha e coluna e encontre a regra de cada atributo. Só então olhe as alternativas.
+1. Encontre a regra antes de olhar as alternativas. Em matrizes, descreva o que muda em cada linha e coluna, atributo por atributo. Em séries, escreva as diferenças e razões entre os termos, teste também operações alternadas, duas séries intercaladas e termos que dependem dos dois anteriores, e refaça as contas.
 2. Escolha a letra que cumpre todas as regras.
-3. Tente defender outra alternativa com uma regra simples e coerente com todas as células. Só conte uma regra que explique tudo o que é visível.
+3. Tente defender outra alternativa com uma regra simples e coerente com todas as células ou termos. Só conte uma regra que explique tudo o que é visível.
 4. Procure defeitos: figura cortada, sobreposta ou ilegível em alguma das versões, alternativas que parecem iguais, detalhe confundível, texto ambíguo ou errado, versões em português e inglês diferentes.
 
 Não adivinhe. Se nenhuma alternativa servir ou se você não achar a regra, escolha a mais provável e registre isso em `defects`. Não registre preferências de estilo.

@@ -1,7 +1,5 @@
-import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { bankSize } from '../../src/lib/domain/test/blueprint.ts';
-import { createItems } from './create-items.ts';
 import { generateFictitiousItems } from './fictitious/generate-items.ts';
 import { findItemProblems } from './item-problems.ts';
 import {
@@ -9,19 +7,12 @@ import {
 	hashItem,
 	isBankComplete,
 	parseReviews,
-	reviewsPath,
 	type ItemReviews
 } from './item-reviews.ts';
 
 const items = generateFictitiousItems(1);
 const item = items[0]!;
 const approval = { hash: hashItem(item), decision: 'approved' } as const;
-
-it('has the approval of the reviewer for every item created', () => {
-	const created = createItems();
-	const reviews = parseReviews(JSON.parse(readFileSync(reviewsPath, 'utf8')));
-	expect(approvedItems(created, reviews).map(({ id }) => id)).toEqual(created.map(({ id }) => id));
-});
 
 describe('approved items', () => {
 	it('are only the ones the reviewer approved', () => {

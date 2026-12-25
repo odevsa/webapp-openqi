@@ -4,14 +4,15 @@ import tailwindcss from '@tailwindcss/vite';
 import { chromium } from 'playwright';
 import { createServer, type Plugin } from 'vite';
 import { createItems } from '../create-items.ts';
-import { reviewOf } from '../item-reviews.ts';
+import { approvedItems } from '../item-reviews.ts';
 import { batchesDirectory, batchSize, readReviews } from './batches.ts';
 import { toBlindItem, type BlindItem } from './blind-item.ts';
 
-/** Draws every item without a valid review, for the reviewer to solve without the answers. */
-const reviews = readReviews();
-const items = createItems()
-	.filter((item) => !reviewOf(item, reviews))
+/** Draws every item that is not approved, for the reviewer to solve without the answers. */
+const created = createItems();
+const approved = new Set(approvedItems(created, readReviews()));
+const items = created
+	.filter((item) => !approved.has(item))
 	.map(toBlindItem)
 	// The code has no relation with the level or the family, so the order hides them.
 	.sort((a, b) => (a.code < b.code ? -1 : 1));

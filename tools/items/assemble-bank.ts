@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { createSeededRandom, type RandomSource } from '../../src/lib/domain/random.ts';
+import { createSeededRandom } from '../../src/lib/domain/random.ts';
 import {
 	itemsPerSlot,
 	levels,
@@ -10,6 +10,7 @@ import {
 import type { CalibrationStatus } from '../../src/lib/domain/scoring/parameters.ts';
 import type { Item, QuestionBank, Statements } from '../../src/lib/domain/test/question-bank.ts';
 import { locales, type Locale } from '../../src/lib/paraglide/runtime.js';
+import { shuffle } from './random-tools.ts';
 import type { SourceContent, SourceItem } from './source-item.ts';
 
 export interface AnswerKeyEntry {
@@ -24,15 +25,6 @@ export interface AssembledBank {
 	statements: Record<Locale, Statements>;
 	/** By the public id of the item. */
 	answerKey: Record<string, AnswerKeyEntry>;
-}
-
-function shuffle<T>(values: readonly T[], random: RandomSource): T[] {
-	const shuffled = [...values];
-	for (let last = shuffled.length - 1; last > 0; last--) {
-		const other = Math.floor(random() * (last + 1));
-		[shuffled[last], shuffled[other]] = [shuffled[other]!, shuffled[last]!];
-	}
-	return shuffled;
 }
 
 /** Fills the slots with whole families, the largest ones first. */

@@ -16,6 +16,7 @@ import {
 	type Cell,
 	type ElementStyle
 } from '../matrices/cell.ts';
+import { integer, shuffle } from '../random-tools.ts';
 
 type RuleId =
 	| 'constant'
@@ -203,18 +204,6 @@ export const matrixFamilies: readonly MatrixFamily[] = [
 		looks: ringLooks
 	}
 ];
-
-const integer = (random: RandomSource, from: number, to: number) =>
-	from + Math.floor(random() * (to - from + 1));
-
-function shuffle<T>(values: readonly T[], random: RandomSource): T[] {
-	const shuffled = [...values];
-	for (let last = shuffled.length - 1; last > 0; last--) {
-		const other = integer(random, 0, last);
-		[shuffled[last], shuffled[other]] = [shuffled[other]!, shuffled[last]!];
-	}
-	return shuffled;
-}
 
 const range = (from: number, to: number) =>
 	Array.from({ length: to - from + 1 }, (_, index) => from + index);

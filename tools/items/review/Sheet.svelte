@@ -21,7 +21,7 @@
 	{#if content.type === 'figure'}
 		<Figure figure={content.figure} statement={statement?.['pt-BR']} />
 	{:else if content.type === 'text'}
-		<p class="text-center font-mono text-xl whitespace-pre-wrap">{content.text}</p>
+		<p class="text-center font-mono text-2xl text-balance whitespace-pre-wrap">{content.text}</p>
 	{:else}
 		<p>{statement?.['pt-BR']}</p>
 		<p lang="en" class="text-muted">{statement?.en}</p>
@@ -41,7 +41,9 @@
 							<div class={[option.content.type === 'figure' && 'aspect-square']}>
 								{@render view(option)}
 							</div>
-							<strong class="block text-center text-sm">{letterOf(index)}</strong>
+							<strong class="block border-t border-border pt-1 text-center text-xs">
+								Opção {letterOf(index)}
+							</strong>
 						</li>
 					{/each}
 				</ol>

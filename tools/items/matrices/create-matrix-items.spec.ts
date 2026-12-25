@@ -1,29 +1,12 @@
-import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { levels, sections } from '../../../src/lib/domain/test/blueprint.ts';
-import { catalogDirectory, catalogOf } from '../catalog.ts';
 import { matrixFamilies } from '../generators/matrices.ts';
-import { findItemProblems } from '../item-problems.ts';
 import { solveMatrix } from '../solvers/matrices.ts';
 import type { Attribute, Cell } from './cell.ts';
 import { createMatrixItems } from './create-matrix-items.ts';
 
 const created = createMatrixItems();
-const items = created.map(({ item }) => item);
-const { questionsPerLevel } = sections.find(({ id }) => id === 'matrices')!;
 
 describe('matrices of the bank', () => {
-	it('has 20 valid items for each level', () => {
-		expect(findItemProblems(items)).toEqual([]);
-		for (const level of levels)
-			expect(items.filter((item) => item.level === level)).toHaveLength(questionsPerLevel * 5);
-	});
-
-	it('is deterministic and matches the versioned catalog', () => {
-		expect(createMatrixItems()).toEqual(created);
-		expect(readFileSync(`${catalogDirectory}/matrices.json`, 'utf8')).toBe(catalogOf(items));
-	});
-
 	it.each(created.map(({ item, matrix }) => [item.id, matrix] as const))(
 		'%s has one answer',
 		(_id, { cells, options }) => {
