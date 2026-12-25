@@ -102,6 +102,10 @@ export function solidFigure(solid: Solid, scale: number): Figure {
 		return (Math.min(...values) + Math.max(...values)) / 2;
 	};
 	const [centerX, centerY] = [middle(0), middle(1)];
+	const reach = Math.max(
+		...all.flatMap(([x, y]) => [Math.abs(x - centerX), Math.abs(y - centerY)])
+	);
+	if (reach * scale > side / 2 - 2) throw new RangeError('The solid does not fit in the figure');
 	const format = ([x, y]: [number, number]) =>
 		`${(side / 2 + (x - centerX) * scale).toFixed(1)} ${(side / 2 + (y - centerY) * scale).toFixed(1)}`;
 

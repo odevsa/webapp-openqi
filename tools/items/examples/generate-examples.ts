@@ -91,7 +91,7 @@ function rotationExample(): Example {
 		if (isSameObject(solid, option) !== (index === solution))
 			throw new Error(`Rotation example: option ${index + 1} is not what it should be`);
 	});
-	const draw = (object: Solid): Content => ({ type: 'figure', figure: solidFigure(object, 21) });
+	const draw = (object: Solid): Content => ({ type: 'figure', figure: solidFigure(object, 18) });
 	return example('rotation', draw(solid), options.map(draw), solution);
 }
 
