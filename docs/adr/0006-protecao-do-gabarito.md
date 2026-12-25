@@ -1,6 +1,6 @@
 # 0006. Proteção do gabarito e seus limites
 
-- **Status:** aceito
+- **Status:** aceito; substituído pelo [ADR 0008](0008-repositorio-publico.md) na parte sobre o repositório privado
 - **Data:** 2026-12-25
 
 ## Contexto

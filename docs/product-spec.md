@@ -182,7 +182,7 @@ Nenhuma aplicação somente front-end consegue esconder o gabarito de forma abso
 - O DOM e o SVG não trazem pistas em id, classe, atributo data, title, desc, comentário, nome de arquivo, texto alternativo ou ordem dos elementos. Todas as alternativas têm a mesma estrutura e recebem a mesma normalização.
 - O gabarito e a ligação de cada item com seu nível e seus parâmetros ficam em um arquivo separado e ofuscado, baixado somente quando a pessoa conclui a última seção. Só os parâmetros gerais por nível e seção são públicos, para a página Como funciona. A correção ocorre em um Web Worker, que devolve apenas theta, EP, QI, intervalo e percentil.
 - Não informe quais questões a pessoa acertou.
-- O repositório contém as respostas em texto legível e deve permanecer privado.
+- O projeto é open source: o repositório é público e contém questões, geradores e respostas em texto legível. A proteção abaixo vale para o app em uso, não para quem procura o gabarito no repositório.
 - Produção sem source maps, sem logs e sem dados de teste, exceto a base fictícia da seção 2.10. Geradores, solucionador e folha de contato ficam fora do pacote. O Storybook usa só itens fictícios e não é publicado com o app.
 
 Critérios de aceite:
@@ -334,22 +334,26 @@ Veja [constitution.md](constitution.md).
 - Direção visual: calma, precisa e confiável, próxima de um instrumento científico bem desenhado. Muito espaço livre, tipografia legível, poucas cores e nenhuma distração durante as questões. O momento de maior expressão visual é a curva no resultado, com animação discreta.
 - Antes das telas, defina tipografia, espaçamento, raios, sombras, cores e movimento como tokens.
 - Projete primeiro para celular e garanta boa experiência em telas maiores. No celular, a figura e as alternativas devem caber com o mínimo de rolagem.
+- Os componentes são polidos e concordantes entre si. Partes do mesmo controle compartilham largura, borda, raio, altura e alinhamento: a lista aberta de um Select tem o mesmo desenho do campo que a abre.
 - Trate estados de carregamento, vazio, erro, sucesso, foco e desabilitado.
 - Atenda a WCAG 2.2 AA: contraste, teclado, foco visível, rótulos e respeito a prefers-reduced-motion.
 - Exceção a documentar: as questões visuais não têm descrição completa para leitor de tela, pois ela alteraria o que é medido ou revelaria a resposta. Use rótulos neutros, como "Alternativa 3", e informe essa limitação no Início e na página Como funciona.
 
-### 9.4 Temas
+### 9.4 Configurações e temas
+
+- Idioma e tema ficam em uma janela de configurações, aberta por um botão no cabeçalho de todas as telas. Abri-la durante o teste não perde o progresso.
 
 - Comece com exatamente dois temas: light e dark.
 - Paleta inicial: proponha uma coerente com a direção visual.
 - Use tokens semânticos, como background, surface, foreground, muted, border, primary, success, warning e danger. Defina-os como variáveis CSS por tema e exponha-os ao Tailwind.
 - Componentes e figuras das questões usam somente tokens semânticos. Não use cores literais, cores da paleta padrão do Tailwind nem regras por tema dentro de componentes.
 - Mantenha um registro único de temas. Adicionar um tema deve exigir apenas os valores dos tokens e uma entrada no registro, sem tocar em componentes.
-- Na primeira visita, siga a preferência do sistema. Depois, guarde a escolha do usuário e aplique-a sem piscar o tema errado no carregamento.
+- A pessoa escolhe entre Automático, Claro e Escuro. Automático é o padrão e acompanha o sistema operacional, inclusive quando ele muda com o app aberto. A escolha é guardada e aplicada sem piscar o tema errado no carregamento.
 
 ### 9.5 Internacionalização
 
 - Comece com exatamente dois idiomas: inglês (en, base) e português do Brasil (pt-BR).
+- Por padrão, o idioma é automático: segue o do sistema operacional, informado pelo navegador, e usa inglês se ele não for suportado. A pessoa pode fixar um idioma, e a escolha é guardada.
 - Nenhum texto visível fica fixo no código, incluindo erros, títulos, validações, textos alternativos, rótulos de acessibilidade e enunciados das questões.
 - Formate datas, números e plurais conforme o idioma.
 - Adicionar um idioma deve exigir apenas os arquivos de mensagens e de enunciados e uma entrada na configuração, sem tocar em componentes.

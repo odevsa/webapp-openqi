@@ -11,3 +11,5 @@ Um ADR aceito não é reescrito. Para mudar uma decisão, crie outro que o subst
 | [0005](0005-origem-e-licenca-dos-itens.md)   | Origem e licença dos itens                       |
 | [0006](0006-protecao-do-gabarito.md)         | Proteção do gabarito e seus limites              |
 | [0007](0007-builds-de-producao-e-preview.md) | Builds de produção e de preview, e modo de teste |
+| [0008](0008-repositorio-publico.md)          | Repositório público com questões e respostas     |
+| [0009](0009-idioma-e-tema-automaticos.md)    | Idioma e tema automáticos em um site estático    |

@@ -35,4 +35,4 @@ O build de produção falha de propósito até o banco ter as 300 questões apro
 - [Decisões de arquitetura](docs/adr/README.md)
 - [Fluxo de especificações](specs/README.md)
 
-O repositório conterá o gabarito das questões e deve permanecer **privado**.
+O projeto é open source, e o repositório inclui as questões e as respostas. Se pretende fazer o teste, não as leia antes.

@@ -10,10 +10,11 @@ Cada funcionalidade tem uma pasta `NNN-nome` com três arquivos:
 
 ## Divisão do escopo
 
-Situação da divisão: **proposta**, aguardando aprovação. A ordem é a de implementação.
+Situação da divisão: **aprovada** em 2026-12-25. A ordem é a de implementação.
 
 | Especificação              | Entrega                                                                    | Seções do produto |
 | -------------------------- | -------------------------------------------------------------------------- | ----------------- |
+| 000 Configurações          | Janela com idioma e tema, automáticos por padrão, e Select próprio         | 9.2 a 9.5         |
 | 001 Pontuação              | TRI com EAP, conversão, arquivo de parâmetros, seis vetores e simulação    | 2.5, 2.6          |
 | 002 Estrutura e sorteio    | Estrutura do teste, 60 posições, sorteio e base fictícia de 300 itens      | 2.2, 2.10         |
 | 003 Matrizes               | 100 itens com gerador, solucionador, validação do banco e folha de contato | 2.4, 8            |

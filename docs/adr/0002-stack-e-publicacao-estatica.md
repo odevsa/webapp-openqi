@@ -1,6 +1,6 @@
 # 0002. Stack e publicação estática
 
-- **Status:** aceito
+- **Status:** aceito; substituído pelo [ADR 0009](0009-idioma-e-tema-automaticos.md) na parte sobre a escolha do idioma
 - **Data:** 2026-12-25
 
 ## Contexto
