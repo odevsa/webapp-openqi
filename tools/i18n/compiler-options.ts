@@ -6,6 +6,8 @@ export const compilerOptions = {
 	outdir: './src/lib/paraglide',
 	strategy: ['url', 'baseLocale'],
 	emitTsDeclarations: true,
-	// Checks run at the same time and read these files, so they are replaced, never removed first.
+	// The default changes between build and development. Checks that run at the same time would then
+	// delete the files of each other.
+	outputStructure: 'message-modules',
 	cleanOutdir: false
 } satisfies CompilerOptions;

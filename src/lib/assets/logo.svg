@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64">
+	<!-- The normal curve as a 3 by 3 matrix. The last cell is the answer to find. -->
+	<defs>
+		<path id="curve" d="M4 50C16 48 16 7 32 7S48 48 60 50V55A3 3 0 0 1 57 58H7A3 3 0 0 1 4 55Z" />
+		<clipPath id="cells">
+			<path d="M4 7h18v16H4zM23 7h18v16H23zM42 7h18v16H42zM4 24h18v17H4zM23 24h18v17H23zM42 24h18v17H42zM4 42h18v16H4zM23 42h18v16H23zM42 42h18v16H42z" />
+		</clipPath>
+		<clipPath id="inside"><use xlink:href="#curve" /></clipPath>
+		<mask id="edge">
+			<use xlink:href="#curve" fill="#fff" />
+			<use xlink:href="#curve" y="1" />
+		</mask>
+	</defs>
+	<g transform="translate(0 1)" opacity="0.2">
+		<use xlink:href="#curve" clip-path="url(#cells)" />
+	</g>
+	<g clip-path="url(#cells)">
+		<use xlink:href="#curve" fill="#1f8ba5" />
+		<path d="M42 42h18v16H42z" fill="#f39c12" clip-path="url(#inside)" />
+		<use xlink:href="#curve" fill="#fff" opacity="0.2" mask="url(#edge)" />
+	</g>
+</svg>

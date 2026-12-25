@@ -6,7 +6,7 @@ import SiteHeader from './SiteHeader.svelte';
 
 it('links the name to the start page and shows the controls', async () => {
 	const controls = createRawSnippet(() => ({ render: () => '<button>Control</button>' }));
-	await render(SiteHeader, { name: 'Name', homeHref: '/pt-BR/', controls });
+	await render(SiteHeader, { name: 'Name', logo: '/logo.svg', homeHref: '/pt-BR/', controls });
 	await expect.element(page.getByRole('link', { name: 'Name' })).toHaveAttribute('href', '/pt-BR/');
 	await expect.element(page.getByRole('button', { name: 'Control' })).toBeVisible();
 });

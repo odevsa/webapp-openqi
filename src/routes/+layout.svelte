@@ -2,7 +2,7 @@
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import type { Path } from '$app/types';
-	import favicon from '#lib/assets/favicon.svg';
+	import logo from '#lib/assets/logo.svg';
 	import Button from '#lib/components/atoms/Button.svelte';
 	import Icon from '#lib/components/atoms/Icon.svelte';
 	import Notice from '#lib/components/atoms/Notice.svelte';
@@ -68,7 +68,7 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" href={favicon} />
+	<link rel="icon" type="image/svg+xml" href={logo} />
 	{#each locales as locale (locale)}
 		<link rel="alternate" hreflang={locale} href={urlOf(locale)} />
 	{/each}
@@ -83,7 +83,7 @@
 	notice={usesFictitiousItems ? fictitiousItemsNotice : undefined}
 >
 	{#snippet header()}
-		<SiteHeader name={m.app_name()} homeHref={resolve(localizeHref('/') as Path)}>
+		<SiteHeader name={m.app_name()} {logo} homeHref={resolve(localizeHref('/') as Path)}>
 			{#snippet controls()}
 				<Button variant="ghost" iconLabel={m.settings_title()} onclick={openSettings}>
 					<Icon name="settings" />
