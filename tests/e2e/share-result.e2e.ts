@@ -23,7 +23,9 @@ async function openSharing(page: Page) {
 	await page.goto('/?test');
 	await page.getByRole('link', { name: 'Start the test' }).click();
 	await answerQuestions(page, { correctUpToLevel: 3 });
-	await page.getByRole('button', { name: 'Share the result' }).click();
+	const share = page.getByRole('button', { name: 'Share the result' });
+	await expect(share).toBeInViewport({ ratio: 1 });
+	await share.click();
 	await expect(page.getByRole('button', { name: 'Download image' })).toBeEnabled();
 }
 

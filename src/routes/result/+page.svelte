@@ -154,7 +154,11 @@
 						{ label: m.result_interval(), value: m.result_interval_value(shown.interval) },
 						{ label: m.result_percentile(), value: formatNumber(shown.percentile, 1) }
 					]}
-				/>
+				>
+					{#snippet actions()}
+						<Button onclick={openSharing}>{m.share_title()}</Button>
+					{/snippet}
+				</ScoreSummary>
 				<NormalCurve
 					iq={shown.iq}
 					interval={shown.interval}
@@ -200,7 +204,6 @@
 				/>
 			{/if}
 			<div class="flex flex-wrap gap-3">
-				<Button onclick={openSharing}>{m.share_title()}</Button>
 				<Button variant="secondary" onclick={() => (confirming = true)}>{m.result_redo()}</Button>
 				<Button variant="ghost" href={pageUrl('/how-it-works/', isTestMode(page.url))}>
 					{m.how_title()}

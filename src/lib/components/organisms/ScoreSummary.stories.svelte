@@ -1,5 +1,6 @@
 <script module lang="ts">
 	import { defineMeta } from '@storybook/sveltekit';
+	import Button from '../atoms/Button.svelte';
 	import ScoreSummary from './ScoreSummary.svelte';
 
 	const { Story } = defineMeta({
@@ -19,3 +20,10 @@
 
 <Story name="Default" />
 <Story name="Limit" args={{ score: '145 or more' }} />
+<Story name="Actions">
+	{#snippet template(args)}
+		<ScoreSummary {...args}>
+			{#snippet actions()}<Button>Share</Button>{/snippet}
+		</ScoreSummary>
+	{/snippet}
+</Story>

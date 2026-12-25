@@ -8,7 +8,7 @@ Permitir que a pessoa baixe ou compartilhe o resultado como uma imagem quadrada,
 
 ## Critérios de aceite
 
-1. No resultado, o botão "Compartilhar resultado" abre uma janela com a prévia do cartão e as opções de baixar e compartilhar.
+1. O botão "Compartilhar resultado" fica junto da pontuação, no topo do resultado, e abre uma janela com a prévia do cartão e as opções de baixar e compartilhar.
 2. O cartão é um PNG de 1080 × 1080, na proporção 1:1.
 3. O cartão mostra logo e nome do app, título ("QI estimado" enquanto a calibração for provisória), pontuação, frase do percentil, intervalo de 95% e aviso de que não é um diagnóstico.
 4. O cartão traz o gráfico da curva de Gauss, com a área preenchida, a linha da pontuação e a faixa do intervalo, iguais aos da página.

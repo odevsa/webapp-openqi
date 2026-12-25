@@ -1,13 +1,17 @@
 <script lang="ts">
+	import type { Snippet } from 'svelte';
+
 	interface Props {
 		title: string;
 		/** The score, already with its limit, such as "145 or more". */
 		score: string;
 		sentence: string;
 		details: readonly { label: string; value: string }[];
+		/** What can be done with the score, such as sharing it. */
+		actions?: Snippet;
 	}
 
-	let { title, score, sentence, details }: Props = $props();
+	let { title, score, sentence, details, actions }: Props = $props();
 </script>
 
 <div class="space-y-6">
@@ -24,4 +28,5 @@
 			</div>
 		{/each}
 	</dl>
+	{@render actions?.()}
 </div>
