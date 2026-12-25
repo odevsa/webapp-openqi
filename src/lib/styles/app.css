@@ -35,12 +35,17 @@
 	--color-primary: var(--primary);
 	--color-primary-hover: var(--primary-hover);
 	--color-on-primary: var(--on-primary);
+	--color-highlight: var(--highlight);
+	--color-backdrop: var(--backdrop);
 	--color-success: var(--success);
 	--color-warning: var(--warning);
 	--color-danger: var(--danger);
 
 	--shadow-panel: 0 1px 2px var(--shadow-color), 0 8px 24px -12px var(--shadow-color);
 }
+
+/* Screens such as a phone in landscape. */
+@custom-variant short (@media (max-height: 26rem));
 
 /* Graduated scale, the visual signature: a longer mark every ten. */
 @utility scale-marks {

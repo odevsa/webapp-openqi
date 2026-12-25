@@ -5,5 +5,7 @@ export const compilerOptions = {
 	project: './project.inlang',
 	outdir: './src/lib/paraglide',
 	strategy: ['url', 'baseLocale'],
-	emitTsDeclarations: true
+	emitTsDeclarations: true,
+	// Checks run at the same time and read these files, so they are replaced, never removed first.
+	cleanOutdir: false
 } satisfies CompilerOptions;

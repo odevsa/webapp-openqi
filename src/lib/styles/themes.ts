@@ -6,8 +6,6 @@ export const themes = [
 
 export type ThemeId = (typeof themes)[number]['id'];
 
-export const themeStorageKey = 'openqi.theme';
-
 export function isThemeId(value: unknown): value is ThemeId {
 	return themes.some((theme) => theme.id === value);
 }

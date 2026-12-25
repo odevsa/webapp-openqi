@@ -14,5 +14,9 @@
 	"error_not_found_title": "Esta página não existe",
 	"error_unexpected_title": "Algo deu errado",
 	"error_description": "Volte ao início e tente de novo.",
-	"error_back_home": "Voltar ao início"
+	"error_back_home": "Voltar ao início",
+	"settings_title": "Configurações",
+	"settings_close": "Fechar configurações",
+	"theme_auto": "Automático (sistema)",
+	"language_auto": "Automático (sistema)"
 }

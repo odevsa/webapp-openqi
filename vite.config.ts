@@ -6,9 +6,9 @@ import tailwindcss from '@tailwindcss/vite';
 import { playwright } from '@vitest/browser-playwright';
 import { defineConfig } from 'vitest/config';
 import { compilerOptions } from './tools/i18n/compiler-options.ts';
-import { themeInitScript } from './src/lib/styles/theme-init.ts';
+import { bootScript } from './src/lib/infrastructure/preferences/boot-script.ts';
 
-const themeInitHash = createHash('sha256').update(themeInitScript).digest('base64');
+const bootScriptHash = createHash('sha256').update(bootScript).digest('base64');
 
 /**
  * Hash of the style attribute of SvelteKit's route announcer, which hides it from view. It is the
@@ -30,7 +30,7 @@ export default defineConfig({
 				mode: 'hash',
 				directives: {
 					'default-src': ['none'],
-					'script-src': ['self', `sha256-${themeInitHash}`],
+					'script-src': ['self', `sha256-${bootScriptHash}`],
 					'style-src': ['self', 'unsafe-hashes', routeAnnouncerStyleHash],
 					'img-src': ['self'],
 					'font-src': ['self'],
@@ -54,6 +54,8 @@ export default defineConfig({
 				extends: './vite.config.ts',
 				test: {
 					name: 'client',
+					// Files share one window, so parallel files would steal the focus from each other.
+					fileParallelism: false,
 					browser: {
 						enabled: true,
 						provider: playwright(),

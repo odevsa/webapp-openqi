@@ -1,46 +1,77 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import type { Path } from '$app/types';
 	import favicon from '#lib/assets/favicon.svg';
+	import Button from '#lib/components/atoms/Button.svelte';
+	import Icon from '#lib/components/atoms/Icon.svelte';
 	import Notice from '#lib/components/atoms/Notice.svelte';
-	import Select from '#lib/components/atoms/Select.svelte';
-	import LanguageLinks from '#lib/components/molecules/LanguageLinks.svelte';
+	import SettingsDialog from '#lib/components/organisms/SettingsDialog.svelte';
 	import SiteHeader from '#lib/components/organisms/SiteHeader.svelte';
 	import PageTemplate from '#lib/components/templates/PageTemplate.svelte';
 	import { usesFictitiousItems } from '#lib/infrastructure/config/build-mode.ts';
-	import { chooseTheme, readDocumentTheme } from '#lib/infrastructure/theme/document-theme.ts';
+	import { automatic } from '#lib/infrastructure/preferences/boot-script.ts';
+	import {
+		chooseLocale,
+		chooseTheme,
+		readLocalePreference,
+		readThemePreference,
+		type LocalePreference,
+		type ThemePreference
+	} from '#lib/infrastructure/preferences/preferences.ts';
 	import { m } from '#lib/paraglide/messages.js';
-	import { getLocale, locales, localizeHref } from '#lib/paraglide/runtime.js';
-	import { themes, type ThemeId } from '#lib/styles/themes.ts';
+	import { baseLocale, locales, localizeHref, type Locale } from '#lib/paraglide/runtime.js';
+	import { themes } from '#lib/styles/themes.ts';
 	import '#lib/styles/app.css';
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
 
-	let theme = $state<ThemeId>();
-	onMount(() => {
-		theme = readDocumentTheme();
-	});
+	let settingsOpen = $state(false);
+	let localePreference = $state<LocalePreference>(automatic);
+	let themePreference = $state<ThemePreference>(automatic);
 
-	const themeOptions = themes.map(({ id }) => ({ value: id, label: m[`theme_${id}`]() }));
-	const languageLinks = $derived(
-		locales.map((locale) => ({
-			locale,
-			href: resolve(localizeHref(page.url.pathname, { locale }) as Path),
-			current: locale === getLocale()
-		}))
-	);
+	const urlOf = (locale: Locale = baseLocale) =>
+		resolve(localizeHref(page.url.pathname, { locale }) as Path);
 
-	function handleThemeChange(id: ThemeId) {
-		theme = id;
-		chooseTheme(id);
+	/** Each language is written in itself, so its speakers recognize it. */
+	function nameOf(locale: Locale): string {
+		const { language } = new Intl.Locale(locale);
+		const name = new Intl.DisplayNames([locale], { type: 'language' }).of(language) ?? locale;
+		return name.charAt(0).toLocaleUpperCase(locale) + name.slice(1);
+	}
+
+	const languageOptions = [
+		{ value: automatic, label: m.language_auto() },
+		...locales.map((locale) => ({ value: locale, label: nameOf(locale) }))
+	] as const;
+	const themeOptions = [
+		{ value: automatic, label: m.theme_auto() },
+		...themes.map(({ id }) => ({ value: id, label: m[`theme_${id}`]() }))
+	] as const;
+
+	function openSettings() {
+		localePreference = readLocalePreference();
+		themePreference = readThemePreference();
+		settingsOpen = true;
+	}
+
+	function handleThemeChange(preference: ThemePreference) {
+		themePreference = preference;
+		chooseTheme(preference);
+	}
+
+	function handleLocaleChange(preference: LocalePreference) {
+		localePreference = preference;
+		chooseLocale(preference, urlOf);
 	}
 </script>
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	{#each locales as locale (locale)}
+		<link rel="alternate" hreflang={locale} href={urlOf(locale)} />
+	{/each}
 </svelte:head>
 
 {#snippet fictitiousItemsNotice()}
@@ -54,16 +85,30 @@
 	{#snippet header()}
 		<SiteHeader name={m.app_name()} homeHref={resolve(localizeHref('/') as Path)}>
 			{#snippet controls()}
-				<LanguageLinks label={m.language_label()} links={languageLinks} />
-				<Select
-					label={m.theme_label()}
-					options={themeOptions}
-					value={theme}
-					compact
-					onchange={handleThemeChange}
-				/>
+				<Button variant="ghost" iconLabel={m.settings_title()} onclick={openSettings}>
+					<Icon name="settings" />
+				</Button>
 			{/snippet}
 		</SiteHeader>
 	{/snippet}
 	{@render children()}
 </PageTemplate>
+
+<SettingsDialog
+	title={m.settings_title()}
+	closeLabel={m.settings_close()}
+	open={settingsOpen}
+	onclose={() => (settingsOpen = false)}
+	language={{
+		label: m.language_label(),
+		value: localePreference,
+		options: languageOptions,
+		onchange: handleLocaleChange
+	}}
+	theme={{
+		label: m.theme_label(),
+		value: themePreference,
+		options: themeOptions,
+		onchange: handleThemeChange
+	}}
+/>
