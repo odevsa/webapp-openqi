@@ -1,6 +1,7 @@
 import { expect, it } from 'vitest';
 import {
 	isSameObject,
+	visibleParts,
 	mirror,
 	orientationKey,
 	orientationsOf,
@@ -32,4 +33,20 @@ it('recognizes the object after any rotation, but not its mirror image', () => {
 it('rejects a scale that cuts the solid', () => {
 	expect(solidFigure(chiral, 10).shapes).toHaveLength(chiral.length * 3);
 	expect(() => solidFigure(chiral, 40)).toThrow(RangeError);
+});
+
+it('measures how much of each cube is seen', () => {
+	expect(visibleParts([[0, 0, 0]])).toEqual([6]);
+	const column: Solid = [
+		[0, 0, 0],
+		[0, 0, 1]
+	];
+	expect(visibleParts(column)).toEqual([4, 6]);
+	const behind: Solid = [
+		[0, 0, 0],
+		[1, 0, 0],
+		[1, 0, 1],
+		[1, 1, 1]
+	];
+	expect(visibleParts(behind)[0]).toBe(0);
 });

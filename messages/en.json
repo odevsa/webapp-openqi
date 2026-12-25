@@ -60,7 +60,7 @@
 	"section_guess": "Every question needs an answer. If you are not sure, choose the most likely option: there is no extra penalty for a wrong answer.",
 	"section_matrices_description": "Each figure is a grid with an empty cell. Find the rules that connect the figures in the rows and columns and choose the one that completes the grid.",
 	"section_series_description": "Each series follows a rule. Find it and choose what comes in the place of the question mark.",
-	"section_rotation_description": "Choose the only option that shows the same object, only turned. The others are mirrored or have a different part.",
+	"section_rotation_description": "Choose the only option that shows the same object, only turned. The others are mirrored or have a different part. The cubes form a single piece, and none is hidden.",
 	"section_logic_description": "Read the statements and take them as true, even if they are strange. Choose the only option that necessarily follows from them.",
 	"example_matrices_explanation": "Each row repeats a shape and each column adds one. The last cell has three triangles: option 6.",
 	"example_series_explanation": "Each number is the previous one plus 2. After 8 comes 10: option 3.",

@@ -399,6 +399,306 @@
 		"hash": "2b7980e494162853",
 		"decision": "approved"
 	},
+	"rotation-1-5-cubes-z180-1": {
+		"hash": "432b5aae35923e62",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z180-2": {
+		"hash": "b884dd2c849a648f",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z180-3": {
+		"hash": "53c78d4c454bbd18",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z180-4": {
+		"hash": "b2892fcece9fbe9a",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z180-5": {
+		"hash": "da9c07532c718ad4",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z270-1": {
+		"hash": "c950106daf7128d7",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z270-2": {
+		"hash": "7068eadc822c69fd",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z270-3": {
+		"hash": "0264b74cfa9b44d6",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z270-4": {
+		"hash": "db59a93a20611e8b",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z270-5": {
+		"hash": "71c875a72adb8658",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z90-1": {
+		"hash": "eb6e028ac3d342ae",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z90-2": {
+		"hash": "52603b258934a439",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z90-3": {
+		"hash": "9023599cef77a923",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z90-4": {
+		"hash": "36cf8e89f5696501",
+		"decision": "approved"
+	},
+	"rotation-1-5-cubes-z90-5": {
+		"hash": "275d9e5eaddf6cb4",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-x90-1": {
+		"hash": "10f89d096a98ff71",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-x90-2": {
+		"hash": "32ae4a7bb3c2d682",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-x90-3": {
+		"hash": "2d7cbf4b8f67cb20",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-x90-4": {
+		"hash": "044fc2a3d377f72f",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-x90-5": {
+		"hash": "3d4c0231ef3d3d2d",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-z180-1": {
+		"hash": "751b8f52d798f8fd",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-z180-2": {
+		"hash": "0581d4695cb709f2",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-z180-3": {
+		"hash": "d85ad4bde681b4f7",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-z180-4": {
+		"hash": "a22ea3f6bf50c1e8",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-z180-5": {
+		"hash": "8ce63ad52eed58b8",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-z90-1": {
+		"hash": "913d6e5d54a6aa76",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-z90-2": {
+		"hash": "3264ab7d8c70a62f",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-z90-3": {
+		"hash": "2b240b27de3bf85c",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-z90-4": {
+		"hash": "4ba439bb04ee16c5",
+		"decision": "approved"
+	},
+	"rotation-2-6-cubes-z90-5": {
+		"hash": "2428443da6603d3b",
+		"decision": "approved"
+	},
+	"rotation-3-5-cubes-z90-1": {
+		"hash": "4aac6020b0c3d357",
+		"decision": "approved"
+	},
+	"rotation-3-5-cubes-z90-2": {
+		"hash": "e9a654ac1d3e0767",
+		"decision": "approved"
+	},
+	"rotation-3-5-cubes-z90-3": {
+		"hash": "0ee4aed318ba2042",
+		"decision": "approved"
+	},
+	"rotation-3-5-cubes-z90-4": {
+		"hash": "47a742c4bf9b2929",
+		"decision": "approved"
+	},
+	"rotation-3-5-cubes-z90-5": {
+		"hash": "809641b51687cf05",
+		"decision": "approved"
+	},
+	"rotation-3-6-cubes-x270-1": {
+		"hash": "c200c0cde39d1e52",
+		"decision": "approved"
+	},
+	"rotation-3-6-cubes-x270-2": {
+		"hash": "c25d6f092de7a895",
+		"decision": "approved"
+	},
+	"rotation-3-6-cubes-x270-3": {
+		"hash": "bbb6d02337439ed0",
+		"decision": "approved"
+	},
+	"rotation-3-6-cubes-x270-4": {
+		"hash": "eed6ffe01d028b8b",
+		"decision": "approved"
+	},
+	"rotation-3-6-cubes-x270-5": {
+		"hash": "ef4991deaea52951",
+		"decision": "approved"
+	},
+	"rotation-3-6-cubes-z180-1": {
+		"hash": "75ae43d53f272c37",
+		"decision": "approved"
+	},
+	"rotation-3-6-cubes-z180-2": {
+		"hash": "c7604761f754310a",
+		"decision": "approved"
+	},
+	"rotation-3-6-cubes-z180-3": {
+		"hash": "9d1dcdaed24abaa3",
+		"decision": "approved"
+	},
+	"rotation-3-6-cubes-z180-4": {
+		"hash": "4d7e91018d99a5c2",
+		"decision": "approved"
+	},
+	"rotation-3-6-cubes-z180-5": {
+		"hash": "6243a3fcbe70351a",
+		"decision": "approved"
+	},
+	"rotation-4-6-cubes-x90-z90-1": {
+		"hash": "6231289337b9e15b",
+		"decision": "approved"
+	},
+	"rotation-4-6-cubes-x90-z90-2": {
+		"hash": "d0d2b0942e4934cc",
+		"decision": "approved"
+	},
+	"rotation-4-6-cubes-x90-z90-3": {
+		"hash": "f537691d45cdff7a",
+		"decision": "approved"
+	},
+	"rotation-4-6-cubes-x90-z90-4": {
+		"hash": "46f910f11f81d74e",
+		"decision": "approved"
+	},
+	"rotation-4-6-cubes-x90-z90-5": {
+		"hash": "ec09f20d97318d45",
+		"decision": "approved"
+	},
+	"rotation-4-6-cubes-y270-z180-1": {
+		"hash": "f0727bc835442705",
+		"decision": "approved"
+	},
+	"rotation-4-6-cubes-y270-z180-2": {
+		"hash": "8ae124e91a5e970e",
+		"decision": "approved"
+	},
+	"rotation-4-6-cubes-y270-z180-3": {
+		"hash": "aef7fb316ecf0392",
+		"decision": "approved"
+	},
+	"rotation-4-6-cubes-y270-z180-4": {
+		"hash": "850d8f7f546cebd1",
+		"decision": "approved"
+	},
+	"rotation-4-6-cubes-y270-z180-5": {
+		"hash": "e6050f292e45e896",
+		"decision": "approved"
+	},
+	"rotation-4-7-cubes-y90-1": {
+		"hash": "e04fa17cc900b73f",
+		"decision": "approved"
+	},
+	"rotation-4-7-cubes-y90-2": {
+		"hash": "0583b0d809ec8f1f",
+		"decision": "approved"
+	},
+	"rotation-4-7-cubes-y90-3": {
+		"hash": "74c22bb41b219243",
+		"decision": "approved"
+	},
+	"rotation-4-7-cubes-y90-4": {
+		"hash": "5eff8322739b4c47",
+		"decision": "approved"
+	},
+	"rotation-4-7-cubes-y90-5": {
+		"hash": "e14b3032966aeefc",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-x180-z90-1": {
+		"hash": "1e37c3580d88c8da",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-x180-z90-2": {
+		"hash": "c8495230927a5a29",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-x180-z90-3": {
+		"hash": "122219aabcc09fa7",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-x180-z90-4": {
+		"hash": "c837f3540d26e190",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-x180-z90-5": {
+		"hash": "39d3233c77e99488",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-x90-z180-1": {
+		"hash": "fae1e10da16db393",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-x90-z180-2": {
+		"hash": "806ea83b5c6239e8",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-x90-z180-3": {
+		"hash": "1bd1f17798616891",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-x90-z180-4": {
+		"hash": "bddeec9171ebb0cd",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-x90-z180-5": {
+		"hash": "4e0a81c51b36ec90",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-y90-z270-1": {
+		"hash": "07c2c7adce861d28",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-y90-z270-2": {
+		"hash": "f4a0f5f08a2c255a",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-y90-z270-3": {
+		"hash": "0c090f18a4480993",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-y90-z270-4": {
+		"hash": "4c052ada30ab8342",
+		"decision": "approved"
+	},
+	"rotation-5-7-cubes-y90-z270-5": {
+		"hash": "a9dce11541d5a7e5",
+		"decision": "approved"
+	},
 	"series-1-constant-difference-1": {
 		"hash": "adb794f5dfefeb7f",
 		"decision": "approved"

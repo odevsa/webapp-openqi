@@ -16,8 +16,8 @@ function shapeKey(shape: FigureShape): string {
 	return [points, fill, stroke, dashed].join('|');
 }
 
-/** The same key means the same look, whatever the order of the shapes. */
+/** The same key means the same look. The order matters, because shapes cover the ones before. */
 export const visualKey = (content: Content): string =>
 	content.type === 'figure'
-		? content.figure.shapes.map(shapeKey).sort().join('\n')
+		? content.figure.shapes.map(shapeKey).join('\n')
 		: JSON.stringify(content);

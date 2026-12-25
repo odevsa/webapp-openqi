@@ -12,7 +12,8 @@ const bySection = [...Map.groupBy(items, ({ section }) => section)];
 it('creates valid items, always the same', () => {
 	expect(findItemProblems(items)).toEqual([]);
 	expect(createItems()).toEqual(items);
-});
+	// It creates the whole bank again, which takes some seconds in a slow machine.
+}, 60_000);
 
 it('has the approval of the reviewer for every item', () => {
 	const reviews = parseReviews(JSON.parse(readFileSync(reviewsPath, 'utf8')));

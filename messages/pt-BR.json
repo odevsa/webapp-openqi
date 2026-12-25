@@ -60,7 +60,7 @@
 	"section_guess": "Toda questão precisa de resposta. Na dúvida, escolha a alternativa mais provável: não há desconto extra por erro.",
 	"section_matrices_description": "Cada figura é uma grade com uma célula vazia. Descubra as regras que ligam as figuras nas linhas e colunas e escolha a que completa a grade.",
 	"section_series_description": "Cada série segue uma regra. Descubra qual é e escolha o que vem no lugar da interrogação.",
-	"section_rotation_description": "Escolha a única alternativa que mostra o mesmo objeto, apenas girado. As outras estão espelhadas ou têm uma parte diferente.",
+	"section_rotation_description": "Escolha a única alternativa que mostra o mesmo objeto, apenas girado. As outras estão espelhadas ou têm uma parte diferente. Os cubos formam uma só peça, e nenhum está escondido.",
 	"section_logic_description": "Leia as afirmações e considere-as verdadeiras, mesmo que sejam estranhas. Escolha a única alternativa que decorre necessariamente delas.",
 	"example_matrices_explanation": "Cada linha repete uma forma e cada coluna acrescenta uma. A última célula tem três triângulos: alternativa 6.",
 	"example_series_explanation": "Cada número é o anterior mais 2. Depois do 8 vem o 10: alternativa 3.",

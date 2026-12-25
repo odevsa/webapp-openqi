@@ -84,30 +84,68 @@ const visibleFaces = [
 
 const depth = ([x, y, z]: Cube) => x + y + z;
 
-/** Draws a solid centered in a square. The scale is the same for solids of the same size. */
-export function solidFigure(solid: Solid, scale: number): Figure {
-	const side = 100;
-	// Farther cubes are drawn first, and nearer ones cover them.
+type Point = [number, number];
+
+/**
+ * Parts of each cube that a drawing shows, out of six: each visible face has two triangles. The
+ * most hidden cubes come first.
+ */
+export function visibleParts(solid: Solid): number[] {
+	const owners = new Map<string, Cube>();
+	for (const cube of [...solid].sort((a, b) => depth(a) - depth(b))) {
+		const [x, y, z] = cube;
+		for (const { corners } of visibleFaces) {
+			const points = corners.map(([cx, cy, cz]) => project([x + cx, y + cy, z + cz]));
+			const [a, b, c, d] = points as [Point, Point, Point, Point];
+			const length = (p: Point, q: Point) => Math.hypot(p[0] - q[0], p[1] - q[1]);
+			// The short diagonal cuts the face in two triangles, named by the sum of their corners.
+			const tips = length(a, c) < length(b, d) ? [b, d] : [a, c];
+			for (const tip of tips) {
+				const place = [0, 1].map((axis) => Math.round(12 * (tip[axis]! + a[axis]! + c[axis]!)));
+				owners.set(place.join(), cube);
+			}
+		}
+	}
+	const shown = Map.groupBy(owners.values(), (cube) => cube);
+	return solid.map((cube) => shown.get(cube)?.length ?? 0).sort((a, b) => a - b);
+}
+
+/** Visible faces of every cube around the center of the drawing, the farther ones first. */
+function centeredFaces(solid: Solid) {
 	const faces = [...solid]
-		.sort((a, b) => depth(a) - depth(b))
+		// Cubes at the same depth have a fixed order, so equal solids have equal drawings.
+		.sort((a, b) => depth(a) - depth(b) || a[0] - b[0] || a[1] - b[1])
 		.flatMap(([x, y, z]) =>
 			visibleFaces.map(({ tone, corners }) => ({
 				tone,
 				points: corners.map(([cx, cy, cz]) => project([x + cx, y + cy, z + cz]))
 			}))
 		);
-	const all = faces.flatMap(({ points }) => points);
 	const middle = (axis: 0 | 1) => {
-		const values = all.map((point) => point[axis]);
+		const values = faces.flatMap(({ points }) => points.map((point) => point[axis]));
 		return (Math.min(...values) + Math.max(...values)) / 2;
 	};
 	const [centerX, centerY] = [middle(0), middle(1)];
-	const reach = Math.max(
-		...all.flatMap(([x, y]) => [Math.abs(x - centerX), Math.abs(y - centerY)])
-	);
-	if (reach * scale > side / 2 - 2) throw new RangeError('The solid does not fit in the figure');
-	const format = ([x, y]: [number, number]) =>
-		`${(side / 2 + (x - centerX) * scale).toFixed(1)} ${(side / 2 + (y - centerY) * scale).toFixed(1)}`;
+	return faces.map(({ tone, points }) => ({
+		tone,
+		points: points.map(([x, y]): Point => [x - centerX, y - centerY])
+	}));
+}
+
+const farthest = (faces: ReturnType<typeof centeredFaces>) =>
+	Math.max(...faces.flatMap(({ points }) => points.flat().map(Math.abs)));
+
+/** Distance from the center of the drawing to its farthest side, in edges of a cube. */
+export const reachOf = (solid: Solid) => farthest(centeredFaces(solid));
+
+/** Draws a solid centered in a square. The scale is the length of the edge of a cube. */
+export function solidFigure(solid: Solid, scale: number): Figure {
+	const side = 100;
+	const faces = centeredFaces(solid);
+	if (farthest(faces) * scale > side / 2 - 2)
+		throw new RangeError('The solid does not fit in the figure');
+	const format = ([x, y]: Point) =>
+		`${(side / 2 + x * scale).toFixed(1)} ${(side / 2 + y * scale).toFixed(1)}`;
 
 	return {
 		width: side,
