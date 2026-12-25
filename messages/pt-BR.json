@@ -1,0 +1,18 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"app_name": "OpenQI",
+	"skip_to_content": "Ir para o conteúdo",
+	"theme_label": "Tema",
+	"theme_light": "Claro",
+	"theme_dark": "Escuro",
+	"language_label": "Idioma",
+	"preview_notice": "Versão de demonstração: as questões são fictícias e o resultado não tem significado.",
+	"home_title": "Um teste de raciocínio que mostra a própria margem de erro",
+	"home_description": "Resolva matrizes, séries, rotações e problemas de lógica e veja seu QI estimado na curva normal, com o intervalo ao redor dele.",
+	"home_privacy": "Sem cadastro. Suas respostas nunca saem deste navegador.",
+	"home_status": "O teste ainda está em construção e não pode ser feito por enquanto.",
+	"error_not_found_title": "Esta página não existe",
+	"error_unexpected_title": "Algo deu errado",
+	"error_description": "Volte ao início e tente de novo.",
+	"error_back_home": "Voltar ao início"
+}

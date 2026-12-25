@@ -1,0 +1,18 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"app_name": "OpenQI",
+	"skip_to_content": "Skip to content",
+	"theme_label": "Theme",
+	"theme_light": "Light",
+	"theme_dark": "Dark",
+	"language_label": "Language",
+	"preview_notice": "Demonstration version: the questions are fictitious and the result means nothing.",
+	"home_title": "A reasoning test that shows its margin of error",
+	"home_description": "Solve matrices, series, rotations and logic problems and see your estimated IQ on the normal curve, with the interval around it.",
+	"home_privacy": "No sign-up. Your answers never leave this browser.",
+	"home_status": "The test is still being built and cannot be taken yet.",
+	"error_not_found_title": "This page does not exist",
+	"error_unexpected_title": "Something went wrong",
+	"error_description": "Go back to the start and try again.",
+	"error_back_home": "Back to the start"
+}

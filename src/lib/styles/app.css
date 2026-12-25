@@ -1,0 +1,75 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/instrument-sans';
+@import '@fontsource-variable/spline-sans-mono';
+@import './themes.css';
+
+/* Only the project tokens exist: the default palette, radii and shadows are removed. */
+@theme {
+	--color-*: initial;
+	--radius-*: initial;
+	--shadow-*: initial;
+
+	--font-sans: 'Instrument Sans Variable', system-ui, sans-serif;
+	--font-mono: 'Spline Sans Mono Variable', ui-monospace, monospace;
+
+	--text-display: clamp(2.125rem, 1.6rem + 2.6vw, 3.75rem);
+	--text-display--line-height: 1.06;
+	--text-display--letter-spacing: -0.025em;
+	--text-display--font-weight: 600;
+
+	--radius-control: 0.375rem;
+	--radius-panel: 0.75rem;
+
+	--ease-standard: cubic-bezier(0.2, 0, 0, 1);
+	--default-transition-duration: 160ms;
+	--default-transition-timing-function: var(--ease-standard);
+}
+
+@theme inline {
+	--color-background: var(--background);
+	--color-surface: var(--surface);
+	--color-foreground: var(--foreground);
+	--color-muted: var(--muted);
+	--color-border: var(--border);
+	--color-control: var(--control);
+	--color-primary: var(--primary);
+	--color-primary-hover: var(--primary-hover);
+	--color-on-primary: var(--on-primary);
+	--color-success: var(--success);
+	--color-warning: var(--warning);
+	--color-danger: var(--danger);
+
+	--shadow-panel: 0 1px 2px var(--shadow-color), 0 8px 24px -12px var(--shadow-color);
+}
+
+/* Graduated scale, the visual signature: a longer mark every ten. */
+@utility scale-marks {
+	height: 0.625rem;
+	background-image:
+		repeating-linear-gradient(to right, var(--control) 0 1px, transparent 1px 5rem),
+		repeating-linear-gradient(to right, var(--border) 0 1px, transparent 1px 0.5rem);
+	background-size:
+		100% 100%,
+		100% 50%;
+	background-repeat: no-repeat;
+}
+
+@layer base {
+	body {
+		@apply bg-background font-sans text-foreground antialiased;
+	}
+
+	:focus-visible {
+		@apply outline-2 outline-offset-2 outline-primary;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		*::before,
+		*::after {
+			animation-duration: 0.01ms !important;
+			animation-iteration-count: 1 !important;
+			transition-duration: 0.01ms !important;
+		}
+	}
+}
