@@ -1,6 +1,6 @@
 # 0010. Publicar a demonstração até o banco estar completo
 
-- **Status:** proposto
+- **Status:** aceito
 - **Data:** 2026-12-25
 - **Substitui em parte:** [ADR 0007](0007-builds-de-producao-e-preview.md), que fazia o `build` falhar com o banco incompleto
 
