@@ -1,7 +1,5 @@
 <script lang="ts">
-	import { normalDensity } from '#lib/domain/scoring/normal.ts';
-	import { displayedIqRange } from '#lib/domain/scoring/score-display.ts';
-	import { iqMean, iqStandardDeviation } from '#lib/domain/scoring/score.ts';
+	import { createNormalCurve, curveMarks } from '#lib/domain/scoring/normal-curve.ts';
 
 	interface Props {
 		iq: number;
@@ -13,30 +11,13 @@
 	let { iq, interval, description }: Props = $props();
 
 	const id = $props.id();
-	const { minimum, maximum } = displayedIqRange;
 	const width = 320;
 	const margin = 16;
 	const top = 34;
 	const baseline = 160;
 
-	const xOf = (value: number) =>
-		margin + ((value - minimum) / (maximum - minimum)) * (width - 2 * margin);
-	const yOf = (value: number) => {
-		const density = normalDensity((value - iqMean) / iqStandardDeviation) / normalDensity(0);
-		return baseline - density * (baseline - top);
-	};
+	const { xOf, line, areaUpTo } = createNormalCurve({ width, margin, top, baseline });
 
-	const values = Array.from({ length: maximum - minimum + 1 }, (_, index) => minimum + index);
-	const marks = Array.from(
-		{ length: (maximum - minimum) / iqStandardDeviation + 1 },
-		(_, index) => minimum + index * iqStandardDeviation
-	);
-	const lineThrough = (points: number[]) =>
-		points.map((value) => `${xOf(value).toFixed(2)} ${yOf(value).toFixed(2)}`).join('L');
-	const curve = `M${lineThrough(values)}`;
-	const area = $derived(
-		`M${xOf(minimum)} ${baseline}L${lineThrough([...values.filter((value) => value < iq), iq])}L${xOf(iq)} ${baseline}Z`
-	);
 	// The label stays inside the drawing when the score is at one of the ends.
 	const labelX = $derived(Math.min(Math.max(xOf(iq), margin + 6), width - margin - 6));
 </script>
@@ -51,10 +32,10 @@
 		height={baseline - top + 6}
 		class="fill-highlight"
 	/>
-	<path data-part="area" d={area} class="curve-area fill-primary/25" />
-	<path d={curve} pathLength="1" class="curve-line fill-none stroke-foreground stroke-[1.5]" />
+	<path data-part="area" d={areaUpTo(iq)} class="curve-area fill-primary/25" />
+	<path d={line} pathLength="1" class="curve-line fill-none stroke-foreground stroke-[1.5]" />
 	<path d="M{margin} {baseline}H{width - margin}" class="stroke-control" />
-	{#each marks as mark (mark)}
+	{#each curveMarks as mark (mark)}
 		<path d="M{xOf(mark)} {baseline}v5" class="stroke-control" />
 		<text
 			x={xOf(mark)}
