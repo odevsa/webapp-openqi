@@ -7,6 +7,8 @@ export default defineConfig({
 	testMatch: '**/*.e2e.ts',
 	fullyParallel: true,
 	forbidOnly: Boolean(process.env.CI),
+	// In the CI, each failure becomes a public annotation of the commit.
+	reporter: process.env.CI ? [['github'], ['list']] : 'list',
 	use: { baseURL: `http://localhost:${port}` },
 	projects: [
 		{ name: 'desktop', use: { ...devices['Desktop Chrome'] } },

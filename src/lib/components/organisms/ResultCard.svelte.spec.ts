@@ -33,7 +33,10 @@ async function renderCard(changes: Partial<typeof content> & { warning?: string 
 	const onrender = vi.fn<(image: Blob) => void>();
 	const onerror = vi.fn();
 	await render(ResultCard, { content: { ...content, ...changes }, onrender, onerror });
-	await vi.waitFor(() => expect(onrender.mock.calls.length + onerror.mock.calls.length).toBe(1));
+	// The logo and the fonts may take longer than the default second in a busy machine.
+	await vi.waitFor(() => expect(onrender.mock.calls.length + onerror.mock.calls.length).toBe(1), {
+		timeout: 10_000
+	});
 	return { image: onrender.mock.calls[0]?.[0], onerror };
 }
 
